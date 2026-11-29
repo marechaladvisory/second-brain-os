@@ -29,3 +29,5 @@
 ## [2026-11-27] lint | health 97 -> 97, 3 fixed (résumés obsolètes AP27, EIC, Renault), 7 for you (veille Gmail arrêtée depuis 102 h, revue Ecolab échue, inbox.md 645 lignes, wiki/sources/ et archive/ absents d'AGENTS.md, 6 pages manquantes) | touched: projects/art-paris-2027/about.md, clients/eic.md, clients/renault.md
 ## [2026-11-28] daily | nothing new (drive : 1 fichier listé, ignoré car > 25 Mo : Global Ocean Accelerator Deck FR.pptx, modifié le 2026-11-27 ; gmail : outils du connecteur absents, 5e run, curseur inchangé au 2026-11-23T08:51Z) | touched: notes/sync-state.md
 ## [2026-11-28] queued | gmail : rattrapage depuis le 2026-11-23T08:51Z dès que le connecteur est disponible
+## [2026-11-29] daily | nothing new (drive : 0 fichier modifié depuis le 2026-11-27T14:27Z ; gmail : outils du connecteur absents, 6e run, curseur inchangé au 2026-11-23T08:51Z) | touched: notes/sync-state.md
+## [2026-11-29] queued | gmail : rattrapage depuis le 2026-11-23T08:51Z dès que le connecteur est disponible
