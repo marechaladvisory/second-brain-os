@@ -31,3 +31,5 @@
 ## [2026-11-28] queued | gmail : rattrapage depuis le 2026-11-23T08:51Z dès que le connecteur est disponible
 ## [2026-11-29] daily | nothing new (drive : 0 fichier modifié depuis le 2026-11-27T14:27Z ; gmail : outils du connecteur absents, 6e run, curseur inchangé au 2026-11-23T08:51Z) | touched: notes/sync-state.md
 ## [2026-11-29] queued | gmail : rattrapage depuis le 2026-11-23T08:51Z dès que le connecteur est disponible
+## [2026-11-30] daily | nothing new (drive : 0 fichier modifié depuis le 2026-11-27T14:27Z ; gmail : outils du connecteur absents, 7e run, curseur inchangé au 2026-11-23T08:51Z) | touched: notes/sync-state.md
+## [2026-11-30] queued | gmail : rattrapage depuis le 2026-11-23T08:51Z dès que le connecteur est disponible
