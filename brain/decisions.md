@@ -10,6 +10,12 @@ summary: Décisions datées de Maréchal Advisory avec leur raison, les plus ré
 Format: `## YYYY-MM-DD <décision>` puis `Why:` et `Replaces:` si besoin. Source Drive en fin de ligne.
 Décisions antérieures au 2026-11-18 : reprises du Drive lors du setup (raw/2026-11-18-drive-setup/).
 
+## 2026-11-30 CN27 : offre Suisse ramenée à 50 000 € (au lieu de 60 000 €, valeur affichée 70 000 €), recentrée sur un Swiss AI & Data Pavilion + le partenariat du Forum AI & Data
+Why: positionner ChangeNOW comme tremplin européen deux mois avant le Geneva AI Summit (21-22/06/2027) ; raison du nouveau prix non écrite. Replaces: AI for Impact House à 60 000 € (concept note du 28/10/2026). [[changenow-cn27]] [[presence-suisse]] (Drive: Switzerland X Geneva AI summit x ChangeNOW April 2027, 2026-11-30 ; CN27 - Mails personnalisés, 2026-11-30)
+
+## 2026-11-30 MA : PDF des lettres publipostées produits avec ILovePDF
+Why: dernière étape (phase 3, étape 7) de la méthode RETEX des campagnes de lettres. [[playbook-campagne-lettres]] (Drive: MA - RETEX Campagnes de lettres, 2026-11-30)
+
 ## 2026-11-25 AP27 : offre Renault en package unique « Partenaire Officiel Automobile » (10 véhicules/jour × 5 jours + 30 000 € cash), activations en option
 Why: sécuriser l'apport financier et appliquer un pourcentage aux options achetées en plus (préférence de GM). [[art-paris-2027]] [[renault]] (Drive: Deck AP27 x Renault, 2026-11-25 ; Art Paris 2027 - Mails, 2026-11-24)
 Replaces: les deux options étudiées le 24/11 (90 k€ / 150 k€ ou package + options).

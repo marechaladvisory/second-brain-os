@@ -3,18 +3,19 @@ title: Renault
 type: entity
 status: active
 created: 2026-11-20
-updated: 2026-11-27
-review_by: 2027-05-26
+updated: 2026-12-01
+review_by: 2027-05-30
 importance: 4
 supersedes: ""
 superseded_by: ""
 sources: []
 aliases: [Groupe Renault, Fonds Renault pour l'Art et la Culture]
-summary: Constructeur automobile, prospect chaud d'Art Paris 2027 (partenariat hybride mobilité + cash + Art Car) ; visio le 17/11/2026, besoin de 30-40 véhicules exprimé le 20/11 ; deck final du 26/11 en package unique (10 véhicules/jour × 5 jours + 30 000 €) ; visio du 30/11 à 16h30 à confirmer, rencontre le 10/12/2026 en option ; budgets 2027 bouclés fin 2026.
+summary: Constructeur automobile, prospect chaud d'Art Paris 2027 (partenariat hybride mobilité + cash + Art Car) ; visio le 17/11/2026, besoin de 30-40 véhicules exprimé le 20/11 ; deck final du 26/11 en package unique (10 véhicules/jour × 5 jours + 30 000 €) ; deck envoyé le 26/11 au soir pour la réunion de direction Renault du 27/11, retour attendu ; espace en discussion (nef ou escalier nord, avec ou sans la collection Renault) ; rencontre le 10/12/2026 à 17h30 à confirmer ; budgets 2027 bouclés fin 2026.
 ---
 # Renault
 
 ## En bref
+- Statut (2026-11-30) : deck envoyé le jeudi 26/11 au soir pour la réunion de direction de Renault du vendredi 27/11, retour attendu ; discussion sur l'espace (voiture seule, ou voiture + expo de la collection Renault), Guillaume Robic préfère la nef à l'emplacement sous l'escalier nord ; visio du 30/11 à 16h30 non mentionnée dans le point du jour (Drive: Art Paris 2027 - Suivi, 2026-11-30).
 - Type : prospect (via [[art-paris-2027]], client [[art-paris]]).
 - Fonds Renault pour l'Art et la Culture créé en 2024, collection orientée street art ; Art Cars depuis 2021 (dernière : Joshua Vides sur la nouvelle Twingo, avril 2026) ; flagship au 53 Champs-Élysées (Drive: Art Paris 2027 - Suivi, 2026-11-17).
 

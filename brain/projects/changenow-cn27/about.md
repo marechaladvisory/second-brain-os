@@ -3,19 +3,21 @@ title: ChangeNOW 2027 - Délégations internationales et pavillons (CN27)
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-11-27
-review_by: 2026-12-27
+updated: 2026-12-01
+review_by: 2026-12-31
 importance: 5
 supersedes: ""
 superseded_by: ""
 sources: []
 aliases: [CN27, ChangeNOW 2027, ChangeNOW 10e édition, 10th Anniversary, Team Instit CN27]
-summary: Mission MA pour ChangeNOW 2027 (26-28/04/2027, Grand Palais) - MA vise 250-300 k€ de CA apporté sur un pipe de 500 k€ ; Taïwan, Afrique du Sud et Ukraine (House) confirmés, Nigeria sous MoU, Égypte (60 k€), EIC (50/100 k€) et Suisse (60 k€) en négociation ; contrat MA CN27 non retrouvé ; RDV EIC (Ouaki x Santiago x GM) le 27/11/2026.
+summary: Mission MA pour ChangeNOW 2027 (26-28/04/2027, Grand Palais) - MA vise 250-300 k€ de CA apporté sur un pipe de 500 k€ ; Taïwan, Afrique du Sud et Ukraine (House) confirmés, Nigeria sous MoU, Égypte (60 k€), EIC (50/100 k€) et Suisse (50 k€ depuis le 30/11) en négociation ; contrat MA CN27 non retrouvé ; RDV EIC du 27/11/2026 tenu, issue non écrite.
 ---
 # ChangeNOW 2027 - Délégations internationales et pavillons (CN27)
 
 ## Statut
 Actif au 2026-11-18 : commercialisation en cours, clôture des partenariats visée « mi-décembre » ; lettres envoyées le 3/11/2026 (Drive: CN27 - ODJ et prise de note, 2026-11-16). Revue du pipe désormais dans Airtable avec commentaires à jour ; semaine du 18/11 : 4 rendez-vous (Japon, Maroc, UM6P, CCI Égypte), 6 prévus la semaine suivante (Drive: CN27 - ODJ et prise de note, 2026-11-18).
+
+- Au 2026-11-30 : offre [[presence-suisse]] refondue (Swiss AI & Data Pavilion + Forum AI & Data, 50 k€ au lieu de 70 k€ de valeur), mail de suite à [[alexandre-edelmann]] rédigé après un échange fin novembre, finalisation visée mi-décembre (Drive: CN27 - Mails personnalisés, 2026-11-30) ; deck Égypte retouché (wishlist de 11 startups égyptiennes en plus du Top 5) (Drive: MA - RDV Egypte 2810, 2026-11-30) ; briefing [[tiana]] réduit à un seul mail « Last Mile » EN et aux paragraphes régionaux (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30) ; EIC présenté comme ayant « renouvelé » avec un « partenariat renforcé » dans les textes de prospection, sans montant ni tier écrit (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30).
 
 ## Objectif
 - Client : [[changenow]] (10e édition, 26-28/04/2027, Grand Palais). Mission confiée à [[business]] depuis CN24 ; édition précédente : [[changenow-cn26]].
@@ -39,9 +41,9 @@ Montants en € HT ; « juin » = CN27 - Pipeline (2026-06-23), valeur cible CN2
 | Taïwan | Gagné : MoU signé 8/09/2026, pavillon bloqué | Taiwan House 18 m² (v1 avec LEX / v2 40 pass, délégation +8) | 40 k (valeur affichée 78 750 / 77 600) ; prépa : « 40 000€ (+ 10 000 - 20 000€) » ; final signé non trouvé ; juin 24 k (24 k) | Chiffrer package final et options, cocktail co-organisé, risque Chine | [[impact-hub-taipei]], [[rich-yu-chu-chen]], [[oliver-chang]], [[bureau-representation-taipei]] |
 | Afrique du Sud, Lesotho, Malawi | Confirmé, annoncé au kick-off 14/10/2026 | Booth 9 m², 6-7 startups du Shift Lab | 20 k (valeur 39 750, -5 000 de speaking 2026 non activé) (2026-09-02) ; juin 7,2 k (7,2 k) | Sélection des startups (Pitch Day mars 2027) ; Wesgro | [[ambassade-france-afrique-du-sud]], [[geoffroy-berson]] |
 | Nigeria | MoU B&V signé 5/10 (SL) et 13/10/2026 (ADO), sans montant | Partenariat + pavillon, sponsoring AccessBank | 20 k proposés (Fiche projet) ; juin 30 k (7 k) | Visite de Santiago à Lagos (avion présidentiel), MoU OCCE et NCCC ; « Frilosité Santi » | [[bridge-and-value]], [[abiodun-odunuga]], [[friends-of-nigeria-europe]] |
-| Égypte | Prospect avancé, RDV 28/10/2026 | Egypt House inaugurée par la ministre Manal Awad Mikhail, workshop COP18 UNCCD, LEX | 60 k « valorisée à 100 000 € » | Trouver l'entité qui finance ; rencontre Santiago x Ambassadeur Dahroug (3, 4 ou 6/11) ; déplacement GM mi/fin décembre | [[ambassade-egypte]], [[bassem-badr]] |
+| Égypte | Prospect avancé, RDV 28/10/2026 | Egypt House inaugurée par la ministre Manal Awad Mikhail, workshop COP18 UNCCD, LEX | 60 k (« valorisée à 100 000 € » au 28/10, mention absente du deck du 30/11) | Trouver l'entité qui finance ; rencontre Santiago x Ambassadeur Dahroug (3, 4 ou 6/11) ; déplacement GM mi/fin décembre | [[ambassade-egypte]], [[bassem-badr]] |
 | EIC | Renouvellement en négociation, concept note 28/10/2026 ; RDV Ouaki x Santiago en préparation (18/11) | L1 EIC Energy House 18 m² ; L2 House + Major Partner Electrification Forum | 50 k pavillon tout compris ou 100 k Forum (prépa du 18/11 ; concept note du 28/10 : 40 k ou 100 k) ; « EIC 30 k€ » dans le résumé de l'ODJ ; juin 30 k (15 k) | Finaliser la lettre Santiago (brouillon 21/10) ; RDV Ouaki x Santiago ; choix L1/L2 | [[eic]], [[stephane-ouaki]], [[paolo-bondavalli]] |
-| Suisse | Prospect chaud, concept note 28/10/2026 | AI for Impact Switzerland House 18 m² + sponsoring AI & Data Forum (27/04/2027) | 60 k ; juin 15 k | Regrouper Vaud, Innosuisse, Technopark ; contact Yachar Nafissi-Azar (ambassade) | [[presence-suisse]], [[alexandre-edelmann]] |
+| Suisse | Prospect chaud, concept note 28/10/2026, échange GM x Edelmann fin novembre, nouveau deck du 30/11/2026 | Swiss AI & Data Pavilion (L1, valorisé 40 k€, jusqu'à 6 solutions suisses) + partenaire AI & Data for Impact Forum (L2, valorisé 30 k€, 1 prise de parole Main Stage) (Drive: Switzerland X Geneva AI summit x ChangeNOW April 2027, 2026-11-30) | 50 k (au lieu de 70 k de valeur, 30/11) ; 60 k au 28/10 ; juin 15 k | Regrouper Vaud, Innosuisse, Technopark ; contact Yachar Nafissi-Azar (ambassade) | [[presence-suisse]], [[alexandre-edelmann]] |
 | Côte d'Ivoire | Proposition en cours | Partenariat + note stratégique (agence Image 7) | 10 k ; juin 30 k (10 k) | « Revoir prix/contrat avec Image 7 » (jugée « très chronophage ») | [[cote-divoire-ministere-jeunesse]], [[image-7]] |
 | Ukraine | Ukraine House confirmée (ODJ du 18/11/2026) ; proposition du 21/09/2026 | Institutional House 12 m², pavillon remisé à 17 k (-8 000) | 20 k (valeur 73 750) ; juin 16 k (16 k) | Relance | [[ukrainian-startup-fund]] |
 | Pacific Tech (Nouvelle-Calédonie) | Proposition 16/07/2026, issue inconnue | Pavillon 18 m² | 36 k (40 k -4 k « same price as in 2025 and 2026 ») ; juin 30 k (10 k) | Relance | [[pacific-tech]], [[jean-simon-chaudier]] |
@@ -100,6 +102,7 @@ Montants en € HT ; « juin » = CN27 - Pipeline (2026-06-23), valeur cible CN2
 - Rétroplanning : validation GM mardi 27/10, publipostage 28/10, validation Team Instit 29/10-3/11, envoi 3/11/2026, mails d'accompagnement et WhatsApp « pour doubler ».
 - RETEX du 5/11/2026 (Armand x Léonie, commun avec [[art-paris-2027]]) : coquilles et répétitions, manque d'anticipation ; checkpoints 1-1 par phase, matrice de lettre type, grid Airtable dédiée, « mettre la pression sur le client pour validation » (Drive: MA - RETEX Campagnes de lettres, 2026-11-05). Méthode : [[playbook-campagne-lettres]].
 
+- Au 30/11/2026, le briefing ne garde que le mail KAM EN, la grille de relance et les paragraphes-types régionaux (Europe : EIC « once again chosen ChangeNOW as its flagship platform » ; en discussion : Autriche, Belgique, Allemagne, Italie, Pays-Bas, Portugal, Suède, Suisse) ; le mail FR neutre et la séquence de relances ont été retirés (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30).
 - Relances « Last Mile » (doc mis à jour le 26/11/2026, préparé pour [[tiana]]) : mails KAM EN et FR neutre avec lien de prise de RDV, grille de relance (mettre en copie les contacts listés ; repartir du dernier échange s'il existe ; repartir de zéro si aucun échange ou dernier échange en 2025), puis séquence de relances de plus en plus fermes : « Finalising Booths and Side-Events », « Finalising World Expo and Programme » (l'allocation réservée « sera libérée » aux délégations en liste d'attente), « Startup Selection & Partnership Cutoff », et un mail « Pull the Plug » prévu ; paragraphes régionaux Europe, Afrique, Asie-Pacifique, écosystèmes français (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-26).
 - Offre d'appel du mail KAM : pour une première participation, package de 3 booths startups à 10 k€ au lieu de 15 k€, pass délégation inclus, sélection de startups possible par l'équipe Solutions ; argumentaire : de 40 à 60+ participations officielles, World Expo = 350 solutions sur 13 piliers, Africa for Change 2026 soutenu par Orange Africa (15+ délégations) (même source). Délégations présentées comme « confirmées » : Canada, Chine, Égypte, EIC, Pays-Bas, Nigeria, Afrique du Sud, Taïwan (version EN) ; Afrique du Sud, Autriche, Canada, Chine, Égypte, EIC, Nigeria, Suisse, Taïwan, Turquie, Ukraine (version FR), alors que l'Égypte, l'EIC et la Suisse sont en négociation dans le pipeline (argument FOMO, comme les « 5 pavillons, 3 déjà réservés »).
 ## Calendrier
@@ -115,6 +118,7 @@ Montants en € HT ; « juin » = CN27 - Pipeline (2026-06-23), valeur cible CN2
 - 2026-07-16 : Pacific Tech maintenu à 36 k€ (fidélisation) ; 2026-09-02 : AfS à 20 k€ avec report du speaking 2026 ; 2026-09-21 : Ukraine remisée de 8 000 € (Drive: Propale Pacific Tech ; Partnership South Africa ; Partnership Ukraine x ChangeNOW 2027).
 - 2026-10-14 : annonce publique de Taïwan et de l'AfS au kick-off, pour pousser les autres pays à confirmer tôt (Drive: Prise de Parole GM - Kick Off 1410, 2026-10-14).
 - 2026-11-24 : positionner l'EIC sur la thématique Accelerate ; pourquoi : éviter le conflit avec la China House sur l'énergie (Drive: CN - Préparation RDV Stéphane Ouaki, 2026-11-24). Voir [[decisions]].
+- 2026-11-30 : offre Suisse ramenée à 50 k€ (Swiss AI & Data Pavilion + Forum AI & Data), au lieu de 60 k€ ; pourquoi : tremplin avant le Geneva AI Summit (Drive: Switzerland X Geneva AI summit x ChangeNOW April 2027, 2026-11-30). Voir [[decisions]].
 - 2026-10-28 : calendrier de la campagne de lettres validé (envoi 3/11) et prochain kick-off le 20/01/2027 (Drive: CN - Weekly Team Instit x MA 2810, 2026-10-27).
 
 ## Prochaines étapes
@@ -132,7 +136,9 @@ Montants en € HT ; « juin » = CN27 - Pipeline (2026-06-23), valeur cible CN2
 - Égypte : financeur du pavillon, rencontre Santiago x Ambassadeur, déplacement GM (GM, AD).
 - EIC : envoyer la lettre à Stéphane Ouaki (noms des 3 startups « XX » à compléter) et faire choisir L1 ou L2 (GM).
 - Nigeria : 20 k€ et sponsoring AccessBank ; visite Lagos.
-- Suisse : concept note AI for Impact / Geneva AI Summit 2027.
+- Suisse : le mail de suite à Alexandre Edelmann (50 k€, objet « Suisse x ChangeNOW 2027 ») est-il parti ? Réponse attendue avant la mi-décembre ; speakers envisagés Alexander Ilic (ETH AI Center) ou le CEO d'Infomaniak (Drive: Switzerland X Geneva AI summit x ChangeNOW April 2027, 2026-11-30) — GM, Armand.
+- Deck « Accelerate your ecosystem » : corriger les slides KPI (« 8 » acteurs européens pour 14 noms listés) et trancher le prix du workshop (15 k€ ou 5 k€ selon les versions de la slide) avant envoi (Drive: MA - ChangeNOW April 2027 - Accelerate your ecosystem, 2026-11-30).
+- Briefing Tiana : retirer le mot de passe du compte ChangeNOW écrit en clair et le changer — GM (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30).
 - IOM : prise de parole d'Amy Pope (DG de l'IOM) à l'ODJ CN27 du 24/11, avec les points JMA et la wishlist startups VITO4Starters + Nigeria (Drive: CN27 - ODJ et prise de note, 2026-11-24).
 - Relancer IOM, Réunion, Pacific Tech après les lettres (AD), avant la deadline mi-décembre ; tenir compte de l'absence de Charlotte du 20/11 au 8/12/2026.
 - Préparer le kick-off du 20/01/2027.
@@ -151,7 +157,9 @@ Montants en € HT ; « juin » = CN27 - Pipeline (2026-06-23), valeur cible CN2
 - Grille qui fait foi (deck vs argumentaire vs séminaire) : voir [[changenow-grille-tarifaire]].
 - Dates du sommet : 26-28/04/2027 (lettres, mails KAM) ou 26-27/04/2027 (gabarit d'invitation officielle du 05/11/2026, Gmail) ? Le deck MA des forums du 23/11 dit 26-28/04, ce qui renforce cette version. À confirmer avec ChangeNOW avant tout nouvel envoi.
 
-- Les mails types « Last Mile » présentent comme « confirmées » des délégations encore en négociation (Égypte, EIC, Suisse, Autriche, Turquie, Canada, Chine) : risque si un destinataire recoupe ; à valider avant envoi par Tiana (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-26). Le mail FR dit encore « 26 au 27 avril 2027 » (voir la question sur les dates).
+- Le mail « Last Mile » EN présente toujours comme « confirmées » des délégations encore en négociation (Canada, Chine, Égypte, EIC, Pays-Bas, Nigeria, Afrique du Sud, Taïwan) : risque si un destinataire recoupe ; le mail FR (« 26 au 27 avril ») a été retiré du briefing le 30/11 (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30).
+- Issue du RDV EIC du 27/11 : Tier 1 (50 k€) ou Tier 2 (100 k€), nom Energy ou Accelerate ? Les textes du 30/11 disent l'EIC « renouvelé », mais le deck EIC n'a pas bougé et aucun montant n'est écrit (hypothèse) (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30).
+- Forum AI & Data daté « Tuesday, 26 April 2027 » dans le deck Suisse, alors que le 26/04/2027 est un lundi et la note dit 27/04 : coquille probable (Drive: Switzerland X Geneva AI summit x ChangeNOW April 2027, 2026-11-30).
 ## Documents Drive
 - CN27 - Fiche projet (1X3lyZTqxn3UudVwBLZPXkSdw3XyfBVTpCpkvapfzLkU)
 - CN27 - Fiche posture (1EHdww1bJ8er6A9TPInBRWZTf9xpApI1_RbAX_5IbEik)

@@ -3,8 +3,8 @@ title: Fondation Cartier Privatisations
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-11-25
-review_by: 2026-12-25
+updated: 2026-12-01
+review_by: 2026-12-31
 importance: 4
 supersedes: ""
 superseded_by: ""
@@ -68,6 +68,7 @@ Actif au 2026-11-25 (ODJ Ludovic et Armand) : 8 demandes traitées dans la semai
 - Extension de mission : piste [[choiseul]] Africa (« pas possible parce que pile une date », 02/11) ; synergie « invitation Art Paris » avec [[art-paris-2027]] ; plusieurs demandeurs (Carmignac, Latham & Watkins) sont aussi prospects AP27 (Drive: FC - ODJ et compte rendu ; FC - May Stats).
 
 ## Questions ouvertes
+- ODJ du 30/11/2026 (Armand) resté à l'état de modèle, KPI à « XX » ; 2 points ajoutés : « Pousser Airtable avec exemple » et « Feedback par mail » : chiffres du point et retour de Ludovic sur la migration Airtable à suivre (Drive: FC - ODJ et compte rendu, 2026-11-30).
 - Studio : « disponible à partir de juin 2027 » (ODJ du 18/11) ou « en travaux à partir de juin '27 » (ODJ du 25/11) ? Les deux ODJ disent l'inverse : à clarifier avec Ludovic (Drive: FC - ODJ et compte rendu, 2026-11-18 et 2026-11-25).
 - Montant facturé (≈ 1 800 € HT/mois ?) et facturation du dépassement (« Delta € ») ; existe-t-il un contrat ou bon de commande Richemont ?
 - Statut d'Armand Dogra (salarié, stagiaire, freelance) au regard de son compte Fondation Cartier.

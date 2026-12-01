@@ -3,19 +3,20 @@ title: UGGC Avocats
 type: entity
 status: active
 created: 2026-11-23
-updated: 2026-11-26
-review_by: 2027-05-25
+updated: 2026-12-01
+review_by: 2027-05-30
 importance: 3
 supersedes: ""
 superseded_by: ""
 sources: []
 aliases: [UGGC, UGGC Avocats]
-summary: Cabinet d'avocats parisien, prospect chaud d'Art Paris 2027 sur le secteur Promesses (~30 k€ visés) ; d'accord pour un échange le 06/11/2026, RDV tenu le 25/11/2026 avec Laure Assumpçao et Maëlle Deniaud ; budget 2027 arrêté vers mi-décembre, MA propose un « test » d'un an.
+summary: Cabinet d'avocats parisien, prospect chaud d'Art Paris 2027 sur le secteur Promesses (~30 k€ visés) ; d'accord pour un échange le 06/11/2026, RDV tenu le 25/11/2026 avec Laure Assumpçao et Maëlle Deniaud ; budget 2027 pas encore arrêté au 30/11 (décision sous 2-3 semaines), MA propose un « test » d'un an ; deck + proposition commerciale à faire valider par Art Paris avant envoi (Léonie).
 ---
 # UGGC Avocats
 
 ## En bref
 - Type : prospect (cabinet d'avocats) via [[art-paris-2027]], client [[art-paris]].
+- Statut (2026-11-30) : budget 2027 pas encore arrêté, décision dans les 2-3 semaines ; même principe que pour Renault : deck avec proposition commerciale à faire valider avant envoi, Léonie l'envoie (Drive: Art Paris 2027 - Suivi, 2026-11-30).
 - Statut (2026-11-25) : RDV tenu ; budget 2027 « pas encore arrêté », concrétisation dans 2-3 semaines après arbitrages internes ; Laure n'est intervenue jusqu'ici qu'en speaker, pas en petit-déjeuner ; sujet à porter auprès des autres associés spécialisés en art ; GM propose un « test » sur une première année, reconductible et élargissable (Drive: Art Paris 2027 - Suivi, 2026-11-25).
 - Avant (2026-11-18) : RDV fixé au mercredi 25/11/2026 à 16h30, invitation envoyée par GM le 18/11 (Gmail: Art Paris Avril 2027 - Lettre de Guillaume Piens, Valentine et Julien Lecêtre, 2026-11-18).
 

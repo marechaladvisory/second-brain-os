@@ -3,8 +3,8 @@ title: Grille tarifaire ChangeNOW (CN25-CN27)
 type: concept
 status: active
 created: 2026-11-18
-updated: 2026-11-27
-review_by: 2027-11-27
+updated: 2026-12-01
+review_by: 2027-12-01
 importance: 4
 supersedes: ""
 superseded_by: ""
@@ -42,6 +42,7 @@ Prix de l'offre [[changenow]] vendue par MA aux acteurs publics, tous HT. Les ho
 - Autres prix cités : booth dédié 9 m² 16 000 € ; bilatérale 1 000 € ; 2 500 €/m² et corner à 4 000 € (« 16.000 pour 4 ») annoncés aux Belges (Drive: CN27 - Préparation rdv prospects, 2026-10-14).
 - Sponsoring thématique, « MAJOR PARTNER PRICING CANNOT BE REDUCED » (Drive: MA - Sponsoring Options 2027, 2026-11-04) :
   - Electrification Forum et AI & Data for Impact Forum : 40 k€ / 65 k€ (+15 k€ de side-event, soit 55 / 80 k€).
+  - Offre Suisse du 30/11/2026 : partenariat AI & Data for Impact Forum valorisé 30 k€ (1 prise de parole Main Stage) et Swiss AI & Data Pavilion valorisé 40 k€, le tout proposé à 50 k€ (valeur 70 k€), sous la grille Forums 40/65 k€ (Drive: Switzerland X Geneva AI summit x ChangeNOW April 2027, 2026-11-30).
   - Cities Programme : 6 k€ / 25 k€ ; Africa for Change : 10 / 30 / 55 k€.
   - Confirmé dans le deck « MA - Forums ChangeNOW 2027 » du 23/11/2026 : Electrification et AI & Data à 40 k€ (Partner) / 65 k€ (Major Partner) HT, +15 k€ de side event ; pitch AI & Data en partenariat avec Plasseraud IP ; Impact Finance Forum (1,5 jour, 26-27/04/2027) à 20 k€ (Investor Partner) / 50 k€ (Major Impact Finance Partner) HT, programme avec un « Partner Event : Fondation Prince Albert II » (Drive: MA - Forums ChangeNOW 2027, 2026-11-23).
   - Inclusion & AccessAbility : 35 / 60 / 75 k€ ; Impact Finance Forum : 20 / 50 k€ ; Funds for Change : 30 / 15 / 15 (10 sans prise de parole) / 10 k€.
@@ -72,6 +73,6 @@ Prix de l'offre [[changenow]] vendue par MA aux acteurs publics, tous HT. Les ho
 
 ## Contradictions non tranchées
 - Pavillons CN27 : 25/40/50 k€ (séminaire 27/05/2026) contre Institutional House 24/36/48 k€ (Outil commercial, 2026-10-21) et « from €40,000 » pour 18 m² (deck, 2026-11-12). Le deck est le plus récent.
-- Workshop : 5 k€ (deck MA290726, 2026-11-12) contre 15 k€ (argumentaire, 2026-11-02 ; deck AFC, 2026-08-26). Country meetup : 10 k€ (deck) contre 8 k€ (argumentaire).
+- Workshop : 15 k€ dans 2 versions de la slide prix et 5 k€ dans les 2 dernières du deck de travail « MA - ChangeNOW April 2027 - Accelerate your ecosystem » (Drive, 2026-11-30), toujours non tranché. Workshop : 5 k€ (deck MA290726, 2026-11-12) contre 15 k€ (argumentaire, 2026-11-02 ; deck AFC, 2026-08-26). Country meetup : 10 k€ (deck) contre 8 k€ (argumentaire).
 - Pass : Summit 590 € et Investor 490 € (règles du 16/12/2024) contre Summit 490-590 € et Investor 590 € (prospection 2026).
 - Les decks envoyés en juin 2026 (EYDK, ITA, Réunion, Suisse) portent des prix plus bas que la grille actuelle : offres réellement transmises inconnues.

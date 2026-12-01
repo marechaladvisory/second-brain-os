@@ -3,20 +3,21 @@ title: European Innovation Council
 type: entity
 status: active
 created: 2026-11-18
-updated: 2026-11-27
-review_by: 2027-05-26
+updated: 2026-12-01
+review_by: 2027-05-30
 importance: 4
 supersedes: ""
 superseded_by: ""
 sources: []
 aliases: [EIC, EISMEA, EIC Summit]
-summary: Agence européenne de l'innovation ; client de ChangeNOW via MA depuis CN26 (premier partenariat, 15 k€ selon le reporting), proposition CN27 du 25/11/2026 à 50 k€ (EIC Energy House) ou 100 k€ (avec l'Electrification Forum), RDV avec Stéphane Ouaki le 27/11/2026 ; prescripteur de startups pour l'offre Open Doors.
+summary: Agence européenne de l'innovation ; client de ChangeNOW via MA depuis CN26 (premier partenariat, 15 k€ selon le reporting), proposition CN27 du 25/11/2026 à 50 k€ (EIC Energy House) ou 100 k€ (avec l'Electrification Forum), RDV avec Stéphane Ouaki tenu le 27/11/2026 (issue non écrite) ; prescripteur de startups pour l'offre Open Doors.
 ---
 # European Innovation Council
 
 ## En bref
 - Type : client via [[changenow]] (institution européenne, EIC / EISMEA) et prescripteur.
 - Relation : premier partenariat à CN26 obtenu par MA ; renouvellement CN27 en négociation ; [[paolo-bondavalli]] est vu comme prescripteur pour [[offre-open-doors-startups]].
+- Statut (2026-11-30) : deck « EIC x ChangeNOW 2711 » inchangé après le RDV (Tier 1 « EIC Energy House » 50 k€, Tier 2 + Electrification Forum 100 k€) (Drive: EIC x ChangeNOW 2711, 2026-11-30). Hypothèse : les textes de prospection MA du 30/11 disent que l'EIC a « renouvelé sa confiance » avec un « partenariat renforcé », issue positive possible ou simple argument ; aucun montant ni tier écrit (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30).
 - Statut (2026-11-26) : prospect CN27, RDV Stéphane Ouaki × Santiago × GM le vendredi 27/11/2026 **en visioconférence** (Drive: CN - Préparation RDV Stéphane Ouaki, 2026-11-26) ; Santiago ouvre sur le 10e anniversaire et les Summits, GM montre la vidéo ChangeNOW (Ouaki n'est jamais venu) et les photos de pavillons si nécessaire. Deck final : wishlist « Top 5 EIC Solutions » choisie par ChangeNOW, toutes énergie et stockage (AELECTRA, HIPERZAB, Sulphurreal, VanillaFlow, ReZilient), Tier 1 « EIC Energy House » 50 k€, Tier 2 + Major Sponsor de l'Electrification Forum 100 k€ (Drive: EIC x ChangeNOW 2711, 2026-11-26). Argument UE : à CN26, 27 nationalités, 330 startups européennes sélectionnées, 291 speakers, 11 délégations (même prépa).
 - Offre du 25/11 : Tier 1 « EIC Energy House » 50 k€ (1 des 5 pavillons sur 60 acteurs publics partenaires, inauguration officielle, jusqu'à 6 startups co-sélectionnées, matchmaking corporates) ; Tier 2 100 k€ avec Major Sponsor de l'Electrification Forum (jury du pitch, discours d'ouverture, tables rondes fermées, International Delegation Breakfast) ; wishlist des 6 startups encore en XX (Drive: EIC x ChangeNOW 2711, 2026-11-25). Priorités EIC rappelées : matchmaking corporate-startup au-delà de la série A (Corporate Partnership Programme), internationalisation vers l'Asie et l'Europe de l'Est.
 - Stats EU x CN26 : 27 nationalités, 330 startups sélectionnées, 291 speakers, 11 délégations ; Releaf Paper (startup EIC) y a rencontré un fonds ukrainien de 50 M€ (même source prépa).

@@ -1,34 +1,31 @@
 # hot.md (rewritten daily by brain-daily, max 500 words)
-Updated 2026-11-27 (veille Drive jusqu'au 26/11 18:25 UTC, file vide ; Gmail arrêté au 23/11 08:51 UTC, connecteur absent des runs du 24 au 27/11).
+Updated 2026-12-01 (veille Drive jusqu'au 30/11 17:40 UTC ; Gmail arrêté au 23/11 08:51 UTC, connecteur absent des runs depuis le 24/11).
 
 ## Cette semaine
-- Ven 27/11 : RDV [[eic]] avec [[stephane-ouaki]], Santiago Lefebvre et GM **en visioconférence** ([[changenow-cn27]]) : Energy House 50 k€ / + Electrification Forum 100 k€ ; Renault présente l'opportunité AP27 à sa direction.
-- Lun 30/11 : RDV [[cma-cgm]] (GOA) avec Assia, qui pitche Station F (mail préparé le 26/11, à confirmer) ; visio [[renault]] 16h30 « à confirmer » par Renault.
-- Mar 1/12 : RDV [[axa]] à 14h avec Ariane Portier (pôle Nature) pour le GOA.
+- Mar 1/12 : RDV [[axa]] à 14h avec Ariane (pôle Nature) pour le GOA ; [[paris-economic-forum-2026]] (1-2/12).
+- Ven 4/12 : visio [[fondation-prince-albert-ii]] à 9h30.
+- 5-6/12 : fin des envois de lettres (départ de Léonie mi-décembre).
 
 ## Priorities
-- [[art-paris-2027]] : aucun partenaire signé. Deck Renault final du 26/11 (10 véhicules/jour + 30 k€, Art Car autorisée dans la nef ou Promenoir Nord 50 k€ HT) ; rencontre du 10/12 17h30 en option. [[uggc]] : budget mi-décembre, « test » d'un an. Refus : August Debouzy, Matmut.
-- [[changenow-cn27]] : clôture mi-décembre ; relances « Last Mile » prêtes pour [[tiana]] (offre d'appel 3 booths à 10 k€ au lieu de 15 k€) ; Italie, Égypte, Suisse en cours.
-- [[global-ocean-accelerator]] : aucun sponsor ; CMA CGM 30/11, AXA 1/12, [[fondation-prince-albert-ii]] 4/12 ; MSC avant janvier.
+- [[global-ocean-accelerator]] : aucun sponsor. RDV [[cma-cgm]] tenu le 30/11 (Caroline Roux, Vanessa Van Houtte) : Tier 1 présenté à 300 k€/an ; suite = deck budgété Tier 1/Tier 2, puis 2e call après alignement avec ZEBOX. RDV [[esa]] tenu le 30/11 ([[selima-ben-mustapha]]) : ESA en « knowledge partner », pas en financeur. Budget kickstart revu à 301 888 €.
+- [[art-paris-2027]] : aucun partenaire signé. [[renault]] : deck envoyé le 26/11, retour attendu après sa réunion de direction du 27/11, espace à trancher (nef ou escalier nord) ; réunion du 10/12 17h30 à confirmer. [[uggc]] : budget sous 2-3 semaines, deck à valider puis envoyer. Entrants : BYD, DS, Hiscox. AFBA décalé au 15/12.
+- [[changenow-cn27]] : clôture mi-décembre. [[presence-suisse]] : offre à 50 k€ (Swiss AI & Data Pavilion + Forum), mail de suite à Edelmann rédigé. Égypte : deck retouché, financeur toujours inconnu. EIC : issue du RDV du 27/11 non écrite.
 - [[centre-pompidou-metz-mecenat]] : lettres avant le 6/12.
-- [[recrutement-janvier-2027]], [[choiseul-cotonou-2027]], [[fondation-cartier-privatisations]] : sans nouveauté.
 
-## Engagements en retard (non vérifiables sans Gmail)
-- Répondre à Apple France : en attente depuis le 16/11.
-- Revenir vers les 9 candidats du 10/11 : réponse promise le 12/11.
+## En retard (invérifiable sans Gmail)
+- Apple France (depuis le 16/11) ; 9 candidats du 10/11 (réponse promise le 12/11).
 
 ## Échéances
-- 1-2/12 : [[paris-economic-forum-2026]] ; 4/12 : FPA2, AFBA ; 5-6/12 : fin des lettres ; 9/12 : demo day AlUla ; 10/12 : Renault (option) ; mi-décembre : UGGC, départ de Léonie, deadline CN27.
+- 1-2/12 : PEF ; 4/12 : FPA2 ; 5-6/12 : fin des lettres ; 9/12 : demo day AlUla ; 10/12 : Renault chez Art Paris ; 15/12 : petit-déjeuner AFBA ; mi-décembre : UGGC, Suisse, deadline CN27, départ de Léonie.
 
 ## Open loops
-- EIC : compte rendu du RDV du 27/11 ; « Energy House » présenté malgré la décision Accelerate du 24/11.
-- CN27 : les mails « Last Mile » disent « confirmées » des délégations encore en négociation (Égypte, EIC, Suisse…) et le mail FR garde « 26-27 avril » : à valider avant envoi.
-- Renault : deck parti le 26/11 au soir ? Retrait de l'affichage et de la bâche des contreparties : demandé par Art Paris ? 10 véhicules/jour vs 30-40 demandés.
-- AP27 : brunch niveau 2 à 100 ou 150 invités ?
-- GOA : palier écosystème 30 k€ ou 50 k€ ? Coalition New Energies de CMA CGM (Renault, Michelin, Engie…) comme levier d'intros ?
-- CPM : qui est « Pascal » (retraite dans un mois) ?
+- GOA : schéma présenté à CMA CGM (« contrat Station F ↔ corporates, avec présence de MA ») vs décision du 11/10 (Station F contracte avec GM) : quelle rémunération pour MA ? Demo Day 15 k€ (budget) vs 25 k€ (offre Tier 1).
+- EIC : Tier 1 ou Tier 2, Energy ou Accelerate ? Les textes de prospection disent l'EIC « renouvelé » sans montant.
+- CN27 : le mail « Last Mile » EN présente encore comme « confirmées » des délégations en négociation ; slides KPI du deck « Accelerate your ecosystem » à corriger ; workshop 5 ou 15 k€.
+- Sécurité : mots de passe en clair dans « CN27 - Mail pour Tiana + calendly » (compte ChangeNOW) et « MA - PROCESS ».
 
 ## Decisions this week
+- 2026-11-30 CN27 : offre Suisse ramenée à 50 k€ (au lieu de 60 k€).
+- 2026-11-30 MA : PDF des lettres publipostées via ILovePDF.
 - 2026-11-25 AP27 : offre Renault en package unique + options ; UGGC en « test » d'un an.
-- 2026-11-24 CN27 : EIC positionné sur Accelerate (conflit China House sur l'énergie).
-- 2026-11-23 GOA : « cranter » les jalons avec Station F ; pousser MSC avant janvier.
+- 2026-11-24 CN27 : EIC positionné sur Accelerate.

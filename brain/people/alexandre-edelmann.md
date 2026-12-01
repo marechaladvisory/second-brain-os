@@ -3,14 +3,14 @@ title: Alexandre Edelmann
 type: entity
 status: active
 created: 2026-11-18
-updated: 2026-06-23
-review_by: 2026-12-20
+updated: 2026-12-01
+review_by: 2027-05-30
 importance: 3
 supersedes: ""
 superseded_by: ""
 sources: []
 aliases: []
-summary: Head of Presence Switzerland, contact personnel de GM (tutoyé) ; porte d'entrée du projet de pavillon suisse « AI for Impact House » à 60 k€ pour ChangeNOW 2027.
+summary: Head of Presence Switzerland, contact personnel de GM (tutoyé) ; porte d'entrée du partenariat suisse de ChangeNOW 2027 (offre du 30/11/2026 : Swiss AI & Data Pavilion + Forum à 50 k€, voir [[presence-suisse]]).
 ---
 # Alexandre Edelmann
 

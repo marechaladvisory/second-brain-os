@@ -3,8 +3,8 @@ title: Process internes MA
 type: concept
 status: active
 created: 2026-11-18
-updated: 2026-11-19
-review_by: 2027-11-19
+updated: 2026-12-01
+review_by: 2027-12-01
 importance: 4
 supersedes: ""
 superseded_by: ""
@@ -63,7 +63,18 @@ Synthèse des règles écrites de fonctionnement de [[business]]. Source princip
 ## Projets et reporting
 - Fiche process projet : le projet commence par le paramétrage de l'interface Airtable ; le closing comprend lettres et mails types, recettage Airtable, RETEX, reporting et identification d'opportunités commerciales MA (Drive: MA - PROCESS, 2026-11-15).
 - CRP (compte rendu de prospection, structure du 07/08/2026) : 1) KPI, 2) debrief par compte (pas par cluster), 3) arbitrages et besoins de GM ; « le CRP n'est pas une todo » ; deux bullets par compte (avancement significatif / next steps concrets) (même source).
-- Publipostage : Airtable (PDF + automation Gmail), Google Docs + Sheets (Autocrat / Document Studio) ou Word + Excel (même source). Méthode complète : [[playbook-campagne-lettres]].
+- Publipostage : Airtable (PDF + automation Gmail), Google Docs + Sheets (Autocrat / Document Studio) ou Word + Excel (même source). Méthode complète : [[playbook-campagne-lettres]] ; section « Campagne Lettres » ajoutée au manuel le 30/11, PDF finaux via ILovePDF (Drive: MA - PROCESS, 2026-11-30).
+- Tutoriel Airtable (30/11) : l'export natif « Télécharger en PDF » ne traite qu'une fiche brute à la fois ; lettre mise en page = add-on du marketplace (type Merge Field) ; envoi en masse = automation : grid « Campagne Publipostage » (identification, prénom, email, PDF, statut À envoyer/Envoyé, case Envoyer), déclencheur case cochée + statut À envoyer + PDF et email non vides, action « Send email via Gmail » (Cc à la main, prénom inséré, PDF joint) puis « Update Record » vers Envoyé ; tester sur une ligne contact MA avant de passer l'automation sur ON (accès back office requis). Google Docs + Sheets : balises entre chevrons au nom exact des en-têtes, vérifier un échantillon (accents, champs vides) ; Word + Excel : « Aperçu des résultats » avant « Terminer et fusionner » (Drive: MA - PROCESS, 2026-11-30).
+
+## Ajouts du 2026-11-30
+- Nouvelle adresse mail au nom de GM : [[leonie-vankemmel]] l'utilise pour les premiers contacts puis passe le relais à l'adresse « international », GM en copie systématique ; filtres Gmail vers les dossiers « Léonie » et « Armand » ; modèles de réponse d'absence EN qui renvoient vers GM (Drive: MA - PROCESS, 2026-11-30).
+- Partage d'un deck Slides à un externe : rôle Lecteur, téléchargement/impression/copie désactivés, lien terminé par /present ou /preview, test en navigation privée (Drive: MA - PROCESS, 2026-11-30).
+- Nouvelle grid Airtable : proposer d'abord les colonnes dans un spreadsheet du workspace MA (nom, type, utilité, regroupement, tri) (Drive: MA - PROCESS, 2026-11-30).
+- ODJ et CR : ligne Airtable « Suivi » avec le lien du fichier ; premiers insights par WhatsApp, puis mise en validation ; « si urgence => call GM » (Drive: MA - PROCESS, 2026-11-30).
+- Créneaux ORDV : retirer les invités non concernés sans notification, changer le titre, prévenir GM quand un ORDV est supprimé ; un RDV annulé repasse en ORDV avec toute l'équipe ; RDV complexes ou très importants : confirmation la veille ou le jour J par mail avec le lien visio, invitations modifiables par l'équipe (Drive: MA - PROCESS, 2026-11-30).
+- Traçabilité des recherches (méthode, sources, prompts IA) dans la colonne CR Airtable ; toute pièce reçue d'un client est mise en validation auprès de GM avec un résumé via la bibliothèque Airtable ; colonne et prompt IA dans Airtable pour préparer les relances (Drive: MA - PROCESS, 2026-11-30).
+- Contacts Airtable : prudence sur les copier-coller de masse (« même si vous faites CTRL Z, c'est trop tard »), champ Langue vide si inconnu ; recherche d'emails par extrapolation du format de l'organisation, LinkedIn, mentions légales (Drive: MA - PROCESS, 2026-11-30).
+- WhatsApp Business : label posé dès la création d'un groupe, réponses rapides tenues à jour (« pas de "Happy New Year" passé mi-janvier ») (Drive: MA - PROCESS, 2026-11-30).
 
 ## LinkedIn
 - Process du 24/06/2026 : brief avec 1 objectif, hook prioritaire, 3-4 idées, CTA, émojis « less is more » ; validation client + GM ; publication le dimanche ou le lundi à 8 h, sur le profil perso d'abord puis la page MA (les profils perso surperforment) ; engagement dans la première heure ; message WhatsApp de relais ; mesure (impressions, engagement, DM, leads) ; batching de 4-6 posts par mois (Drive: MA - PROCESS, 2026-11-15).
@@ -99,7 +110,9 @@ Synthèse des règles écrites de fonctionnement de [[business]]. Source princip
 
 ## Questions ouvertes
 - Durée standard des visios : 20 ou 30 min ?
-- « MA - PROCESS » contient un mot de passe en clair et « MA - Recrutement Janvier 2027 - Mail » les identifiants JobTeaser : à retirer et à placer dans un gestionnaire de mots de passe.
+- Recrutement : l'offre est relayée par WhatsApp « au board advisory et contacts » ; seul Eric Grebille est nommé : composition du board advisory et rôle d'Eric Grebille à confirmer (hypothèse) (Drive: MA - PROCESS, 2026-11-30).
+- Durée des visios : 20 ou 30 min, toujours non tranché dans la version du 30/11 (Drive: MA - PROCESS, 2026-11-30).
+- « MA - PROCESS » contient (encore au 30/11) un mot de passe en clair et « MA - Recrutement Janvier 2027 - Mail » les identifiants JobTeaser : à retirer et à placer dans un gestionnaire de mots de passe.
 - « MA - Process préparation RDV » (titre seul) et « Matrice MA » (vide) : à compléter ou supprimer.
 - Composition du board advisory (relais recrutement).
 

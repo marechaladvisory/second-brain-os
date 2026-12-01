@@ -1,6 +1,8 @@
-# people/ index (generated 2026-11-27, 63 notes)
+# people/ index (generated 2026-12-01, 64 notes)
 
 ## active
+- [[alexandre-edelmann]] (updated 2026-12-01, imp 3): Head of Presence Switzerland, contact personnel de GM (tutoyé) ; porte d'entrée du partenariat suisse de ChangeNOW 2027 (offre du 30/11/2026 : Swiss AI & Data Pavilion + Forum à 50 k€, voir [[presence-suisse]]).
+- [[selima-ben-mustapha]] (updated 2026-12-01, imp 2): Chargée des projets d'observation de la Terre à l'Agence spatiale suédoise et cheffe de la délégation suédoise au Program Board Earth Observation de l'ESA ; interlocutrice ESA du Global Ocean Accelerator (RDV du 30/11/2026).
 - [[stephane-ouaki]] (updated 2026-11-27, imp 3): Chef de département à l'EIC / EISMEA ; destinataire de la proposition CN27 (EIC Energy House 50 k€ ou 100 k€ avec l'Electrification Forum, offre du 25/11/2026) et d'une lettre de Santiago Lefebvre datée du 21/10/2026.
 - [[tiana]] (updated 2026-11-27, imp 3): Assistante externe basée à Madagascar (Tiana Randria d'après son nom affiché) : traitement de masse de la base Airtable de MA, puis, depuis le 12/11/2026, logistique candidats du recrutement janvier 2027 depuis la boîte de GM (« Assistante de Guillaume Maréchal ») ; renfort possible sur Cotonou ; statut non écrit.
 - [[majid-boustany]] (updated 2026-11-24, imp 3): Fondateur de la Francis Bacon MB Art Foundation, grand mécène de l'École du Louvre (bibliothèque, amphithéâtre qui porte son nom) et membre du CA du FEDL.
@@ -54,7 +56,6 @@
 - [[rose-may-lucotte]] (updated 2026-07-23, imp 4): Cofondatrice et Deputy Executive Director de ChangeNOW ; valide les grandes orientations (Africa for Change, tiering) et reçoit avec Santiago les remerciements de fin d'édition de MA.
 - [[madelie-guicheron]] (updated 2026-07-13, imp 2): Assistante de Claire Barbillon à l'École du Louvre (agenda, COMEX) ; relais de MA pour la logistique.
 - [[audrey-chazal]] (updated 2026-07-02, imp 3): Freelance MA sur la campagne de l'École du Louvre, présentée comme « responsable du développement international à l'École du Louvre » ; tient 4 comptes clés (dont Bank of America et Joan Mitchell).
-- [[alexandre-edelmann]] (updated 2026-06-23, imp 3): Head of Presence Switzerland, contact personnel de GM (tutoyé) ; porte d'entrée du projet de pavillon suisse « AI for Impact House » à 60 k€ pour ChangeNOW 2027.
 - [[carole-tankeu]] (updated 2026-06-23, imp 2): Cofondatrice de l'African Women Presence Initiative (AWPI), co-initiatrice d'Africa for Change avec ChangeNOW.
 - [[maryann-kahindi-picard]] (updated 2026-06-23, imp 2): Co-initiatrice d'Africa for Change (ChangeNOW) ; rattachée à Ubuntuness ou cofondatrice de l'African Women Presence Initiative selon les sources.
 - [[sebastien-louvet]] (updated 2026-05-31, imp 3): Organisateur de la table ronde G7 de Waves of Change du 01/06/2026, que GM a modérée ; ex-secrétaire général du MEDEF (2013-2019) ; tutoyé.

@@ -643,3 +643,207 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - open_loops: CONFLICT clients/eic.md: RDV du 27/11 « au Terminus Nord » vs « Visioconférence » dans la prépa du 26/11 ; CONFLICT people/stephane-ouaki.md: même écart ; compte rendu du RDV du 27/11 à capter
 - verbatim: 
 - result: clients/eic.md, people/stephane-ouaki.md, projects/changenow-cn27/about.md
+
+## q-20261201-062048 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1b6I6SHFjOnoY0m22USLLDxGNRrs_fxYTUUZDDpOIC58@2026-11-30T16:28:04.696Z
+- certainty: fact
+- entities: art-paris-2027; renault; uggc; diptyque; aesop; byd; ds-automobiles; hiscox; afba; apple; isabel-marant; guillaume-robic; leonie-vankemmel; justin-lagniez; audrey-keita; guillaume-piens; eabc; jason-collins; christina-campbell; facef
+- facts: Point bimensuel du 30/11/2026 : deck Renault envoyé le jeudi 26/11 au soir pour la réunion de direction de Renault du vendredi 27/11, retour attendu (Drive: Art Paris 2027 - Suivi, 2026-11-30); Renault : discussion en cours sur l'espace (voiture seule, ou voiture plus une expo de la collection Renault) ; Guillaume Robic préfère un emplacement dans la nef plutôt que sous l'escalier nord (Drive: Art Paris 2027 - Suivi, 2026-11-30); Diptyque : Aesop les gêne, donc ni partenariat officiel ni stand ; alternatives : privatisation de visites ou sponsoring thématique Australie (Drive: Art Paris 2027 - Suivi, 2026-11-30); BYD et DS : 2 demandes entrantes reçues par Art Paris ; contact DS : Fanny Harcaut (Drive: Art Paris 2027 - Suivi, 2026-11-30); UGGC Avocats : budget 2027 pas encore arrêté, décision dans les 2-3 semaines ; deck avec proposition commerciale à faire valider avant envoi, comme pour Renault (Drive: Art Paris 2027 - Suivi, 2026-11-30); Hiscox : privatisation en cours (demande entrante) (Drive: Art Paris 2027 - Suivi, 2026-11-30); Australie (GR) : AFBA via Frédéric, mis en relation par l'ancien ambassadeur d'Australie en France, en contact avec la responsable VIP d'Art Paris ; petit-déjeuner prévu le 15/12/2026 (Drive: Art Paris 2027 - Suivi, 2026-11-30); Jason Collins, patron de l'European Australian Business Council (EABC) : contact à activer (Drive: Art Paris 2027 - Suivi, 2026-11-30); entreprises australiennes contactées par WhatsApp par GR : Qantas, Telstra, EOS, Aurora, CSL Limited, Fortescue, Altation, Macquarie, Westfield, IMZ, MA Financial Group, AMT (Drive: Art Paris 2027 - Suivi, 2026-11-30); Christina Campbell, grande mécène des musées parisiens : en contact avec GR (Drive: Art Paris 2027 - Suivi, 2026-11-30); FACEF (organisme culturel) : à contacter (Drive: Art Paris 2027 - Suivi, 2026-11-30); Apple : contact via Isabel Marant et Julien (Trosdorf), rendez-vous à caler (Drive: Art Paris 2027 - Suivi, 2026-11-30); réunion chez Art Paris proposée le 10/12/2026 à 17h30 : invitation à envoyer, disponibilité d'Audrey et de Guillaume Piens à confirmer (Drive: Art Paris 2027 - Suivi, 2026-11-30)
+- decisions: 
+- open_loops: Léonie : envoyer deck et proposition commerciale à UGGC Avocats ; Justin : clarifier avec Audrey l'origine des contacts BYD et DS ; Léonie : mettre à jour la liste Australie sur Airtable et la partager avec Audrey et l'équipe VIP d'Art Paris ; Justin : confirmer Audrey et Guillaume Piens pour le 10/12 17h30 ; Renault : retour après la réunion de direction du 27/11, espace à trancher (nef ou escalier nord, voiture seule ou avec collection) ; CONFLICT projects/art-paris-2027/about.md : petit-déjeuner AFBA le 04/12/2026 vs le 15/12/2026 (Suivi du 30/11)
+- verbatim: 
+- result: projects/art-paris-2027/about.md, clients/renault.md, clients/uggc.md
+
+## q-20261201-062049 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1b6I6SHFjOnoY0m22USLLDxGNRrs_fxYTUUZDDpOIC58@2026-11-30T16:28:04.696Z
+- certainty: hypothesis
+- entities: art-paris-2027; renault; aesop; diptyque
+- facts: La visio Renault du lundi 30/11 à 16h30 n'apparaît pas dans le point du 30/11 : tenue ou non, rien ne le dit (Drive: Art Paris 2027 - Suivi, 2026-11-30); « Aesop les embête » : concurrence Diptyque/Aesop qui bloquerait une offre officielle pour Diptyque, à garder en tête pour la relance d'Aesop (Drive: Art Paris 2027 - Suivi, 2026-11-30)
+- decisions: 
+- open_loops: vérifier si la visio Renault du 30/11 a eu lieu
+- verbatim: 
+- result: projects/art-paris-2027/about.md (questions ouvertes)
+
+## q-20261201-062050 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1rkj_SJMiMrrEJgdjq7bmtzKbe5AX9wL6oSqxkk5SfLs@2026-11-30T11:13:15.768Z
+- certainty: hypothesis
+- entities: fondation-cartier-privatisations; ludovic-toutain
+- facts: L'ODJ du 30/11/2026 (Armand) n'est qu'un modèle, KPI encore à « XX » ; 2 points ajoutés : « Pousser Airtable avec exemple » et « Feedback par mail » (Drive: FC - ODJ et compte rendu, 2026-11-30)
+- decisions: 
+- open_loops: FC : chiffres du point du 30/11 et retour de Ludovic sur la migration Airtable à suivre
+- verbatim: 
+- result: projects/fondation-cartier-privatisations/about.md (questions ouvertes)
+
+## q-20261201-062105 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1pJu6qxaaCqALQrDJixPyOFv_El2bxbeOc-bCkFdp3nQ@2026-11-30T10:19:27.340Z
+- certainty: fact
+- entities: playbook-campagne-lettres; process-ma; art-paris-2027
+- facts: Phase 3, étape 7 de la méthode : « Dernière modification et publipostage PDF - ILovePDF » (outil PDF retenu pour les lettres) (Drive: MA - RETEX Campagnes de lettres, 2026-11-30); étape 5 : tutoriel de publipostage Airtable et Excel rangé dans MA - PROCESS (Drive: MA - RETEX Campagnes de lettres, 2026-11-30); grid Airtable de campagne : préciser les colonnes exactes et le but de certaines (Drive: MA - RETEX Campagnes de lettres, 2026-11-30); les checkpoints 1-1 servent aussi à recueillir les personnalisations (liens personnels avec chaque destinataire) (Drive: MA - RETEX Campagnes de lettres, 2026-11-30); la matrice de lettre type fixe aussi l'emplacement du logo ; la lettre AP27 faisait au départ 3 à 4 pages avant d'être ramenée à 2 (Drive: MA - RETEX Campagnes de lettres, 2026-11-30); rétroplanning de validation et de production établi ensemble, à revoir en cas de retard d'un côté ou de l'autre (Drive: MA - RETEX Campagnes de lettres, 2026-11-30)
+- decisions: PDF des lettres publipostées produits avec ILovePDF | why: dernière étape de la phase 3 dans la méthode RETEX
+- open_loops: Playbook : la question « tutoriel de publipostage et outil PDF à documenter » est réglée (tutoriel dans MA - PROCESS, outil ILovePDF)
+- verbatim: 
+- result: wiki/playbook-campagne-lettres.md, decisions.md
+
+## q-20261201-062106 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1-ZaW5LACf_FDXQ8syi_4aRD6wyWg7B30GB_VVc94nzc@2026-11-30T10:20:25.263Z
+- certainty: fact
+- entities: process-ma; playbook-campagne-lettres; leonie-vankemmel
+- facts: MA - PROCESS contient une section « Campagne Lettres » (4 phases et process du RETEX, publipostage PDF avec ILovePDF) (Drive: MA - PROCESS, 2026-11-30); publipostage Airtable : l'export natif « Télécharger en PDF » ne traite qu'une fiche brute à la fois ; pour une lettre mise en page il faut un add-on (type Merge Field), et pour la masse une automation avec intégration tierce (Drive: MA - PROCESS, 2026-11-30); automatisation d'envoi Airtable (accès back office requis) : grid « Campagne Publipostage » (identification, prénom, email, PDF, statut À envoyer/Envoyé, case Envoyer) ; déclencheur case cochée + statut À envoyer + PDF et email non vides ; action « Send email via Gmail » puis « Update Record » vers Envoyé ; test sur une ligne contact MA avant de passer l'automation sur ON (Drive: MA - PROCESS, 2026-11-30); Google Docs + Sheets : balises entre chevrons au nom des en-têtes de colonnes, vérification d'un échantillon (accents, champs vides) ; Word + Excel : « Aperçu des résultats » avant « Terminer et fusionner » (Drive: MA - PROCESS, 2026-11-30); nouvelle adresse mail au nom de GM : Léonie l'utilise pour les premiers contacts puis passe le relais à l'adresse « international », GM en copie systématique ; filtres Gmail vers les dossiers « Léonie » et « Armand » (Drive: MA - PROCESS, 2026-11-30); partage d'un deck Slides à un externe : rôle Lecteur, téléchargement/impression/copie désactivés, lien en /present ou /preview, test en navigation privée (Drive: MA - PROCESS, 2026-11-30); création d'une grid Airtable : proposer d'abord les colonnes dans un spreadsheet (nom, type, utilité, regroupement, tri) (Drive: MA - PROCESS, 2026-11-30); ODJ et CR : ligne Airtable « Suivi » avec le lien du fichier, premiers insights par WhatsApp puis mise en validation ; « si urgence => call GM » (Drive: MA - PROCESS, 2026-11-30); créneaux ORDV : retirer les invités non concernés sans notification, changer le titre, prévenir GM quand un ORDV est supprimé ; un RDV annulé repasse en ORDV avec toute l'équipe (Drive: MA - PROCESS, 2026-11-30); RDV complexes ou très importants : confirmation la veille ou le jour J par mail avec le lien visio ; invitations modifiables par l'équipe (Drive: MA - PROCESS, 2026-11-30); traçabilité des recherches (méthode, sources, prompts IA) dans la colonne CR Airtable ; toute pièce reçue d'un client mise en validation auprès de GM avec un résumé via la bibliothèque Airtable (Drive: MA - PROCESS, 2026-11-30); contacts Airtable : prudence sur les copier-coller de masse, champ Langue vide si inconnu (Drive: MA - PROCESS, 2026-11-30); WhatsApp Business : label posé dès la création d'un groupe, réponses rapides tenues à jour (Drive: MA - PROCESS, 2026-11-30)
+- decisions: 
+- open_loops: MA - PROCESS contient toujours un mot de passe en clair (section nouvelle adresse mail de GM) au 2026-11-30 : à retirer ; durée des visios non tranchée : « RDV de 20 min - nouvelle norme » vs « privilégier 30 min »
+- verbatim: 
+- result: wiki/process-ma.md
+
+## q-20261201-062107 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1-ZaW5LACf_FDXQ8syi_4aRD6wyWg7B30GB_VVc94nzc@2026-11-30T10:20:25.263Z
+- certainty: hypothesis
+- entities: process-ma; recrutement-janvier-2027
+- facts: Section Recrutement : l'offre est relayée par WhatsApp « au board advisory et contacts » ; seul Eric Grebille est nommé, rôle exact non précisé (Drive: MA - PROCESS, 2026-11-30)
+- decisions: 
+- open_loops: Composition du board advisory de MA : un seul nom connu (Eric Grebille, rôle à confirmer)
+- verbatim: 
+- result: wiki/process-ma.md (questions ouvertes)
+
+## q-20261201-062131 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1O9IO1JSRTmKWEAOBhJBYxEWuA6I2i3pEUZsnIzR5PbY@2026-11-30T16:41:29.088Z
+- certainty: fact
+- entities: global-ocean-accelerator; cma-cgm; assia-dalla-vedova; virginie-augagneur; station-f
+- facts: RDV CMA CGM tenu le 30/11/2026 avec Caroline Roux (RSE CMA CGM depuis 14 ans : environnement hors transition énergétique, biodiversité, économie circulaire, reporting extra-financier) et Vanessa Van Houtte (cheffe de projet affaires publiques, New Energies Coalition, « 22 membres ») ; Emilie Espanet absente de la liste des participants (Drive: OA - Suivi, 2026-11-30); Assia a pitché Station F : 1 000 startups early stage, 30 programmes exclusifs par verticale, 700 investisseurs, 600 événements/an, partenaires Meta, Microsoft, LVMH, L'Oréal (Drive: OA - Suivi, 2026-11-30); offre Tier 1 (anchor) présentée à 300 000 €/an : 36 postes à Station F + bureaux de passage pour le corporate, program manager dédié (Virginie, « experte océans »), Demo Day inclus (25 000 €), call to application et sélection inclus, contrats de 12 mois minimum renouvelables, objectif convention bi- ou triannuelle ; communication ~20 k€ hors Demo Day, relais Station F (newsletter, presse, 3-4 annonces/an max) (Drive: OA - Suivi, 2026-11-30); structure contractuelle présentée : « contrat entre Station F et le(s) corporate(s), avec présence du cabinet Maréchal Advisory » (Drive: OA - Suivi, 2026-11-30); Caroline Roux = point d'entrée CMA CGM pour les partenariats corporate sustainability ; elle vérifie la complémentarité avec ZEBOX (Frédéric Guilleux) et la direction innovation avant de présenter à la direction générale déléguée ; intéressée par l'idée d'embarquer un client CMA CGM comme co-partenaire ; temps forts 2027 de la coalition New Energies en mars et fin avril, utiles pour le call to application (Drive: OA - Suivi, 2026-11-30)
+- decisions: 
+- open_loops: Envoyer à CMA CGM le deck avec budget détaillé Tier 1 (anchor) et Tier 2 (co-partner) — GM/Léonie ; CMA CGM : alignement Caroline Roux avec ZEBOX et l'innovation, puis 2e call ; rôle d'Emilie Espanet après le RDV ? ; schéma « contrat Station F ↔ corporates, avec présence de MA » vs décision du 11/10/2026 (Station F contractualise avec GM) : rémunération de MA dans ce schéma ? ; question « nouvelle date RDV CMA CGM » réglée (tenu le 30/11) ; rôle de Vanessa Van Houtte désormais connu
+- verbatim: 
+- result: projects/global-ocean-accelerator/about.md, clients/cma-cgm.md
+
+## q-20261201-062132 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1O9IO1JSRTmKWEAOBhJBYxEWuA6I2i3pEUZsnIzR5PbY@2026-11-30T16:41:29.088Z
+- certainty: fact
+- entities: global-ocean-accelerator; esa; selima-ben-mustapha; sustainable-blue-economy-partnership
+- facts: RDV ESA le 30/11/2026 avec Selima Ben Mustapha (Swedish National Space Agency, chargée des projets d'observation de la Terre, cheffe de la délégation suédoise au Program Board Earth Observation de l'ESA, océanographe physique spécialisée en bio-optique), mise en relation via Slim, contact de GM (Drive: OA - Suivi, 2026-11-30); pistes ESA : FutureEO pilier 3 « Earth Action » (bureau UK ; nouvel appel en préparation, plafond 250 000 €) ; Sustainable Blue Economy Partnership (UE, Horizon Europe), appel en cours plutôt destiné aux startups ; ESA BIC (2 000+ entreprises), risque d'être vu comme concurrent : angle suggéré verticale océan exclusive vs BIC multithématiques ; InCubed jugé moins pertinent (Drive: OA - Suivi, 2026-11-30); ESA envisagée comme « knowledge partner » (accès aux données satellitaires, label ESA) plutôt que financeur direct ; délais ESA : appels ouverts 4 à 6 mois, décision en 2 à 4 mois ; benchmark : Winter Satellite Workshop (Finlande, février), format proche d'un Demo Day (Drive: OA - Suivi, 2026-11-30)
+- decisions: 
+- open_loops: Selima envoie infos Earth Action, lien SBEP et liste de startups marines européennes, puis intros ESA BIC et bureau UK Earth Action ; GM envoie le lien Station F et le deck complet du GOA à Selima ; comment le GOA peut-il répondre à un appel ESA sans concurrencer les ESA BIC ? ; ESA ne fait plus partie des prospects sans réponse
+- verbatim: 
+- result: projects/global-ocean-accelerator/about.md, clients/esa.md, people/selima-ben-mustapha.md
+
+## q-20261201-062133 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1WtVvoissbgjDin8JlZ7IIo49EEaSEtZc@2026-11-30T10:17:18.583Z
+- certainty: fact
+- entities: global-ocean-accelerator; changenow; virginie-augagneur; station-f
+- facts: Modèle « kickstart - GO » à 301 888 € : frais admin 35 000 (obligatoire), 40 bureaux Station F 111 888 (obligatoire, négociable à 36 postes), sélection 30 000 (ChangeNOW), program management 50 000 (Virginie, « Program Manager dédié de STATION F, 2,5 j/semaine »), lancement 10 000, Demo Day 15 000, Maréchal Advisory (GM + 1 junior) 50 000 ; ligne Pilot (PoC 150 k€) sans montant ; RP et agence presse en add-on à la charge du partenaire (Drive: Modèle économique budget ocean accelerator.xlsx, 2026-11-30); « Fourchette basse » à 381 888 € : admin 35 000 ; espace 111 888 ; sélection 50 000 (30 000 ChangeNOW, 20 000 MA) ; program management 150 000 (70 000 externes, 80 000 MA) ; Demo Day 35 000 (25 000 Station F, 10 000 MA, coordination MA) ; winning price 0 € (Drive: Modèle économique budget ocean accelerator.xlsx, 2026-11-30)
+- decisions: 
+- open_loops: CONFLICT projects/global-ocean-accelerator/about.md : budget kickstart 351 888 € (dont pilot 50 000) vs 301 888 € sans pilot (fichier du 30/11) ; CONFLICT projects/global-ocean-accelerator/about.md : fourchette basse 441 888 € / 406 888 € vs 381 888 € ; Demo Day 15 000 € (kickstart) vs 25 000 € dans l'offre Tier 1 présentée à CMA CGM
+- verbatim: 
+- result: projects/global-ocean-accelerator/about.md
+
+## q-20261201-062134 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1Na74EPBLzL94PLoOlk8dRxJq_QZ28HqqKv26Ieqq7As@2026-11-30T09:04:59.691Z
+- certainty: fact
+- entities: cma-cgm; axa; global-ocean-accelerator
+- facts: Fiche CMA CGM complétée : CEVA a finalisé en octobre 2026 le rachat de FedEx Supply Chain pour 1,4 Md$ ; partenariat de 5 ans avec Mistral AI doté de 100 M€ (avril 2025) ; 66 terminaux dans 40 pays ; CMA Media (BFM, RMC, La Provence, La Tribune, Brut) ; 24,2 M EVP transportés en 2025 ; Tanya Saadé Zeenny, directrice générale et présidente de la Fondation CMA CGM ; Ramon Fernandez, directeur financier ; conseil de 14 administrateurs dont Bpifrance et le groupe Yildirim (Drive: GOA - Fiches prospects, 2026-11-30); section Ocean Born Foundation retirée du document (Drive: GOA - Fiches prospects, 2026-11-30)
+- decisions: 
+- open_loops: Coalition New Energies : 21 membres (fiche) vs 22 (CR du 30/11), peu important
+- verbatim: 
+- result: clients/cma-cgm.md
+
+## q-20261201-062135 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1o0MSd-2wTLb9VQ-GJlWJVWQi20224HKp@2026-11-30T15:40:48.326Z
+- certainty: fact
+- entities: sustainable-blue-economy-partnership; global-ocean-accelerator; esa
+- facts: Sustainable Blue Economy Partnership (Horizon Europe, Cluster 6), agenda stratégique 2024 ajouté au Drive le 30/11, probablement suite au RDV ESA : Commission européenne + 30 pays, ~450 M€ (numéraire et nature) sur 7 ans pour des appels transnationaux de R&I ; 5 domaines dont « Digital Twins of the Ocean », qui recoupe la thématique de la promo 1 du GOA ; lien recommandé avec EU BlueInvest (Drive: Sustainable Blue Economy Partnership.pdf, 2026-11-30)
+- decisions: 
+- open_loops: SBEP comme financement des startups du GOA ou argument de sourcing : à creuser
+- verbatim: 
+- result: clients/sustainable-blue-economy-partnership.md, projects/global-ocean-accelerator/about.md
+
+## q-20261201-062240 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1f7w0VuVERz0oKaqvdu8Mn_dq6SBxts1pirTCCPhKYkM@2026-11-30T13:42:47.256Z
+- certainty: fact
+- entities: changenow-cn27; tiana; eic
+- facts: Au 30/11/2026, le briefing Tiana est réduit à : lien vers une vue Airtable, grille de relance inchangée, un seul mail « Last Mile » KAM EN et des paragraphes-types régionaux ; le mail FR neutre et la séquence de relances (Finalising Booths…, Pull the Plug) ont disparu (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30); délégations dites « confirmées » dans le mail EN, inchangées : Canada, Chine, Égypte, EIC, Pays-Bas, Nigeria, Afrique du Sud, Taïwan (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30); paragraphe Europe : l'EIC « has once again chosen ChangeNOW as its flagship platform » / « a renouvelé sa confiance avec un partenariat renforcé » (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30); pays européens « en discussion » : Autriche, Belgique, Allemagne, Italie, Pays-Bas, Portugal, Suède, Suisse (EN) ; Asie-Pacifique : Chine, Hong Kong, Inde, Japon, Pacific Tech, Thaïlande, Taïwan (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30); GM signe ces mails « International & Strategic Advisor, ChangeNOW » (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30)
+- decisions: 
+- open_loops: Le briefing Tiana contient le mot de passe du compte ChangeNOW en clair : à retirer et changer (GM) ; la question de date du mail FR (« 26-27 avril ») est sans objet, ce mail n'est plus dans le doc ; les mails disent l'EIC « confirmé » alors que l'issue du RDV du 27/11 n'est pas écrite
+- verbatim: 
+- result: projects/changenow-cn27/about.md
+
+## q-20261201-062241 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1f7w0VuVERz0oKaqvdu8Mn_dq6SBxts1pirTCCPhKYkM@2026-11-30T13:42:47.256Z
+- certainty: hypothesis
+- entities: eic; stephane-ouaki; changenow-cn27
+- facts: Après le RDV du 27/11/2026, les textes de prospection MA (briefing Tiana et mail Suisse du 30/11) disent que l'EIC a « renouvelé » avec un « partenariat renforcé » : issue positive possible du RDV Ouaki, ou simple argument commercial ; aucun montant ni tier écrit (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30)
+- decisions: 
+- open_loops: Issue du RDV EIC du 27/11 : Tier 1 50 k€ ou Tier 2 100 k€ ? Energy ou Accelerate ?
+- verbatim: 
+- result: clients/eic.md, projects/changenow-cn27/about.md
+
+## q-20261201-062242 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1_bIHWqmxfecvii2D-jDOrX9a0pO4i3ts_VhWUmtJix4@2026-11-30T17:40:17.785Z
+- certainty: fact
+- entities: presence-suisse; alexandre-edelmann; changenow-cn27; changenow-grille-tarifaire
+- facts: Nouveau deck « Road to the Geneva AI Summit - Partnership proposal for Présence Suisse » créé le 30/11/2026 (Drive: Switzerland X Geneva AI summit x ChangeNOW April 2027, 2026-11-30); offre en 2 niveaux : Level 1 « Swiss AI & Data Pavilion » valorisé 40 k€ (jusqu'à 6 solutions suisses co-sélectionnées, LEX et matchmaking, bilatérales, pavillon produit par ChangeNOW) ; Level 2 partenaire de l'AI & Data for Impact Forum valorisé 30 k€ (visibilité, 1 prise de parole Main Stage) ; « Total value €70K », « Proposal for Présence Suisse: €50K » (Drive: Switzerland X Geneva AI summit x ChangeNOW April 2027, 2026-11-30); angle : ChangeNOW (26-28/04/2027) deux mois avant le Geneva AI Summit (21-22/06/2027) ; « Switzerland is notably missing from the European lineup » (Drive: Switzerland X Geneva AI summit x ChangeNOW April 2027, 2026-11-30); speakers envisagés : Alexander Ilic (ETH AI Center) ou le CEO d'Infomaniak ; wishlist de 10 startups suisses (Aidonic, Cortexia, Droople, Enerlink, Globethics, Hyperscale Power, ImpactScope, Smartibex, Sympheny, Vivent) (Drive: Switzerland X Geneva AI summit x ChangeNOW April 2027, 2026-11-30)
+- decisions: Offre Suisse ramenée de 60 k€ à 50 k€ (valeur affichée 70 k€) et recentrée sur Swiss AI & Data Pavilion + Forum AI & Data | why: tremplin avant le Geneva AI Summit (raison du prix non écrite)
+- open_loops: CONFLICT clients/presence-suisse.md : AI for Impact House à 60 000 € vs Swiss AI & Data Pavilion + Forum à 50 000 € (mise à jour probable) ; Forum AI & Data daté « Tuesday, 26 April 2027 » dans le deck alors que le 26/04/2027 est un lundi : coquille probable ; Level 2 Forum valorisé 30 k€ vs grille Forums 40/65 k€
+- verbatim: 
+- result: clients/presence-suisse.md, projects/changenow-cn27/about.md, wiki/changenow-grille-tarifaire.md, decisions.md
+
+## q-20261201-062243 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:18nVSKWP4mcS1zctq_igD5tS67F8es0rV2h1mDEGcqrM@2026-11-30T17:30:52.443Z
+- certainty: fact
+- entities: presence-suisse; alexandre-edelmann; changenow-cn27; ambassade-egypte
+- facts: Nouvelle section « Mail Alexandre » (objet « Suisse x ChangeNOW 2027 », Armand Dogra en copie) : GM remercie Alexandre Edelmann « pour notre échange passionnant » (échange fin novembre 2026, date non écrite) ; ChangeNOW tremplin européen deux mois avant le Geneva AI Summit, 60+ délégations ; « Package à 50 000 € au lieu de 70 000 € » ; finalisation « d'ici la mi-décembre » (Drive: CN27 - Mails personnalisés, 2026-11-30); section antérieure « Mail Suisse » : destinataires Alexandre Edelmann, Léonard Dolivo, Yachar Nafissi-Azar et Aurélie Hutzli (DFAE / Présence Suisse) ; rappel de la Suisse à CN26 (15 startups dont Enerdrape avec Vaud+, intervention de Bertrand Piccard) ; échanges cités avec le Canton de Vaud, le Canton de Genève, le TechnoPark Luzern, ESA BIC et Switzerland Global Enterprise ; concept note proposée (Drive: CN27 - Mails personnalisés, 2026-11-30); section « Mails Startups Égyptiennes » : mail EN, attaché économique de l'Ambassade d'Égypte en copie, aux startups présélectionnées (dont BioEnergy, Jadeed Climate Tech, NeQabty, NoorNation, P-Vita, PraxiLabs, TileGreen) : visio de 30 min en vue d'une sélection dans le Top 350 de la World Expo (Drive: CN27 - Mails personnalisés, 2026-11-30); écosystème Égypte cité : Act Sustainable, Greenish Foundation, EPA, HEPCA, American University in Cairo, Flat6Labs, Egyptian Business Association, Hydrogen Egypt, ExpoLink (Drive: CN27 - Mails personnalisés, 2026-11-30)
+- decisions: 
+- open_loops: Le « Mail Alexandre » (50 k€) est-il parti ? réponse de Présence Suisse attendue avant la mi-décembre ; mail Égypte : « partenariat avec l'Égypte pour ChangeNOW 2026 », coquille (2027) si ce texte resert
+- verbatim: 
+- result: clients/presence-suisse.md, people/alexandre-edelmann.md, clients/ambassade-egypte.md
+
+## q-20261201-062244 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1BjpWIU5Boh1UZPxmTPNgQKHvPB7QG6WotV5x_1K5c14@2026-11-30T17:36:47.661Z
+- certainty: fact
+- entities: ambassade-egypte; bassem-badr; changenow-cn27; paris-economic-forum-2026
+- facts: Deck Égypte mis à jour le 30/11/2026 : offre « Egypt Hub x ChangeNOW 2027 » toujours à 60 k€ (1 des 5 pavillons) : Egypt House inaugurée par la ministre Manal Awad Mikhail, invitée d'honneur du breakfast international, Top 5 solutions en World Expo, workshop COP18 UNCCD, Embassy GreenTech Seminar, LEX, diaspora ; mention « valorisée à 100 000 € » absente (Drive: MA - RDV Egypte 2810, 2026-11-30); nouvelle slide « Egyptian Solutions - Wishlist by ChangeNOW » en plus du Top 5 (NoorNation, BioEnergy, Jadeed Climate Tech, P-Vita, KarmSolar) : Tagaddod, TileGreen, HandOver Project, NeQabty, Bekia, Rabbit Mobility, Qodwa Tech, PraxiLabs, Fresh Source, Mozare3, Hydrofarms (Drive: MA - RDV Egypte 2810, 2026-11-30); volet PEF inchangé : séminaire à l'Ambassade et cocktail à l'Élysée le 1/12, PEF le 2/12/2026, packages 5 / 15 / 30 k€ (Drive: MA - RDV Egypte 2810, 2026-11-30)
+- decisions: 
+- open_loops: Statut du pavillon Égypte (financeur) toujours non écrit
+- verbatim: 
+- result: clients/ambassade-egypte.md, projects/changenow-cn27/about.md
+
+## q-20261201-062245 | integrated
+- date: 2026-12-01
+- source: drive
+- session: drive:1zpz-M0Ec0DRxm46P2iAqWPr-QpmTyaIq0Bz7hNWNV1M@2026-11-30T11:29:33.950Z
+- certainty: fact
+- entities: changenow-cn27; changenow-grille-tarifaire; pacific-tech
+- facts: Deck de travail « MA - ChangeNOW April 2027 - Accelerate your ecosystem » (notes internes, annexe de slides non utilisées) : menu prix identique au deck générique MA290726 (Country House « LIMITED TO 5 » dès 40 k€ pour 18 m², Startup Corner 16 k€ pour 4, pitch 1 k€, jury 2 k€, LEX 12 k€, pitch dédié 20 k€, side-event 5 k€, country meetup 10 k€) (Drive: MA - ChangeNOW April 2027 - Accelerate your ecosystem, 2026-11-30); workshop à 15 k€ dans 2 versions de la slide prix et à 5 k€ dans les 2 dernières (Drive: MA - ChangeNOW April 2027 - Accelerate your ecosystem, 2026-11-30); slides régionales KPI 2026 : Europe for Change (EIC x Greentech, 3 startups deeptech ; 213 solutions européennes sur 355 dont 121 non françaises ; Netherlands House, Ukraine House ; UK country meetup) ; Africa for Change (14 acteurs publics, 30+ solutions, 20+ speakers, Nigeria country meetup) ; Asia for Change (Taiwan Ocean House avec Impact Hub Taipei, Pacific Tech 3 startups / 96 leads / 7 deals, 8 acteurs publics asiatiques, China country meetup) (Drive: MA - ChangeNOW April 2027 - Accelerate your ecosystem, 2026-11-30); slide contacts : Olimpia Giusti (Head of Public Affairs), Charlotte Lordet (Head of Institutional Partnerships), Armand Dogra (International Delegation Officer), Ian Hartmann (Institutional Partnerships Manager), GM (International & Strategic Advisor) (Drive: MA - ChangeNOW April 2027 - Accelerate your ecosystem, 2026-11-30)
+- decisions: 
+- open_loops: Workshop 5 k€ ou 15 k€ : incohérence aussi dans ce deck ; slides KPI à corriger avant envoi (« 8 » acteurs européens pour 14 noms listés)
+- verbatim: 
+- result: wiki/changenow-grille-tarifaire.md, projects/changenow-cn27/about.md
