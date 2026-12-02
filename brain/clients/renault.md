@@ -3,18 +3,19 @@ title: Renault
 type: entity
 status: active
 created: 2026-11-20
-updated: 2026-12-01
-review_by: 2027-05-30
+updated: 2026-12-02
+review_by: 2027-05-31
 importance: 4
 supersedes: ""
 superseded_by: ""
 sources: []
 aliases: [Groupe Renault, Fonds Renault pour l'Art et la Culture]
-summary: Constructeur automobile, prospect chaud d'Art Paris 2027 (partenariat hybride mobilité + cash + Art Car) ; visio le 17/11/2026, besoin de 30-40 véhicules exprimé le 20/11 ; deck final du 26/11 en package unique (10 véhicules/jour × 5 jours + 30 000 €) ; deck envoyé le 26/11 au soir pour la réunion de direction Renault du 27/11, retour attendu ; espace en discussion (nef ou escalier nord, avec ou sans la collection Renault) ; rencontre le 10/12/2026 à 17h30 à confirmer ; budgets 2027 bouclés fin 2026.
+summary: Constructeur automobile, prospect chaud d'Art Paris 2027 ; réunion du 01/12/2026 : flotte recalibrée à 10 véhicules avec chauffeurs par jour x 5 jours, Art Car à 50 k€ en add-on jugée trop chère, contre-proposition de Renault attendue le 11/12, COPIL Renault le 17/12 pour un go/no-go.
 ---
 # Renault
 
 ## En bref
+- **Statut (2026-12-01), réunion tenue** : flotte recalibrée de 40 à **10 véhicules par jour x 5 jours, chauffeurs inclus**, floqués Renault x Art Paris (Renault peut fournir jusqu'à 20 véhicules : Scénic 100 % électrique, R5, Rafale hybride ; estimation de Guillaume Robic : 5 000 €/jour pour la prestation complète) ; mise à disposition 5 jours + 48 h en amont (soirée VIP Australie diplomatique le lundi) ; Renault travaille surtout en apport en nature. Art Car sous la nef (60 m² ≈ 50 000 € en add-on, en plus des 30 000 € de fees) : budget total jugé trop élevé dans le contexte de réduction des budgets. Pistes : série limitée « très couture » révélée le 31/03/2027 (jour du vernissage), fléchage vers le Défilé Renault (53 Champs-Élysées, modèle Paris Design Week 2024), soirée Art Paris au 53 ; la Fondation / Collection Renault relève du mécénat et ne sera pas partenaire officiel, mais peut accompagner un espace aménagé (Drive: Art Paris 2027 - Suivi, 2026-12-01). Le deck mentionne désormais « 10 véhicules avec chauffeurs » (Drive: Deck AP27 x Renault, 2026-12-01).
 - Statut (2026-11-30) : deck envoyé le jeudi 26/11 au soir pour la réunion de direction de Renault du vendredi 27/11, retour attendu ; discussion sur l'espace (voiture seule, ou voiture + expo de la collection Renault), Guillaume Robic préfère la nef à l'emplacement sous l'escalier nord ; visio du 30/11 à 16h30 non mentionnée dans le point du jour (Drive: Art Paris 2027 - Suivi, 2026-11-30).
 - Type : prospect (via [[art-paris-2027]], client [[art-paris]]).
 - Fonds Renault pour l'Art et la Culture créé en 2024, collection orientée street art ; Art Cars depuis 2021 (dernière : Joshua Vides sur la nouvelle Twingo, avril 2026) ; flagship au 53 Champs-Élysées (Drive: Art Paris 2027 - Suivi, 2026-11-17).
@@ -38,12 +39,13 @@ Détail et contraintes dans [[art-paris-2027]] (pipeline au 2026-11-18 et au 202
 - Naomi Nascimento (Partnerships Manager, Renault Global Marketing), Stéphane Barbat (Partnerships & Brand Image Director, Renault Global Marketing), Annejela Royoux (partenariats), Jean-Pierre Diernaz (destinataire de la lettre) (Gmail: Art Paris Avril 2027, 2026-11-20 ; Art Paris Avril 2027 - Lettre…, 2026-11-06).
 
 ## Prochaines étapes
-- Confirmer avec Renault la visio du lundi 30/11/2026 à 16h30 (Guillaume Robic, Léonie, GM) et l'option du jeudi 10/12 à 17h30 chez Art Paris (Drive: Art Paris 2027 - Mails, 2026-11-26) ; vérifier que le deck est bien parti le 26/11 (Gmail non lu depuis le 23/11).
-- Envoyer le deck du 25/11 le jeudi 26/11 au soir, après validation d'Art Paris ; visio de suivi : créneau du lundi 30/11/2026 à 16h30 « bloqué », à confirmer par Renault (Drive: Art Paris 2027 - Mails, 2026-11-24) (GM, Léonie).
-- Envoyer support, pistes d'activation et confirmation du nombre de véhicules (GM, Léonie) ; le deck propose 10 véhicules par jour, contre 30-40 demandés par Renault : écart à expliquer, à concilier avec la contrainte d'Art Paris (flotte historique 10 idéal, 8 max), voir [[art-paris-2027]].
+- Renault : contre-proposition (valorisation, priorisation des activations) d'ici le vendredi 11/12/2026, équipes Défilé Renault à mettre dans la boucle ; COPIL Renault le 17/12 pour un go/no-go définitif (Drive: Art Paris 2027 - Suivi, 2026-12-01).
+- Naomi Nascimento : recalibrer le chiffrage de l'apport véhicules (loyers internes, chauffeurs externalisés, base 10 x 5 jours) (même source).
+- Léonie : ajouter au deck une slide KPIs / dashboard ROI (visiteurs touchés, expériences VVIP en voiture, trafic flagship) (même source).
+- MA : contre-proposition consolidée avant le 11/12 ; voir avec Art Paris la mise à disposition en amont et la soirée au 53 (Drive: Art Paris 2027 - Mails, 2026-12-01).
 
 ## Questions ouvertes
-- Un brouillon de mail de GM (Doc au 23/11, envoi non confirmé) propose une visio de brainstorming le lundi 30/11/2026 à 16h30 et parle d'« une vingtaine de véhicules » (Drive: Art Paris 2027 - Mails, 2026-11-23) : envoyé ? remplace-t-il le call du 26 ou 27/11 ? Détail dans [[art-paris-2027]].
+- Dates à confirmer : le suivi du 01/12 parle d'une visio la semaine du 14/12 et d'une rencontre physique chez Art Paris la semaine du 17/12 ; les mails rédigés le même jour proposent une visio le jeudi 10/12 à 17h30 et une rencontre les 14, 15 ou 16/12 (GM absent, en déplacement) (Drive: Art Paris 2027 - Suivi, 2026-12-01 ; Art Paris 2027 - Mails, 2026-12-01).
 
 ## History
 - Jusqu'au 2026-11-23 : Naomi Nascimento notée « Partnerships & Brand Image » et Stéphane Barbat « directeur Partenariats » (Drive: Art Paris 2027 - Suivi, 2026-11-17) ; titres remplacés par ceux des signatures mail (Gmail, 2026-11-06 et 2026-11-20).

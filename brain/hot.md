@@ -1,31 +1,30 @@
 # hot.md (rewritten daily by brain-daily, max 500 words)
-Updated 2026-12-01 (veille Drive jusqu'au 30/11 17:40 UTC ; Gmail arrêté au 23/11 08:51 UTC, connecteur absent des runs depuis le 24/11).
+Updated 2026-12-02 (veille Drive jusqu'au 01/12 18:30 UTC ; Gmail arrêté au 23/11 08:51 UTC, connecteur absent des runs depuis le 24/11).
 
 ## Cette semaine
-- Mar 1/12 : RDV [[axa]] à 14h avec Ariane (pôle Nature) pour le GOA ; [[paris-economic-forum-2026]] (1-2/12).
+- Mer 2/12 : journée du [[paris-economic-forum-2026]].
+- Jeu 3/12 : point Fondation Cartier (4 arbitrages en attente).
 - Ven 4/12 : visio [[fondation-prince-albert-ii]] à 9h30.
-- 5-6/12 : fin des envois de lettres (départ de Léonie mi-décembre).
+- 5-6/12 : fin des envois de lettres (départ de Léonie mi-décembre). Semaine du 7/12 : auditions des agences locales à Cotonou ([[choiseul-cotonou-2027]]).
 
 ## Priorities
-- [[global-ocean-accelerator]] : aucun sponsor. RDV [[cma-cgm]] tenu le 30/11 (Caroline Roux, Vanessa Van Houtte) : Tier 1 présenté à 300 k€/an ; suite = deck budgété Tier 1/Tier 2, puis 2e call après alignement avec ZEBOX. RDV [[esa]] tenu le 30/11 ([[selima-ben-mustapha]]) : ESA en « knowledge partner », pas en financeur. Budget kickstart revu à 301 888 €.
-- [[art-paris-2027]] : aucun partenaire signé. [[renault]] : deck envoyé le 26/11, retour attendu après sa réunion de direction du 27/11, espace à trancher (nef ou escalier nord) ; réunion du 10/12 17h30 à confirmer. [[uggc]] : budget sous 2-3 semaines, deck à valider puis envoyer. Entrants : BYD, DS, Hiscox. AFBA décalé au 15/12.
-- [[changenow-cn27]] : clôture mi-décembre. [[presence-suisse]] : offre à 50 k€ (Swiss AI & Data Pavilion + Forum), mail de suite à Edelmann rédigé. Égypte : deck retouché, financeur toujours inconnu. EIC : issue du RDV du 27/11 non écrite.
-- [[centre-pompidou-metz-mecenat]] : lettres avant le 6/12.
+- [[choiseul-cotonou-2027]] : projet de contrat et NDA Choiseul du 23/11 reçus, non signés. Forfait 80 000 € HT en 2 phases (phase 2 conditionnée au contrat Choiseul-Ecobank, sinon fin au 31/01/2027). Le contrat inclut CTO et protocole dans le forfait (marge 34 %) ; le modèle MA du 01/12 les facture en sus (102 800 € HT, marge 49 %).
+- [[global-ocean-accelerator]] : aucun sponsor. [[axa]] (01/12) : le Fonds ne finance pas une structure commerciale ; deck vers les équipes sustainability, retour en janvier. Piste : structure commerciale + fondation abritée (ex. Fondation de la Mer). Budget présentable 381 888 €.
+- [[art-paris-2027]] : aucun partenaire signé. [[renault]] (01/12) : 10 véhicules avec chauffeurs x 5 jours, Art Car à 50 k€ jugée trop chère ; contre-proposition de Renault le 11/12, COPIL Renault le 17/12 (go/no-go). [[uggc]] : budget sous 2-3 semaines.
+- [[changenow-cn27]] : clôture mi-décembre ; [[presence-suisse]] à 50 k€ ; EIC : issue du RDV du 27/11 non écrite.
 
 ## En retard (invérifiable sans Gmail)
-- Apple France (depuis le 16/11) ; 9 candidats du 10/11 (réponse promise le 12/11).
+- Apple France (depuis le 16/11) ; 9 candidats du 10/11 (réponse promise le 12/11) ; envoi effectif des mails de suite GOA (CMA CGM, AXA, ESA).
 
 ## Échéances
-- 1-2/12 : PEF ; 4/12 : FPA2 ; 5-6/12 : fin des lettres ; 9/12 : demo day AlUla ; 10/12 : Renault chez Art Paris ; 15/12 : petit-déjeuner AFBA ; mi-décembre : UGGC, Suisse, deadline CN27, départ de Léonie.
+- 9/12 : demo day AlUla ; 11/12 : contre-proposition Renault ; 15/12 : petit-déjeuner AFBA ; 17/12 : COPIL Renault ; 21/12 : point partenaires GOA avec Assia ; mi-décembre : UGGC, Suisse, deadline CN27, départ de Léonie ; 4/01 : relance GOA ; 11/01 : événement Bpifrance (AXA).
 
 ## Open loops
-- GOA : schéma présenté à CMA CGM (« contrat Station F ↔ corporates, avec présence de MA ») vs décision du 11/10 (Station F contracte avec GM) : quelle rémunération pour MA ? Demo Day 15 k€ (budget) vs 25 k€ (offre Tier 1).
-- EIC : Tier 1 ou Tier 2, Energy ou Accelerate ? Les textes de prospection disent l'EIC « renouvelé » sans montant.
-- CN27 : le mail « Last Mile » EN présente encore comme « confirmées » des délégations en négociation ; slides KPI du deck « Accelerate your ecosystem » à corriger ; workshop 5 ou 15 k€.
-- Sécurité : mots de passe en clair dans « CN27 - Mail pour Tiana + calendly » (compte ChangeNOW) et « MA - PROCESS ».
+- Choiseul : prix (80 000 vs 76 150 € HT), add-ons inclus ou en sus, sélection de l'agence (recommandation seulement vs droit de validation exigé), clause de non-concurrence.
+- GOA : budget à annoncer (381 888 € / 301 888 € / 400-450 k€) ; montage (Station F ↔ GM vs Station F ↔ corporates) et fondation abritée ; Demo Day 15 k€ vs 25 k€.
+- Renault : dates de visio et de rencontre physique contradictoires (10/12 vs semaine du 14/12 ; 14-16/12 vs semaine du 17/12).
+- Sécurité : mots de passe en clair dans « CN27 - Mail pour Tiana + calendly » et « MA - PROCESS ».
 
 ## Decisions this week
 - 2026-11-30 CN27 : offre Suisse ramenée à 50 k€ (au lieu de 60 k€).
 - 2026-11-30 MA : PDF des lettres publipostées via ILovePDF.
-- 2026-11-25 AP27 : offre Renault en package unique + options ; UGGC en « test » d'un an.
-- 2026-11-24 CN27 : EIC positionné sur Accelerate.

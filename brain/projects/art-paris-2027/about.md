@@ -3,7 +3,7 @@ title: Art Paris 2027
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-01
+updated: 2026-12-02
 review_by: 2026-12-31
 importance: 5
 supersedes: ""
@@ -21,6 +21,7 @@ Actif au 2026-11-18 : aucun partenaire signé ; pistes chaudes [[renault]] (1er 
 - Au 2026-11-25 : RDV [[uggc]] tenu (budget 2027 arrêté vers mi-décembre) ; deck Renault finalisé en package unique « Partenaire Officiel Automobile » (10 véhicules/jour × 5 jours + 30 000 €), envoi prévu le 26/11 au soir ; toujours aucun partenaire signé (Drive: Art Paris 2027 - Suivi, 2026-11-25 ; Deck AP27 x Renault, 2026-11-25).
 - Au 2026-11-30 (point bimensuel) : deck [[renault]] envoyé le jeudi 26/11 au soir pour la réunion de direction de Renault du 27/11, retour attendu ; discussion sur l'espace (voiture seule, ou voiture + expo de la collection Renault), [[guillaume-robic]] préfère la nef à l'emplacement sous l'escalier nord ; [[uggc]] : budget 2027 décidé dans les 2-3 semaines, deck + proposition commerciale à faire valider avant envoi ; Diptyque : [[aesop]] les gêne, donc ni partenariat officiel ni stand, alternatives = privatisation de visites ou sponsoring thématique Australie ; BYD et DS : 2 demandes entrantes reçues par Art Paris (contact DS : Fanny Harcaut) ; Hiscox : privatisation en cours (demande entrante) ; toujours aucun partenaire signé (Drive: Art Paris 2027 - Suivi, 2026-11-30).
 - Australie (GR, 30/11) : AFBA via Frédéric, mis en relation par l'ancien ambassadeur d'Australie en France, en contact avec la responsable VIP d'Art Paris ; Jason Collins (patron de l'European Australian Business Council) à activer ; entreprises australiennes contactées par WhatsApp : Qantas, Telstra, EOS, Aurora, CSL Limited, Fortescue, Altation, Macquarie, Westfield, IMZ, MA Financial Group, AMT ; Christina Campbell (grande mécène des musées parisiens) en contact avec GR ; FACEF (organisme culturel) à contacter (Drive: Art Paris 2027 - Suivi, 2026-11-30).
+- Au 2026-12-01 : réunion [[renault]] tenue (flotte recalibrée à 10 véhicules avec chauffeurs x 5 jours, Art Car à 50 k€ jugée trop chère, contre-proposition de Renault attendue le 11/12, COPIL Renault le 17/12 pour un go/no-go) ; toujours aucun partenaire signé (Drive: Art Paris 2027 - Suivi, 2026-12-01).
 
 ## Objectif
 - Client : [[art-paris]], 29e édition au Grand Palais du 1er au 4 avril 2027 ; Australie à l'honneur, secteurs Promesses, Multitudes, Histories, Design x Art Edition (Drive: AP27 - Communiqué d'annonce, 2026-09-29).
@@ -109,6 +110,10 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - AFBA (Australia France Business Association) : petit-déjeuner prévu le 15/12/2026 (Drive: Art Paris 2027 - Suivi, 2026-11-30).
 - Déjà dans le portefeuille d'Art Paris (ne pas approcher) : [[bnp-paribas-banque-privee]], [[boucheron]], Antik Batik, CMS Francis Lefebvre, Diptyque, Freshfields, Diageo, Roche Bobois, Ruinart, Veepee, Vilebrequin, etc. (Drive: AP27 - Infos, 2026-10-05).
 
+- Fiche argumentaire mise à jour (01/12) : offres en fourchettes : **Global Partner 75-150 k€** (palier 150 k€ : insertion catalogue digital, demi-page dans le plan dépliant 65 000 ex., pack RS, logo premium ; options espace Porte Nord et soirée du samedi 350 pax), **Sponsor Promesses 30-100 k€** (palier 100 k€ : prix, jury, prise de parole, photo avec le lauréat), **Sponsor Automobile 30-100 k€** (véhicules à l'entrée du Grand Palais ; palier 100 k€ : bannière homepage, pack RS) ; soirée balcon de l'Horloge + 2 rotondes 65 000 € HT + ~15 000 € de frais techniques (reste le samedi) ; cabinets d'avocats : exclusivité sectorielle au premier engagé, conférence à la pré-ouverture VIP 10h-12h (Drive: Art Paris 2027 - Fiche argumentaire, 2026-12-01).
+- Retours de la simulation de pitch de GM (même source) : présence et maîtrise, format ~15 min idéal ; à travailler : posture de closing, répéter qu'il s'agit d'activation de marque / sponsoring et non de mécénat en ouvrant par Global Partner avant Promesses, distinguer Art Basel (prestige) d'Art Paris (foire du printemps, plus grande fréquentation, plateforme de marque et d'émergence), simplifier les slides (4 piliers sur 1 slide, « Autres initiatives », slide dédiée aux prix).
+- Art Paris a partagé des exemples d'activations des deux dernières éditions (photos) : prix BNP Paribas Banque Privée, Roche Bobois, stands Camille Fournet, Vilebrequin, Vortic, Art Absolument, Château d'Estoublon (aftershow), Ruinart, Alpine ; billets 2027 : 33 € en semaine, 38 € le week-end (Drive: AP27 - Infos, 2026-12-01).
+
 ## Argent
 - « Rémunération de MA uniquement à la commission : la viabilité de chaque produit dépend d'un ticket financier suffisant » (Drive: Art Paris - Fiche projet, 2026-09-03). Taux de commission absent de tous les documents.
 - Auto : « commission applicable uniquement sur la partie financière (pas sur la valorisation en nature) » ; « Les 20 000 € de ticket financier doivent revenir intégralement à Maréchal Advisory » (point du 26/06/2026, formulation ambiguë) (Drive: Art Paris 2027 - Suivi, 2026-11-05).
@@ -143,18 +148,17 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - 2026-11-06 : consigne de GM à Léonie : dès qu'une réponse d'absence donne une autre adresse, renvoyer le mail à cette adresse en gardant les autres personnes en boucle, pour ne perdre aucun destinataire (Gmail: Art Paris Avril 2027 - Letter from Guillaume Piens, Valentine and Julien Lecêtre, 2026-11-06). Voir [[decisions]].
 
 ## Prochaines étapes
-- Renault : attendre le retour après la réunion de direction du 27/11 (deck envoyé le 26/11 au soir) ; trancher l'espace (nef ou sous l'escalier nord, voiture seule ou avec la collection) (Drive: Art Paris 2027 - Suivi, 2026-11-30).
+- Renault : contre-proposition de Renault d'ici le 11/12, COPIL Renault le 17/12 (go/no-go) ; MA prépare une contre-proposition consolidée, Léonie ajoute une slide KPIs / dashboard ROI au deck ; rencontre physique chez Art Paris à caler (voir Questions ouvertes) ; Léonie part mi-décembre : prévoir la reprise du dossier (Drive: Art Paris 2027 - Suivi, 2026-12-01). Détail : [[renault]].
+- Demander à Justin si l'espace dédié permet la vente directe ou seulement l'échantillonnage (clé pour le ROI) (Drive: Art Paris 2027 - Fiche argumentaire, 2026-12-01).
 - Justin : confirmer la disponibilité d'Audrey et de Guillaume Piens pour la réunion du 10/12 à 17h30, puis envoyer l'invitation ; clarifier avec Audrey l'origine des contacts BYD et DS (Drive: Art Paris 2027 - Suivi, 2026-11-30).
 - Léonie : envoyer à UGGC le deck et la proposition commerciale (après validation) ; mettre à jour la liste Australie sur Airtable et la partager avec Audrey et l'équipe VIP d'Art Paris (Drive: Art Paris 2027 - Suivi, 2026-11-30).
 - Apple : rendez-vous à caler via Isabel Marant et Julien Trosdorf (Drive: Art Paris 2027 - Suivi, 2026-11-30).
 - UGGC : envoyer le deck complet avec photos du secteur Promesses et le détail des prestations de chaque formule ; point de suivi avant les fêtes (budget arrêté vers mi-décembre) ; rencontre avec Audrey (visio ou physique) si l'intérêt se confirme (Drive: Art Paris 2027 - Suivi, 2026-11-25).
 - Chiffrer avec Art Paris les petits-déjeuners de niveau 1 (50 invités) et 2 (150 invités) (Drive: AP27 - Infos, 2026-11-25).
-- GM / Léonie : envoyer à Renault, avant le call de suivi du 26 ou 27/11, le support présenté le 17/11, la synthèse des pistes d'activation et la confirmation du besoin en véhicules (30-40 demandés par Renault), plus les montants à Audrey ; second rendez-vous Renault avec Guillaume Piens le 10/12 (Drive: Art Paris 2027 - Suivi, 2026-11-18 ; Gmail: Art Paris Avril 2027, 2026-11-20).
 - GM : répondre à Julie Valette et Jasmine Khounnala (Apple France), en attente depuis le 16/11 (Gmail: Art Paris Avril 2027 - Lettre…, 2026-11-16).
 - GM : fixer le café avec Jean-Philippe Abautret (Isabel Marant), 23, 25 ou 27/11 au matin proposés le 06/11, réponse attendue (Gmail: Art Paris Avril 2027 - Lettre…, 2026-11-06).
 - Renvoyer la lettre Mastercard (non distribuée le 05/11, pas de renvoi vu) ; relancer Tesla, Vinci, Eurazeo et Hyundai Europe (renvois du 09/11 sans réponse) et Matthis Danglades (Toyota Europe, mail du 29/10) avant la fin des envois du 5-6/12 (Gmail: Art Paris Avril 2027 - Lettre…, 2026-11-05 et 2026-11-09 ; Contact via Todd Blickenstaff / Art Paris 2027, 2026-10-29).
 - Point avec Audrey : prospection (Zimmermann, AFBA, Aston Martin), Apple, Isabel Marant, activation du compte Australie (Drive: Art Paris 2027 - Mails, 2026-11-18).
-- Le rendez-vous Renault du 10/12 tombe juste avant le départ de Léonie : prévoir la reprise du dossier.
 - Rétroplanning de la campagne de lettres (Léonie) ; intégrer les signatures JPEG d'Audrey ; lancer le phoning (avocats et auto d'abord).
 - Faire traduire la plaquette en anglais par le client, pour activer les réseaux australiens.
 - Relancer Zimmermann, ADP, Aesop (en tenant compte de la gêne de Diptyque), Lexus ; préparer le petit-déjeuner AFBA du 15/12.
@@ -162,9 +166,9 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - Organiser la passation après le départ de Léonie (GM, GR).
 
 ## Questions ouvertes
+- Renault, dates : visio la semaine du 14/12 et rencontre physique la semaine du 17/12 (suivi du 01/12) ou visio le 10/12 à 17h30 et rencontre les 14, 15 ou 16/12 (mails rédigés le 01/12) ? GM sera en déplacement la semaine du 14/12.
 - Offre Renault : le deck du 25/11 suit l'option 2 (package unique + options) ; validation d'Art Paris et de Guillaume Robic non écrite.
 - Brunch du niveau 2 Promesses : 100 personnes dans le deck UGGC et la grille du 25/11, mais Art Paris parle de 150 invités au niveau 2 dans ses réponses du même jour (Drive: AP27 - Infos, 2026-11-25) : jauge à fixer.
-- Flotte Renault : le deck du 25/11 propose 10 véhicules par jour × 5 jours, aligné sur la contrainte d'Art Paris, contre 30-40 demandés par Renault le 20/11 : l'écart sera à expliquer à Renault. Historique : Renault écrit lui-même « besoin en véhicules évoqué (30-40u) » le 20/11 (Gmail: Art Paris Avril 2027, 2026-11-20), ce qui confirme l'ordre de grandeur donné par GR (~40, réunion du 17/11) et écarte la « vingtaine » du brouillon de mail du 18/11 ; reste à concilier avec la contrainte d'Art Paris (flotte historique 10 idéal, 8 max, « 40 trop élevé ») avant de confirmer le chiffre à Renault (Drive: Art Paris 2027 - Suivi, 2026-11-18).
 - Contrat : « signé en juin » (point du 04/11/2026, plus récent) contre « signature en attente » (23/09/2026) ; taux de commission et termes exacts inconnus, aucun contrat dans le Drive.
 - Prix du fournisseur auto : 65 000 € (version d'août, Drive: CONTACT PROSPECTION, 2026-08-07 ; reprise dans la fiche argumentaire du 2026-11-03) ou 95 000 € (offre VF du 2026-10-27 et deck du 2026-11-12, plus récents) ?
 - Sens de « Les 20 000 € de ticket financier doivent revenir intégralement à Maréchal Advisory » (26/06).
@@ -174,9 +178,7 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - Constructeurs chinois : exclus le 2026-07-27 (« sortis du marché ») alors que l'onglet Automobile de la grille, modifiée le 21/11/2026, vise « le segment électrique, notamment chinois & coréen » (en-tête seul lisible, date de l'en-tête inconnue) : à confirmer (Drive: Art Paris - Offre commerciale & Grille prospection, 2026-11-21). Des lettres sont parties le 05/11 vers BYD, MG Motor et Xiaomi (Gmail: Art Paris Avril 2027 - Lettre…, 2026-11-05).
 - Chiffres de la foire : 87 000 visiteurs et 165 galeries (lettres du 05/11, validées par Art Paris) ou « over 90 000 visitors » et « 170 international galleries » (mail de GM à Toyota, 29/10) ? La note garde les chiffres des lettres, plus récents.
 - Porsche figure dans le feu vert automobile d'Art Paris (23/09) mais n'a pas reçu de lettre le 05/11 : oubli ou choix ?
-- Renault, brouillon de mail de GM (non daté, présent dans le Doc au 23/11, envoi non confirmé) : propose une visio de brainstorming le lundi 30/11/2026 à 16h30 et la réunion du 10/12 à 17h30 avec Guillaume Piens et Audrey Keita ; pistes « fournisseur officiel » : flotte VIP avec chauffeurs + contribution financière, Art Car à l'intérieur du Grand Palais (« nous avons eu l'autorisation »), mise en avant d'un nouveau modèle lié à une collaboration avec un grand créateur, side event design et petit-déjeuner conférence au 53 Champs-Élysées ; garde « a priori une vingtaine de véhicules » (Drive: Art Paris 2027 - Mails, 2026-11-23). La visio du 30/11 remplace-t-elle le call de suivi du 26 ou 27/11, et le brouillon est-il parti avec la vingtaine plutôt que les 30-40 demandés ?
 - Renault : le retrait de l'affichage et de la bâche des contreparties (deck du 26/11) vient-il d'Art Paris ? (Deck bien envoyé le 26/11 au soir, Suivi du 30/11.)
-- La visio Renault du lundi 30/11 à 16h30 n'apparaît pas dans le point du 30/11 : tenue ou non ?
 - BYD et DS (demandes entrantes) vs exclusion des constructeurs chinois (27/07) et offre auto unique : comment traiter ces deux demandes face à Renault ?
 - Stellantis : lettre du 05/11 adressée à Julien Bich, alors que le Drive cite Arnaud Belloni comme contact : qui est l'interlocuteur ?
 

@@ -1,4 +1,4 @@
-# projects/choiseul-cotonou-2027/ index (generated 2026-12-01, 1 notes)
+# projects/choiseul-cotonou-2027/ index (generated 2026-12-02, 1 notes)
 
 ## active
-- [[choiseul-cotonou-2027]] (updated 2026-11-20, imp 5): MA en marque blanche, chef de projet 360° (direction opérationnelle de A à Z) du sommet Choiseul x Ecobank à Cotonou (5-6 avril 2027) ; dernière proposition 76 150 € HT (79 j, note du 13/11/2026) après un chiffrage à 88 250 € HT (02/11) et une enveloppe 70-80 k€ (12/11) ; contrat MA non signé ; appel d'offres Ecobank remporté par Choiseul (20/11).
+- [[choiseul-cotonou-2027]] (updated 2026-12-02, imp 5): MA en marque blanche, direction de projet opérationnelle du sommet « Ecobank PAES 2027, powered by Choiseul » (Sofitel Cotonou, 5-6 avril 2027, 350 participants) ; projet de contrat Choiseul du 23/11/2026 à 80 000 € HT forfaitaires en 2 phases (phase 2 conditionnée au contrat Choiseul-Ecobank), non signé ; modèle interne du 01/12 : marge 34 % si CTO et protocole inclus, 49 % s'ils sont facturés en sus (102 800 € HT).

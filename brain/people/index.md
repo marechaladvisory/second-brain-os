@@ -1,6 +1,7 @@
-# people/ index (generated 2026-12-01, 64 notes)
+# people/ index (generated 2026-12-02, 65 notes)
 
 ## active
+- [[cassandre-terninck]] (updated 2026-12-02, imp 2): Cheffe du protocole pressentie (add-on) sur le sommet Ecobank PAES 2027 de Choiseul ; ex-VivaTech ; 12 jours vendus 1 000 €/j dans le business model MA du 01/12/2026.
 - [[alexandre-edelmann]] (updated 2026-12-01, imp 3): Head of Presence Switzerland, contact personnel de GM (tutoyé) ; porte d'entrée du partenariat suisse de ChangeNOW 2027 (offre du 30/11/2026 : Swiss AI & Data Pavilion + Forum à 50 k€, voir [[presence-suisse]]).
 - [[selima-ben-mustapha]] (updated 2026-12-01, imp 2): Chargée des projets d'observation de la Terre à l'Agence spatiale suédoise et cheffe de la délégation suédoise au Program Board Earth Observation de l'ESA ; interlocutrice ESA du Global Ocean Accelerator (RDV du 30/11/2026).
 - [[stephane-ouaki]] (updated 2026-11-27, imp 3): Chef de département à l'EIC / EISMEA ; destinataire de la proposition CN27 (EIC Energy House 50 k€ ou 100 k€ avec l'Electrification Forum, offre du 25/11/2026) et d'une lettre de Santiago Lefebvre datée du 21/10/2026.

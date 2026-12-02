@@ -3,10 +3,10 @@ title: Sync state
 type: log
 status: active
 created: 2026-11-18
-updated: 2026-12-01
+updated: 2026-12-02
 summary: Resume point per connector for brain-watch. Written by queue.py cursor, never by hand.
 ---
 # Sync state
 Resume point = last source change already looked at. Written by `queue.py cursor set`.
-- google-drive: 2026-11-30T17:40:17.785Z | last_run: 2026-12-01T06:22:40.727Z
+- google-drive: 2026-12-01T18:30:14.825Z | last_run: 2026-12-02T06:23:17.382Z
 - gmail: 2026-11-23T08:51:00.000Z | last_run: 2026-11-23T09:18:59.435Z

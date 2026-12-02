@@ -3,20 +3,21 @@ title: AXA
 type: entity
 status: active
 created: 2026-11-18
-updated: 2026-11-27
-review_by: 2027-05-26
+updated: 2026-12-02
+review_by: 2027-05-31
 importance: 4
 supersedes: ""
 superseded_by: ""
 sources: []
 aliases: [Fonds AXA pour le Progrès Humain, Fonds AXA pour la Recherche, AXA XL / ORRAA]
-summary: Groupe d'assurance sollicité sur plusieurs fronts (Global Ocean Accelerator, École du Louvre, conseil en philanthropie, Waves of Change) ; pas de don possible au FEDL, aucun engagement signé ; le Fonds AXA pour le Progrès Humain demande le 10/11/2026 à rester l'« interlocuteur unique » d'AXA et oriente le GOA vers son pilier Nature (Ariane).
+summary: Groupe d'assurance sollicité sur plusieurs fronts (Global Ocean Accelerator, École du Louvre, conseil en philanthropie, Waves of Change) ; aucun engagement signé ; RDV GOA du 01/12/2026 avec le pôle Nature : le Fonds AXA pour le Progrès Humain ne peut pas financer une structure commerciale, deck transmis aux équipes sustainability business d'AXA, retour en janvier 2027.
 ---
 # AXA
 
 ## En bref
 - Type : prospect multi-comptes. Le Fonds de dotation AXA pour le Progrès Humain a été créé le 30/06/2025, 60 M€/an, présidé par Thomas Buberl, dirigé par Clément Rouxel (Drive: Fiche - Fonds de dotation AXA sur le Progrès Humain, 2026-10-20).
 - Relation : AXA soutient Coastguard Cities de [[waves-of-change]] (phase 1 de 3 ans) ; [[olivier-desbiey]] était keynote du workshop G7 de WoC.
+- **GOA (2026-12-01), RDV tenu** avec Ariane Portier (chargée de partenariats, pôle Nature) et Anne Lainé (Wavestone) : alignement total sur l'océan (risques côtiers, climat) mais le Fonds ne finance que des projets opérés par une structure d'intérêt général (un fonds de dotation doit être opérateur, pas redistributeur) : le GOA, structure commerciale, est inéligible en l'état ; Ariane transmet le deck aux équipes sustainability business d'AXA (pas de budget direct, rôle de conseil possible) ; retour attendu plutôt en janvier 2027 ; suites : visite de Station F à proposer, retrouvailles à l'événement Bpifrance du 11/01/2027 (Julia, Clémentine) via Waves of Change (Drive: OA - Suivi, 2026-12-01). Détail : [[global-ocean-accelerator]].
 - GOA (2026-11-23) : RDV obtenu avec Ariane (chargée de partenariat, équipe Julia, pôle Nature) le 1/12/2026 à 14h ; objectif : créer du relationnel, proposer du physique, inviter Julia (Drive: OA - Suivi, 2026-11-23).
 - Statut (2026-11-17) : prospect, aucun engagement ; visio GOA proposée à Ariane (pilier Nature) pour le 20/11, sans réponse vue au 23/11 (Gmail: Suite à notre échange - Fonds AXA pour le Progrès Humain x Fonds de dotation de l'École du Louvre, 2026-11-17).
 - **Règle demandée par AXA (10/11/2026)** : Joséphine de Fontaines demande « que nous restions vos interlocuteurs uniques au sein d'AXA, afin de ne pas créer de confusion » (Gmail: Invitation exclusive : Inauguration de l'amphithéâtre Louise Bourgeois – École du Louvre, 2026-11-10).

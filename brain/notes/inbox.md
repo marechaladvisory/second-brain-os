@@ -847,3 +847,183 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - open_loops: Workshop 5 k€ ou 15 k€ : incohérence aussi dans ce deck ; slides KPI à corriger avant envoi (« 8 » acteurs européens pour 14 noms listés)
 - verbatim: 
 - result: wiki/changenow-grille-tarifaire.md, projects/changenow-cn27/about.md
+
+## q-20261202-062003 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:1U8pE0zBIr9WR0Hj6Pe9V0aSKV941ouDB@2026-11-25T14:39:58Z
+- certainty: fact
+- entities: choiseul-cotonou-2027; choiseul; ecobank
+- facts: Nom d'usage du sommet : « Ecobank PAES 2027, powered by Choiseul » (Pan-African Economic Summit), Sofitel Cotonou, 5-6 avril 2027, base 350 participants (Drive: CDC PAES 2027 - GM & team, 2026-11-19); nouveau cahier des charges « GM & team » v. 19/11/2026 : 180 postes (remplace le CDC du 05/10 à 123 postes) ; implication par intervenant : Choiseul 84 postes (pilote 70), GM & team 83 (pilote 26), agence locale 48 (pilote 22), Sofitel 40 (pilote 32), Ecobank 30 (pilote 15), graphiste 15, agence com Ecobank 5 (Drive: CDC PAES 2027 - GM & team, 2026-11-19); deux formats soumis à Ecobank : option A gala le J2 au Dôme (recommandée par Choiseul, bascule du Dôme pendant les sous-commissions du J2 = point critique) ; option B gala le J1 aux Collines ; dîner VVIP 50 pax le dimanche 4/04 ou supprimé, au choix d'Ecobank ; cocktail terrasse 200 pax ; 100 chambres x 3 nuits + 10 chambres équipe (Drive: CDC PAES 2027 - GM & team, 2026-11-19); COPIL Ecobank : 1 fin nov., 2 mi-déc., 3 fin janv., 4 fin févr., 5 mi-mars (go), hebdo ensuite, COPIL final J-7, revue de clôture fin avril (Drive: CDC PAES 2027 - GM & team, 2026-11-19); auditions des agences locales à Cotonou la semaine du 7/12/2026 ; tous les fournisseurs contractés et payés par Choiseul ; GM & team en front avec Ecobank, présentés comme équipe Choiseul ; l'interprétation vendue couvre le Dôme seulement ; postes MA seuls : pilotage agence locale, coordination fournisseurs, interprétation FR/EN, run of show, parcours délégué, assistance aéroport et véhicules VIP, liaison délégations officielles, animations musicales, cellule de crise, plan de déploiement (Drive: CDC PAES 2027 - GM & team, 2026-11-19)
+- decisions: 
+- open_loops: Choix du format A/B et du dîner VVIP par Ecobank (COPIL 1 fin novembre)
+- verbatim: 
+- result: projects/choiseul-cotonou-2027/about.md
+
+## q-20261202-062004 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:1jsarFiNgCdsWvJ4VEDnJVL0N_-9ASr1P@2026-11-25T14:39:58Z
+- certainty: hypothesis
+- entities: choiseul-cotonou-2027; choiseul; virginie-augagneur
+- facts: Projet de contrat de prestation Choiseul Associates / MA, version du 23/11/2026, non signé : direction de projet opérationnelle en marque blanche, Choiseul seule donneuse d'ordre et seule interlocutrice d'Ecobank (Drive: Choiseul - Contrat Maréchal Advisory - projet 23 nov 2026, 2026-11-23); deux phases : phase 1 cadrage et sélection de l'agence locale (recommandation écrite de MA, décision finale Choiseul) ; phase 2 production et exécution jusqu'au 30/04/2027 au plus tard, activée par notification écrite après signature du contrat Choiseul-Ecobank ; sans activation au [31/01/2027], fin du contrat après la phase 1 (même source); prix forfaitaire global « [80 000] € HT » entre crochets, répartition phase 1 / phase 2 non remplie ; paiement : phase 1 100 % à son achèvement, phase 2 30 % à l'activation, 40 % au 15/03/2027, 30 % après le sommet ; 30 jours date de facture (même source); équipe : Virginie Augagneur 60-70 j, GM 10 j, Florian (CTO), Cassandre (protocole), un stagiaire dès janvier 2027, toutes interventions comprises dans le forfait (même source); frais de mission pris en charge par Choiseul avec accord préalable, vols en économie ; MA n'avance aucun frais pour des tiers (art. 11) ; non-concurrence et non-sollicitation 24 mois après le terme (Ecobank, réseau, partenaires, mécènes et fournisseurs de Choiseul) ; aucune référence au sommet sans accord écrit ; responsabilité plafonnée au prix (même source)
+- decisions: 
+- open_loops: CONFLICT choiseul-cotonou-2027: CTO et responsable protocole en options hors forfait (note du 13/11) vs compris dans le forfait (projet de contrat du 23/11); CONFLICT choiseul-cotonou-2027: exigence MA d'un droit de validation et d'une participation à la sélection de l'agence vs simple recommandation écrite, décision Choiseul (projet de contrat du 23/11); Prix : 80 000 € HT (projet de contrat) vs 76 150 € HT (note de cadrage du 13/11) : lequel est envoyé ?; Clause de non-concurrence 24 mois sur le réseau Choiseul (mécènes, partenaires) : compatibilité avec l'activité de prospection mécénat de MA à vérifier avant signature
+- verbatim: 
+- result: projects/choiseul-cotonou-2027/about.md
+
+## q-20261202-062005 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:1uMrQYmAtPrif5g7Ph0e4p-qLFFJ6BKm-@2026-11-25T14:39:58Z
+- certainty: hypothesis
+- entities: choiseul-cotonou-2027; choiseul
+- facts: Projet d'accord de confidentialité Choiseul / MA, version du 23/11/2026, non signé : MA signe pour toutes les personnes associées (GM, Virginie Augagneur, Florian, Cassandre, stagiaire), toute personne ajoutée doit être agréée par Choiseul ; interdiction d'utiliser les contacts reçus pour démarcher le réseau Choiseul ; aucune mention du projet ni du client dans une communication ou une référence, même après le sommet ; obligations pendant 5 ans après la fin des relations (Drive: Choiseul - NDA Maréchal Advisory - projet 23 nov 2026, 2026-11-23)
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: projects/choiseul-cotonou-2027/about.md
+
+## q-20261202-062030 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:12GE22m21BbRbzyQeBjrVsdkxa57_N6IZ@2026-11-30T11:05:26.694Z
+- certainty: hypothesis
+- entities: global-ocean-accelerator; station-f; fondation-prince-albert-ii
+- facts: Piste de montage en deux véhicules pour aller chercher corporates et fondations (note non datée, fichier du 30/11/2026) : (1) une structure commerciale qui opère le programme, signe avec Station F et vend des partenariats aux corporates (EDF, Groupama, Arkéa, CNP cités), le sponsoring étant déductible comme une charge ; « faisable pour janvier » ; (2) un véhicule d'intérêt général pour l'argent philanthropique (11th Hour Racing, KRESK 4 Oceans, Fondation Albert II), finançant mesure d'impact océan, données ouvertes, validation scientifique, événements publics ; plutôt une fondation abritée (ex. sous l'égide de la Fondation de la Mer) qu'un fonds de dotation créé de zéro : plus rapide, marque crédible, pas de dotation à constituer (Drive: COMMENT ALLER CHERCHER CORPOS ET FONDATIONS, 2026-11-30)
+- decisions: 
+- open_loops: GOA : montage à deux véhicules (structure commerciale + fondation abritée) à trancher ; lien avec la question ouverte « Station F contracte avec GM vs contrat Station F ↔ corporates »
+- verbatim: 
+- result: projects/global-ocean-accelerator/about.md
+
+## q-20261202-062031 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:1qgen_EV72XRaBpbXOPfSuTWwEp3cUvJnjnuDuXNyMRo@2026-12-01T10:15:31.097Z
+- certainty: fact
+- entities: art-paris-2027; art-paris; aesop
+- facts: Fiche argumentaire mise à jour : tableau d'offres en fourchettes : Global Partner 75-150 k€ (palier 150 k€ : insertion catalogue digital, demi-page dans le plan dépliant 65 000 ex., pack RS 3 posts, logo premium ; options espace Porte Nord 60-120 m² et soirée du samedi 350 pax balcon de l'Horloge + 2 rotondes), Sponsor Promesses 30-100 k€ (palier 100 k€ : prix, siège au jury, prise de parole, photo avec le lauréat), Sponsor Automobile 30-100 k€ (véhicules à l'entrée du Grand Palais ; palier 100 k€ : bannière homepage, pack RS) (Drive: Art Paris 2027 - Fiche argumentaire, 2026-12-01); privatisation nocturne du balcon de l'Horloge + 2 rotondes : 65 000 € HT + ~15 000 € de frais techniques, reste le samedi ; option vernissage (mercredi 31/03/2027) +5 000 € HT ; cabinets d'avocats : exclusivité sectorielle au premier cabinet engagé, créneau de conférence à la pré-ouverture VIP 10h-12h (même source); retours de la simulation de pitch de GM : présence et maîtrise, format ~15 min idéal ; priorité : passer en posture de closing et répéter qu'il s'agit d'activation de marque / sponsoring, pas de mécénat, en commençant par Global Partner avant Promesses ; distinguer Art Basel (prestige) d'Art Paris (foire du printemps, plus grande fréquentation, plateforme de marque et d'émergence) ; slides à simplifier (4 piliers sur 1 slide, slide « Autres initiatives », slide dédiée aux prix) (même source)
+- decisions: 
+- open_loops: AP27 : demander à Justin des exemples d'activations de marque réussies et si l'espace dédié permet la vente directe ou seulement l'échantillonnage (clé pour le ROI)
+- verbatim: 
+- result: projects/art-paris-2027/about.md
+
+## q-20261202-062042 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:1ccPtE0fT_kDsr0SSfMHp21zgSMFh-si_G-Z8IHqcO-8@2026-12-01T10:10:15.901Z
+- certainty: fact
+- entities: art-paris-2027; art-paris
+- facts: Art Paris a partagé des exemples d'activations de marque des deux dernières éditions (photos) : prix BNP Paribas Banque Privée, Roche Bobois, stands Camille Fournet, Vilebrequin (et cocktail), Vortic, Art Absolument, Château d'Estoublon partenaire de l'aftershow, Ruinart, Alpine (Drive: AP27 - Infos, 2026-12-01); billets d'entrée 2027 : 33 € jeudi/vendredi, 38 € samedi/dimanche ; visite de décryptage 55 €, billet + visite 85 € ; masterclass particuliers 500 € HT (5 pers.) (même source)
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: projects/art-paris-2027/about.md
+
+## q-20261202-062142 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:1O9IO1JSRTmKWEAOBhJBYxEWuA6I2i3pEUZsnIzR5PbY@2026-12-01T14:00:39.553Z
+- certainty: fact
+- entities: global-ocean-accelerator; axa; fondation-prince-albert-ii; cma-cgm; virginie-augagneur
+- facts: RDV AXA tenu le 01/12/2026 (Fonds AXA pour le Progrès Humain, pôle Nature) : alignement total sur l'océan (risques côtiers, climat) mais pas de financement par le Fonds : il ne finance que des projets opérés par une structure d'intérêt général (un fonds de dotation doit être opérateur, pas redistributeur) ; structure commerciale = inéligible en l'état (Drive: OA - Suivi, 2026-12-01); AXA transmet le deck aux équipes sustainability business d'AXA (pas de budget direct, rôle possible de conseil) ; retour attendu plutôt en janvier 2027 (même source); GOA présenté à AXA : ~10 startups deep tech pré-série A par promotion, 6-8 mois, Demo Day, 36 bureaux à Station F, partenaires scientifiques visés Ifremer, CNRS, ESA ; « budget opérationnel 400 000 à 450 000 euros pour opérer le programme » ; modèle de naming par le partenaire principal (ex. Future of Tourism x Galeries Lafayette) ; Fondation Albert II présentée comme intéressée pour un soutien sur 3 ans (même source); point Virginie x Léonie du 01/12 : une structure de fondation est nécessaire pour accéder aux financements philanthropiques : Kresk4Oceans (« ont de l'argent »), Fonds AXA et Fondation Albert II bloqués par la structure commerciale ; EDF Pulse complet en décembre, Virginie rappelle en janvier ; 11th Hour Racing n'a pas encore répondu (même source)
+- decisions: GOA : monter une fondation abritée si nécessaire, à enclencher dès validation de la structure et du partenariat avec Station F | why: les fondations (Kresk4Oceans, AXA, Monaco) ne peuvent pas financer une structure commerciale (point du 01/12)
+- open_loops: Envoyer le deck et les documents à AXA (Ariane transmet aux équipes sustainability business); Proposer à AXA une visite de Station F avant les fêtes ou en janvier; Événement BPI du 11/01/2027 : Virginie et l'équipe AXA (Julia, Clémentine) présentes via Waves of Change; Léonie : finaliser le budget détaillé et l'intégrer au deck; Demander à Assia si Station F a des fondations partenaires et comment cela fonctionne; CONFLICT global-ocean-accelerator: budget kickstart 301 888 € (fichier budget du 30/11) vs « budget opérationnel 400 000 à 450 000 € » présenté à AXA le 01/12
+- verbatim: 
+- result: projects/global-ocean-accelerator/about.md, clients/axa.md
+
+## q-20261202-062150 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:1WtVvoissbgjDin8JlZ7IIo49EEaSEtZc@2026-12-01T15:16:20.775Z
+- certainty: hypothesis
+- entities: global-ocean-accelerator; cma-cgm
+- facts: Nouvel onglet « Feuille 1 » (budget estimé présentable au partenaire, sans répartition MA) : total 381 888 € = frais administratifs 35 000 € (1re année seulement) ; espace Station F 111 888 € (40 postes min., négociable à 36, cohorte de 10 à 12 startups) ; sourcing et sélection 50 000 € (Seed+ à Série A, deeptech / BlueTech) ; pilotage et accompagnement 150 000 € ; Demo Day et investisseurs 35 000 € (50 participants) ; RP / rayonnement et relations presse en add-on à définir avec le partenaire (Drive: Modèle économique budget ocean accelerator.xlsx, 2026-12-01); onglets internes inchangés : kickstart 301 888 € et fourchette basse 381 888 € (même source)
+- decisions: 
+- open_loops: GOA : quel budget annoncer aux partenaires : 381 888 € (Feuille 1 du 01/12), 301 888 € (kickstart) ou 400-450 k€ (dit à AXA le 01/12) ?
+- verbatim: 
+- result: projects/global-ocean-accelerator/about.md
+
+## q-20261202-062204 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:1QqIBlc8TAPfJtV6KDi1QjXTHyafW4vayjbu1OCaeeT0@2026-12-01T16:26:16.206Z
+- certainty: fact
+- entities: global-ocean-accelerator; cma-cgm; axa; esa; station-f
+- facts: Mails de suite rédigés après les RDV du 30/11 et du 01/12 : à CMA CGM (Caroline Roux, Vanessa Van Houtte), le deck avec « un budget détaillé pour les deux niveaux de partenariat », retour attendu après présentation à ZEBOX et à l'équipe innovation, invitation à Station F ; à AXA (Ariane Portier, Anne Lainé), le deck à partager aux équipes sustainability, rendez-vous à l'événement Bpifrance ; à l'ESA (Selima Ben Mustapha), lien Station F et deck (Drive: OA - Mails/WhatsApp, 2026-12-01); nouvelles approches rédigées par GM : Danone/Evian via Thomas Kyiaco (directeur RSE de Danone, connu de GM à la Ville de Paris) et SWEN via Giulia Lecarrié (Head of Engagement) ; pitch : 2 à 3 co-partenaires pour co-construire le GOA (Startup Challenges, co-sélection, jury du Demo Day, accès aux données), premiers accords de principe visés d'ici fin 2026 (même source); point avec Assia (Station F) le 01/12 : ODJ retours Monaco, AXA, ESA, CMA CGM ; place des partenaires hors Tier 1 / Tier 2 ; fondations partenaires de Station F ; calendrier de fin d'année : lundi 21/12 point sur la mobilisation des partenaires, lundi 04/01/2027 stratégie pour décrocher des accords de principe (même source)
+- decisions: 
+- open_loops: Vérifier l'envoi effectif des mails de suite à CMA CGM, AXA et ESA (rédigés dans le Drive, envoi invérifiable sans Gmail); GOA : point partenaires le 21/12 et relance stratégique le 04/01/2027 avec Assia
+- verbatim: 
+- result: projects/global-ocean-accelerator/about.md
+
+## q-20261202-062221 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:1b6I6SHFjOnoY0m22USLLDxGNRrs_fxYTUUZDDpOIC58@2026-12-01T16:46:20.180Z
+- certainty: fact
+- entities: renault; art-paris-2027
+- facts: Réunion Renault du 01/12/2026 : flotte recalibrée de 40 à 10 véhicules par jour x 5 jours (moins de véhicules, cibles très calibrées), estimation GR 5 000 €/jour pour la prestation complète, véhicules avec chauffeurs floqués Renault x Art Paris ; Renault peut mettre jusqu'à 20 véhicules (Scénic 100 % électrique, R5, Rafale hybride) ; mise à disposition 5 jours de foire + 48 h en amont (soirée VIP Australie diplomatique le lundi) ; Renault travaille surtout en apport en nature (Drive: Art Paris 2027 - Suivi, 2026-12-01); Art Car sous la nef (60 m² ≈ 50 000 € en add-on, en plus des 30 000 € de fees du sponsoring de base) : budget total jugé trop élevé par Renault ; série limitée « très couture » révélée le 31/03/2027, teasing possible pendant la foire ; fléchage vers le Défilé Renault (53 Champs-Élysées), idée d'une soirée Art Paris au 53 ; la Fondation / Collection Renault relève du mécénat et ne sera pas partenaire officiel (même source); calendrier : contre-proposition de Renault d'ici le vendredi 11/12, visio de suivi semaine du 14/12, COPIL Renault le 17/12 (go/no-go définitif), rencontre physique avec Art Paris décalée du 10/12 à la semaine du 17/12 (même source)
+- decisions: 
+- open_loops: Renault : Naomi recalibre le chiffrage de l'apport véhicules (loyers internes, chauffeurs, 10 x 5 jours); Léonie ajoute une slide KPIs / dashboard ROI au deck Renault (visiteurs touchés, expériences VVIP, trafic flagship); Contre-proposition consolidée Renault avant le 11/12 ; mettre les équipes Défilé Renault dans la boucle
+- verbatim: 
+- result: clients/renault.md, projects/art-paris-2027/about.md
+
+## q-20261202-062231 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:1pkpwyuUikFBoIRyjy2fnDVhUZga92rY7Tfzgp7WdkUk@2026-12-01T16:47:41.461Z
+- certainty: fact
+- entities: renault; art-paris-2027
+- facts: Deck AP27 x Renault mis à jour après la réunion du 01/12 : l'apport flotte mentionne désormais explicitement « 10 véhicules avec chauffeurs par jour x 5 jours » (action de la réunion faite) ; offre inchangée sur le fond (30 000 € fixes, option Art Car ou Promenoir Nord ~60 m² à 50 000 € HT) ; pas encore de slide KPIs / dashboard ROI (Drive: Deck AP27 x Renault, 2026-12-01)
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: clients/renault.md, projects/art-paris-2027/about.md
+
+## q-20261202-062242 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:130oMA3Gkg5y0vQr_4BfCWBywUbMjPYQVUlx-GUYMVn8@2026-12-01T17:22:59.813Z
+- certainty: fact
+- entities: renault; art-paris-2027; art-paris
+- facts: Mail de compte rendu à Renault (Naomi, Annejela) rédigé après la réunion du 01/12 : flotte 10 véhicules/jour x 5 jours chauffeurs inclus, valorisation attendue de Renault ; mise à disposition en amont et soirée au 53 Champs-Élysées à discuter avec Art Paris ; dashboard ROI / KPIs préparé pour la prochaine réunion ; activations retenues : Art Car, série limitée (reveal le 31/03, jour du vernissage), fléchage vers le Défilé Renault ; visio de suivi proposée le jeudi 10/12 à 17h30 (Drive: Art Paris 2027 - Mails, 2026-12-01); mail de Léonie à Audrey et Justin (Art Paris) : rencontre physique avec Renault dans les locaux d'Art Paris demandée la semaine du 14/12 (lundi 14, mardi 15 ou mercredi 16), GM absent car en déplacement, Guillaume Robic et Léonie présents (même source)
+- decisions: 
+- open_loops: CONFLICT art-paris-2027: suivi du 01/12 (visio semaine du 14/12, rencontre physique semaine du 17/12) vs mails rédigés le 01/12 (visio le 10/12 à 17h30, rencontre physique les 14, 15 ou 16/12) : dates à confirmer
+- verbatim: 
+- result: clients/renault.md, projects/art-paris-2027/about.md
+
+## q-20261202-062257 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:13MPkKt_6jkBxMr3ZetrhSrd-KMrGDpZns7wW3OBCvbU@2026-12-01T17:50:13.704Z
+- certainty: fact
+- entities: choiseul-cotonou-2027; virginie-augagneur; cassandre-terninck
+- facts: Nouvel onglet « Business model MA : Ecobank PAES 2027 (Choiseul) » au 01/12/2026 : forfait de base 80 000 € HT facturé à Choiseul (projet de contrat du 23/11, art. 8) ; équipe de base 135 jours : Virginie Augagneur 65 j (10 en phase 1, 55 en phase 2) à 550 €/j de coût = 35 750 € ; GM 10 j (3 + 7), sans coût décaissé ; stagiaire « Founder's Associate » 60 j de janvier à avril 2027 (~1 827 € de gratification) ; marge de base 42 423 € (53 %) ; frais de déplacement hors modèle, à la charge de Choiseul (Drive: Chiffrage Bénin, 2026-12-01); add-ons : CTO Florian 12 j vendus 900 €/j = 10 800 € HT (coût 500 €/j, marge 44 %, tout à distance, surtout en janvier, support badging du 2 au 5 avril, plafond 14 j) ; protocole Cassandre Terninck 12 j vendus 1 000 €/j = 12 000 € HT (coût 750 €/j, marge 25 %) : 5 j en amont, 1 j de répétition, 6 j sur site de J-2 à J+1 (même source); scénario A, add-ons facturés en sus : 102 800 € HT, marge brute 50 223 € (48,9 %), 5 022 € par jour de GM ; scénario B, add-ons inclus dans le forfait : 80 000 € HT, marge 27 423 € (34,3 %), 2 742 € par jour de GM (même source); protocole recadré sur une base de 30 VIP : proposition de Cassandre (cheffe 25 j + chargée de protocole 20 j = 28 750 €) ramenée à 12 j / 9 000 €, la chargée de protocole étant remplacée par un bras droit fourni par l'agence locale ; périmètre retenu : liaison avec les protocoles étrangers et autorités béninoises, cartographie VIP et préséance, protocole de l'ouverture et photo officielle, placements, bilatérales, accueil d'environ 30 VIP ; retirés : transport et hébergement des VVIP, visas, hôtesses senior (agence locale) (même source)
+- decisions: 
+- open_loops: Choiseul : facturer CTO et protocole en sus (scénario A, 102 800 € HT, marge 48,9 %) alors que le projet de contrat du 23/11 les inclut dans le forfait de 80 000 € (scénario B, marge 34,3 %) : à trancher par GM avant signature
+- verbatim: 
+- result: projects/choiseul-cotonou-2027/about.md, people/cassandre-terninck.md
+
+## q-20261202-062306 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:1rkj_SJMiMrrEJgdjq7bmtzKbe5AX9wL6oSqxkk5SfLs@2026-12-01T18:18:01.734Z
+- certainty: fact
+- entities: fondation-cartier-privatisations
+- facts: ODJ préparé pour le point du 03/12/2026 (Armand) : 12 demandes de privatisation traitées depuis le 25/11 (2 refusées, 4 transmises, 6 ajoutées au fichier) ; 4 demandes en attente de l'arbitrage de Ludovic : FIA World Endurance Championship, BSI Lifestyle, Kerialis, CCF ; arbitrages : un shooting de montres de luxe et une demande pour septembre 2027 ; MA veut relancer le passage à Airtable avec un exemple (Drive: FC - ODJ et compte rendu, 2026-12-01)
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: projects/fondation-cartier-privatisations/about.md
+
+## q-20261202-062317 | integrated
+- date: 2026-12-02
+- source: drive
+- session: drive:1F9Jwul47AavUtgXwKkWDUbJC4LXZUj5h9803ChoA5vk@2026-12-01T18:30:14.825Z
+- certainty: fact
+- entities: paris-economic-forum-2026; ambassade-egypte; edb-singapore
+- facts: One-pager du forum (journée du 02/12/2026, Automobile Club de France) : délégations portées par MA : Égypte (Emad Sonbaty, président de la CCFE et Head of Global Rewards d'Orange Business, vu deux fois par MA pour le PEF et ChangeNOW ; Mahmoud Soliman, CEO de TMT for Multi Trading & Distribution ; Bassem Badr, ministre plénipotentiaire de l'ambassade d'Égypte, facilitateur de la délégation, présent le matin) ; Singapour (S.E. Umej Bhatia, ambassadeur, prise de parole à 17h35 « The Other Growths : le modèle de Singapour ») ; Hong Kong (Kasper Ng, Deputy Representative du HKETO ; 30e anniversaire de la rétrocession en 2027) (Drive: PEF - One-pager Forum, 2026-12-01); programme : ouverture Vincent Ducrey x Philippe Aghion à 8h45, 4 thèmes (puissance européenne, IA capital et travail, longévité, produire-vendre-informer), gala dinner 19h-22h30 ; confusion signalée sur la prise de parole de l'ambassadeur d'Égypte (même source)
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: projects/paris-economic-forum-2026/about.md
