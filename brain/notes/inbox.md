@@ -1027,3 +1027,123 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - open_loops: 
 - verbatim: 
 - result: projects/paris-economic-forum-2026/about.md
+
+## q-20261203-062150 | integrated
+- date: 2026-12-03
+- source: drive
+- session: drive:1uMrQYmAtPrif5g7Ph0e4p-qLFFJ6BKm-@2026-12-02T10:05:07.599Z
+- certainty: hypothesis
+- entities: choiseul-cotonou-2027
+- facts: Contre-propositions de MA dans le projet de NDA Choiseul (version modifiée le 02/12, non signée) : non-sollicitation assortie d'exceptions (relation antérieure justifiée, sollicitation spontanée, demande d'un autre client MA sans lien direct avec le projet) ; MA peut citer Choiseul Associates parmi ses références, sans mention du projet, du client ni des participants ; durée ramenée de 5 ans après la fin des relations à 2 ans après la fin de la mission (art. 6 sans limite), les deux rédactions coexistent dans le fichier ; exception pour informer les personnes pressenties (CTO, responsable du protocole) déjà tenues à la confidentialité ; annexe : GM directeur de mission, Virginie Augagneur cheffe de projet, Florian CTO, Cassandre responsable du protocole, un stagiaire dès janvier 2027 (Drive: Choiseul - NDA Maréchal Advisory - projet 23 nov 2026, 2026-12-02)
+- decisions: 
+- open_loops: Faire accepter par Choiseul les modifications du NDA (exceptions de non-sollicitation, durée 2 ans, référence client)
+- verbatim: 
+- result: projects/choiseul-cotonou-2027/about.md
+
+## q-20261203-062151 | integrated
+- date: 2026-12-03
+- source: drive
+- session: drive:1d4r24Rb2px9Z2iCzpTZd8t_i-LTskTOu@2026-12-02T10:09:09.793Z
+- certainty: fact
+- entities: choiseul-cotonou-2027; florian-woisel
+- facts: Cadrage du lot CTO par Florian Woisel (30/11) : 3 packages, Essentiel ~11,5 j (9 à 14 j), Recommandé ~16 j (12,5 à 19,5 j), Complet ~20 j (15 à 24,5 j), build et accompagnement compris, sur ~12 semaines ; sous-traitance de MA, à distance, sans présence sur place ni COPIL ; outil socle recommandé pretix (codes partenaires plafonnés au quota, inscription, badges, check-in ; 0 à 50 € pour 500 invités), alternative Luma ; hors scope : équipement d'accueil, kit délégué, plan technique, chatbot délégués (agence Virage AI) ; risque principal : connexion internet au Sofitel ; marge conseillée 15 à 20 % sur le devis ; accompagnement ≈ un tiers du total ; le document parle de 500 invités sur invitation (Drive: Sommet Ecobank × Choiseul – Cadrage outils (lot CTO), 2026-11-30)
+- decisions: 
+- open_loops: Faire trancher par Choiseul (via MA) les décisions qui fixent le package CTO : portail speakers ou Google Drive, signature électronique, qui opère les invitations après passation, quotas bloquants ou alerte, volume de visas, impression des badges, site, options (sous-titres, bilatérales, agent IA); CONFLICT choiseul-cotonou-2027: 350 participants vs 500 invités (cadrage CTO du 30/11); CONFLICT choiseul-cotonou-2027: CTO 12 j dans le business model vs packages de 11,5 à 20 j
+- verbatim: 
+- result: projects/choiseul-cotonou-2027/about.md, people/florian-woisel.md
+
+## q-20261203-062152 | integrated
+- date: 2026-12-03
+- source: drive
+- session: drive:1qvZ-AN6M0NCtwF4hFS3h37crDuLqkQYR@2026-12-02T10:10:20.086Z
+- certainty: fact
+- entities: cassandre-terninck; choiseul-cotonou-2027
+- facts: Proposition de Cassandre Terninck (mail du 01/12 archivé dans le Drive) : accompagnement protocole et gestion de 40 VVIP (institutionnels et corporate) ; équipe : cheffe du protocole 25 j à 750 € HT/j (dont 6 à 10 j sur place), chargée de protocole 20 j à 500 € HT/j, 2 à 5 hôtesses senior sur place à tarification locale ; frais de vie, transport et hébergement non inclus ; missions : invitations et correspondances, transport, hébergement et visas, protocole d'accueil avec les autorités locales, relations avec les protocoles étrangers, bilatérales, placements à table et en salle (Drive: Proposition Choiseul x Ecobank, Bénin - 5-6 avril 2027, 2026-12-01)
+- decisions: 
+- open_loops: CONFLICT cassandre-terninck: recadrage sur 30 VIP (Chiffrage Bénin, 01/12) vs proposition sur 40 VVIP
+- verbatim: 
+- result: projects/choiseul-cotonou-2027/about.md, people/cassandre-terninck.md
+
+## q-20261203-062153 | integrated
+- date: 2026-12-03
+- source: drive
+- session: drive:13MPkKt_6jkBxMr3ZetrhSrd-KMrGDpZns7wW3OBCvbU@2026-12-02T18:12:42.071Z
+- certainty: fact
+- entities: choiseul-cotonou-2027; cassandre-terninck
+- facts: Business model mis à jour le 02/12 : GM valorisé 1 500 €/j en coût (10 j = 15 000 €), coûts externes 67 577 € ; base 80 000 € HT marge 27 423 € (34,3 %) ; scénario A (CTO et protocole en sus) 102 800 € HT, marge 35 223 € (34,3 %) ; scénario B (inclus) 80 000 € HT, marge 12 423 € (15,5 %) ; CTO option renfort 2 j à 900 € sur commande écrite (plafond Florian 14 j) (Drive: Chiffrage Bénin, 2026-12-02)
+- decisions: TJM vendu de Guillaume fixé à 1 500 € HT sur le sommet Choiseul, même montant en coût (rémunération de GM avant marge) | why: décision de Guillaume du 02/12/2026 inscrite dans l'onglet Pricing forfait du Chiffrage Bénin
+- open_loops: CONFLICT choiseul-cotonou-2027: marges du 01/12 (A 48,9 %, B 34,3 %) vs 02/12 (A 34,3 %, B 15,5 %)
+- verbatim: 
+- result: projects/choiseul-cotonou-2027/about.md, decisions.md
+
+## q-20261203-062154 | integrated
+- date: 2026-12-03
+- source: drive
+- session: drive:13MPkKt_6jkBxMr3ZetrhSrd-KMrGDpZns7wW3OBCvbU@2026-12-02T18:12:42.071Z
+- certainty: hypothesis
+- entities: choiseul-cotonou-2027
+- facts: Onglet « Pricing forfait tout compris » (02/12, non envoyé) : GM 10 j à 1 500 €, équipe (Virginie 65 j, Florian 12 j, Cassandre 12 j) à 750 € HT/j vendus (haut de la fourchette 650-750 € annoncée à Choiseul) pour un coût de 625 €/j (menu 600/625/650), stagiaire 60 j vendus 150 €/j (coût 5 595 € sur 6 mois) ; total 90 750 € HT (P1 14 250 €, P2 76 500 €), marge 14 530 € (16,0 %) ; sensibilité : 18,5 % à 600 €/j, 13,6 % à 650 €/j (Drive: Chiffrage Bénin, 2026-12-02)
+- decisions: 
+- open_loops: Choisir entre forfait 80 000 € (contrat Choiseul), 90 750 € tout compris et 102 800 € avec add-ons, avant signature
+- verbatim: 
+- result: projects/choiseul-cotonou-2027/about.md (Questions ouvertes)
+
+## q-20261203-062207 | integrated
+- date: 2026-12-03
+- source: drive
+- session: drive:1rkj_SJMiMrrEJgdjq7bmtzKbe5AX9wL6oSqxkk5SfLs@2026-12-02T15:00:03.728Z
+- certainty: fact
+- entities: fondation-cartier-privatisations
+- facts: ODJ final du point du 03/12 (Armand) : 24 demandes traitées depuis le 25/11 (3 refusées, 5 transmises, 10 formulaires envoyés, 6 ajoutées au fichier) ; 5 en attente d'arbitrage de Ludovic : FIA World Endurance Championship, BSI Lifestyle, Kerialis, CCF, De Pardieu (qui a relancé) ; arbitrages demandés : shooting de montres de luxe, demande Centre Pompidou x LVMH ; MA pousse Airtable avec un exemple et demande un feedback par mail (Drive: FC - ODJ et compte rendu, 2026-12-02)
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: projects/fondation-cartier-privatisations/about.md
+
+## q-20261203-062208 | integrated
+- date: 2026-12-03
+- source: drive
+- session: drive:13ft-NBCJW9n3qSANInRS02SES0k8957TZvSM8cpitwM@2026-12-02T10:53:15.721Z
+- certainty: fact
+- entities: edl-generation-2030; sue-devine; fondation-cartier
+- facts: Brouillon de mail de remerciement de GM à Sue Devine : son travail avec l'École du Louvre s'est achevé en novembre 2026 (Drive: EDL - Mails, 2026-12-02) ; mail de GM à l'assistante d'Alain-Dominique Perrin (Richemont) pour renvoyer le courrier de Claire Barbillon après un appel et faciliter un rendez-vous (Drive: EDL - Mails, 2026-12-02)
+- decisions: 
+- open_loops: Rendez-vous Claire Barbillon x Alain-Dominique Perrin à caler
+- verbatim: 
+- result: projects/edl-generation-2030/about.md, people/sue-devine.md
+
+## q-20261203-062209 | integrated
+- date: 2026-12-03
+- source: drive
+- session: drive:13ft-NBCJW9n3qSANInRS02SES0k8957TZvSM8cpitwM@2026-12-02T10:53:15.721Z
+- certainty: hypothesis
+- entities: edl-generation-2030; fonds-ecole-du-louvre
+- facts: Le même brouillon à Sue indique que la mission de GM auprès du FEDL « will be coming to an end as well » (Drive: EDL - Mails, 2026-12-02) : fin de mission MA au FEDL annoncée dans un brouillon, sans décision écrite ailleurs
+- decisions: 
+- open_loops: Confirmer si la mission MA au FEDL s'arrête (date, livre blanc, reconduction 2027 abandonnée ?)
+- verbatim: 
+- result: projects/edl-generation-2030/about.md (Questions ouvertes)
+
+## q-20261203-062210 | integrated
+- date: 2026-12-03
+- source: drive
+- session: drive:1jcBXhu4_OMHoT7QPdrzMDEACMAan5iRTvg1jC2QXyxU@2026-12-02T15:18:57.347Z
+- certainty: fact
+- entities: edl-generation-2030; majid-boustany
+- facts: Mail post-événement rédigé par MA (FR, vouvoiement et tutoiement ; version EN à décliner) : l'inauguration de l'amphithéâtre Louise Bourgeois « s'est tenu[e] le 17 novembre » à l'École du Louvre, amphithéâtre comble ; dons de Majid Boustany : un bronze d'Auguste Rodin (La Méditation) et trois photographies de Louise Bourgeois par Jean-François Jaussaud ; article du Figaro joint (Drive: FEDL - Inauguration amphi Louise Bourgeois - Mail d'invitation, 2026-12-02)
+- decisions: 
+- open_loops: Envoyer le mail post-inauguration (FR puis EN) aux invités
+- verbatim: 
+- result: projects/edl-generation-2030/about.md, people/majid-boustany.md
+
+## q-20261203-062211 | integrated
+- date: 2026-12-03
+- source: drive
+- session: drive:1MSBjvP9Z308IRsqKkg2jDhDS7WLbCxKlZnD3horo1BE@2026-12-02T17:03:46.392Z
+- certainty: fact
+- entities: global-ocean-accelerator; orange
+- facts: Nouvelles approches GOA : WhatsApp de GM à Jérôme Goulard (Orange) avant un rendez-vous à la Climate House, angle câbles sous-marins ; mail de GM à Jean Hauss pour une mise en relation avec l'équipe d'André Hoffmann (The André Hoffmann Fellowship), rencontre évoquée au World Economic Forum de janvier 2027 (Drive: GOA - Lettre & mail type, 2026-12-02)
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: projects/global-ocean-accelerator/about.md

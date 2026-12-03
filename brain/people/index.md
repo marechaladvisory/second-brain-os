@@ -1,12 +1,14 @@
-# people/ index (generated 2026-12-02, 65 notes)
+# people/ index (generated 2026-12-03, 66 notes)
 
 ## active
-- [[cassandre-terninck]] (updated 2026-12-02, imp 2): Cheffe du protocole pressentie (add-on) sur le sommet Ecobank PAES 2027 de Choiseul ; ex-VivaTech ; 12 jours vendus 1 000 €/j dans le business model MA du 01/12/2026.
+- [[cassandre-terninck]] (updated 2026-12-03, imp 2): Cheffe du protocole pressentie (add-on) sur le sommet Ecobank PAES 2027 de Choiseul ; ex-VivaTech ; 12 jours vendus 1 000 €/j dans le business model MA du 01/12/2026.
+- [[florian-woisel]] (updated 2026-12-03, imp 2): CTO freelance pressenti (add-on) sur le sommet Ecobank PAES 2027 de Choiseul ; auteur du cadrage du lot CTO du 30/11/2026 (3 packages de ~11,5 à ~20 jours, à distance).
+- [[majid-boustany]] (updated 2026-12-03, imp 3): Fondateur de la Francis Bacon MB Art Foundation, grand mécène de l'École du Louvre (bibliothèque, amphithéâtre qui porte son nom) et membre du CA du FEDL.
+- [[sue-devine]] (updated 2026-12-03, imp 4): Consultante US (Sue Devine Consulting LLC, Los Angeles), ex-directrice des American Friends of the Louvre, sous-traitante du FEDL pour la campagne US ; son travail pour l'École du Louvre s'est achevé en novembre 2026 (brouillon de remerciement de GM du 02/12).
 - [[alexandre-edelmann]] (updated 2026-12-01, imp 3): Head of Presence Switzerland, contact personnel de GM (tutoyé) ; porte d'entrée du partenariat suisse de ChangeNOW 2027 (offre du 30/11/2026 : Swiss AI & Data Pavilion + Forum à 50 k€, voir [[presence-suisse]]).
 - [[selima-ben-mustapha]] (updated 2026-12-01, imp 2): Chargée des projets d'observation de la Terre à l'Agence spatiale suédoise et cheffe de la délégation suédoise au Program Board Earth Observation de l'ESA ; interlocutrice ESA du Global Ocean Accelerator (RDV du 30/11/2026).
 - [[stephane-ouaki]] (updated 2026-11-27, imp 3): Chef de département à l'EIC / EISMEA ; destinataire de la proposition CN27 (EIC Energy House 50 k€ ou 100 k€ avec l'Electrification Forum, offre du 25/11/2026) et d'une lettre de Santiago Lefebvre datée du 21/10/2026.
 - [[tiana]] (updated 2026-11-27, imp 3): Assistante externe basée à Madagascar (Tiana Randria d'après son nom affiché) : traitement de masse de la base Airtable de MA, puis, depuis le 12/11/2026, logistique candidats du recrutement janvier 2027 depuis la boîte de GM (« Assistante de Guillaume Maréchal ») ; renfort possible sur Cotonou ; statut non écrit.
-- [[majid-boustany]] (updated 2026-11-24, imp 3): Fondateur de la Francis Bacon MB Art Foundation, grand mécène de l'École du Louvre (bibliothèque, amphithéâtre qui porte son nom) et membre du CA du FEDL.
 - [[guillaume-robic]] (updated 2026-11-20, imp 4): Consultant indépendant (« Strategic Partnership Advisor », plateforme DIWALL), associé externe de GM sur Art Paris 2027 et le Centre Pompidou-Metz, et avant sur le Prix Her Art.
 - [[assia-dalla-vedova]] (updated 2026-11-18, imp 2): Business Development Associate - Corporate Partnerships de Station F ; en copie du Global Ocean Accelerator depuis le 05/11/2026, relaie Abigaïl Bouaziz (absente du 17 au 30/11) sur le RDV CMA CGM du 24/11, onboardée côté MA le 18/11.
 - [[laure-assumpcao]] (updated 2026-11-18, imp 2): Avocate à la Cour chez UGGC Avocats, contact réseau de GM (tutoiement) ; a accepté un échange sur Art Paris 2027 le 06/11/2026, RDV le 25/11/2026 à 16h30.
@@ -44,7 +46,6 @@
 - [[charlotte-lordet]] (updated 2026-10-26, imp 5): Head of Institutional Partnerships / International Business Lead de ChangeNOW (Team Instit) ; interlocutrice principale et négociatrice de MA sur CN26-CN27 ; biweekly d'une heure avec GM.
 - [[abiodun-odunuga]] (updated 2026-10-22, imp 4): CEO de Bridge and Value, partenaire Nigeria de MA (MoU MA x B&V du 23/07/2026) et « Official ChangeNOW Ambassador for Nigeria » (MoU CN x B&V d'octobre 2026) ; client du package Nigeria au PEF 2026 (8 000 € HT).
 - [[sandrine-arrecgros]] (updated 2026-10-21, imp 3): Secrétaire générale de l'École du Louvre et secrétaire du FEDL ; valide formellement les actions de MA ; vouvoyée.
-- [[sue-devine]] (updated 2026-10-21, imp 4): Consultante US (Sue Devine Consulting LLC, Los Angeles), ex-directrice des American Friends of the Louvre, sous-traitante du FEDL pour la campagne US ; contrat jusqu'à mi-novembre 2026, suite inconnue.
 - [[geoffroy-berson]] (updated 2026-10-14, imp 3): Attaché Innovation de l'Ambassade de France en Afrique du Sud, Lesotho et Malawi ; partenaire de MA depuis 2024 (South Africa House) ; retour confirmé pour CN27 (package 20 000 €), témoin vedette du kick-off du 14/10/2026.
 - [[rich-yu-chu-chen]] (updated 2026-10-14, imp 3): CEO d'Impact Hub Taipei ; signataire du MoU avec ChangeNOW du 08/09/2026 (Taiwan House, offre 40 k€) et signataire prévu du MoU avec Waves of Change.
 - [[runa-khan]] (updated 2026-10-14, imp 3): Fondatrice de l'ONG Friendship (Bangladesh, 2002) ; prospect de MA pour la conférence « Bridge International Climate Finance Days » de mars 2027 (scope of work rédigé, budget non arrêté).

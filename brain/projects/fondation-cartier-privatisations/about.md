@@ -3,8 +3,8 @@ title: Fondation Cartier Privatisations
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-02
-review_by: 2026-12-31
+updated: 2026-12-03
+review_by: 2027-01-02
 importance: 4
 supersedes: ""
 superseded_by: ""
@@ -15,7 +15,7 @@ summary: Depuis le 25/03/2026, MA gère le premier niveau des demandes de privat
 # Fondation Cartier Privatisations
 
 ## Statut
-- ODJ préparé pour le point du 03/12/2026 (Armand) : 12 demandes traitées depuis le 25/11 (2 refusées, 4 transmises, 6 ajoutées au fichier) ; 4 en attente d'arbitrage de Ludovic : FIA World Endurance Championship, BSI Lifestyle, Kerialis, CCF ; arbitrages : un shooting de montres de luxe et une demande pour septembre 2027 ; MA veut relancer le passage à Airtable avec un exemple (Drive: FC - ODJ et compte rendu, 2026-12-01).
+- ODJ final du point du 03/12/2026 (Armand) : **24 demandes traitées** depuis le 25/11 (3 refusées, 5 transmises, 10 formulaires envoyés, 6 ajoutées au fichier) ; **5 en attente d'arbitrage** de Ludovic : FIA World Endurance Championship, BSI Lifestyle, Kerialis, CCF, De Pardieu (qui a relancé) ; arbitrages demandés : un shooting de montres de luxe et une demande Centre Pompidou x LVMH ; MA pousse Airtable avec un exemple et demande un feedback par mail (Drive: FC - ODJ et compte rendu, 2026-12-02). Version précédente du 01/12 : 12 demandes traitées, 4 en attente, arbitrage sur une demande pour septembre 2027.
 Actif au 2026-11-25 (ODJ Ludovic et Armand) : 8 demandes traitées dans la semaine, 1 refusée, 7 ajoutées au fichier ; 1 demande en attente d'arbitrage de Ludovic (Iroko) ; formulaire modifié pour le Studio ; reporting de novembre en cours de finalisation (Drive: FC - ODJ et compte rendu, 2026-11-25). Au 18/11 : 11 demandes traitées, 1 refusée, 10 ajoutées ; plaquettes mises à jour bien reçues (Drive: FC - ODJ et compte rendu, 2026-11-18). Semaine du 11/11 : 14 demandes traitées ; plusieurs demandes de privatisation du Studio refusées à cause des travaux (Drive: FC - ODJ et compte rendu, 2026-11-11). Airtable et dashboard « en attente » (Drive: FC - ODJ et compte rendu, 2026-11-10).
 
 ## Objectif

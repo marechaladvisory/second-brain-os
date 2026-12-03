@@ -1,4 +1,4 @@
-# clients/ index (generated 2026-12-02, 83 notes)
+# clients/ index (generated 2026-12-03, 83 notes)
 
 ## active
 - [[axa]] (updated 2026-12-02, imp 4): Groupe d'assurance sollicité sur plusieurs fronts (Global Ocean Accelerator, École du Louvre, conseil en philanthropie, Waves of Change) ; aucun engagement signé ; RDV GOA du 01/12/2026 avec le pôle Nature : le Fonds AXA pour le Progrès Humain ne peut pas financer une structure commerciale, deck transmis aux équipes sustainability business d'AXA, retour en janvier 2027.

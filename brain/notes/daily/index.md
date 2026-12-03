@@ -1,6 +1,7 @@
-# notes/daily/ index (generated 2026-12-02, 6 notes)
+# notes/daily/ index (generated 2026-12-03, 7 notes)
 
 ## active
+- [[2026-12-03]] (updated 2026-12-03, imp 2): Point Fondation Cartier (5 arbitrages en attente) ; veille Drive du 02/12 intégrée (Choiseul : TJM GM 1 500 €, marges revues, cadrage CTO ; FEDL : fin de mission évoquée).
 - [[2026-12-02]] (updated 2026-12-02, imp 2): Journée du Paris Economic Forum (délégations Égypte, Singapour, Hong Kong) ; veille Drive du 01/12 intégrée (Choiseul, GOA, Art Paris/Renault).
 - [[2026-12-01]] (updated 2026-12-01, imp 2): État du 01/12/2026 - RDV AXA (pôle Nature) à 14h pour le GOA, ouverture du PEF (séminaire Ambassade d'Égypte, cocktail à l'Élysée) ; veille Drive du 30/11 intégrée (RDV CMA CGM et ESA tenus, offre Suisse à 50 k€, AFBA décalé au 15/12).
 - [[2026-11-27]] (updated 2026-11-27, imp 2): État du 27/11/2026 - RDV EIC (Ouaki x Santiago x GM) en visioconférence, deck final Energy House 50 k€ / + Electrification Forum 100 k€ ; Renault présente l'opportunité AP27 à sa direction.

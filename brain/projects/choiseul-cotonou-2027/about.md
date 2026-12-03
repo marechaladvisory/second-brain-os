@@ -3,14 +3,14 @@ title: Sommet Choiseul x Ecobank Cotonou 2027
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-02
-review_by: 2027-01-01
+updated: 2026-12-03
+review_by: 2027-01-02
 importance: 5
 supersedes: ""
 superseded_by: ""
 sources: []
 aliases: [Ecobank PAES 2027, Pan-African Economic Summit, Cotonou 2027, Sommet Économique International de Cotonou, Choiseul Bénin, Bénin Choiseul Ecobank, AMO Cotonou]
-summary: MA en marque blanche, direction de projet opérationnelle du sommet « Ecobank PAES 2027, powered by Choiseul » (Sofitel Cotonou, 5-6 avril 2027, 350 participants) ; projet de contrat Choiseul du 23/11/2026 à 80 000 € HT forfaitaires en 2 phases (phase 2 conditionnée au contrat Choiseul-Ecobank), non signé ; modèle interne du 01/12 : marge 34 % si CTO et protocole inclus, 49 % s'ils sont facturés en sus (102 800 € HT).
+summary: MA en marque blanche, direction de projet opérationnelle du sommet « Ecobank PAES 2027, powered by Choiseul » (Sofitel Cotonou, 5-6 avril 2027, 350 participants) ; projet de contrat Choiseul du 23/11/2026 à 80 000 € HT forfaitaires en 2 phases (phase 2 conditionnée au contrat Choiseul-Ecobank), non signé ; modèle interne mis à jour le 02/12 (GM valorisé 1 500 €/j) : marge 15,5 % si CTO et protocole inclus, 34,3 % s'ils sont facturés en sus (102 800 € HT) ; variante « tout compris » à 90 750 € HT étudiée.
 ---
 # Sommet Choiseul x Ecobank Cotonou 2027
 
@@ -35,13 +35,15 @@ Prospect avancé au 2026-11-20 : deuxième réunion tenue le 20/11/2026 (Simone,
 - Cahier des charges Choiseul : 123 postes, dont 45 impliquant MA, 48 l'agence locale béninoise, 47 Choiseul, 9 le client, 7 le lieu. Postes MA seuls : chef d'orchestre (J-3 à J+1), coordination fournisseurs, contenus écrans, interprétation simultanée FR/EN, collecte des supports, run of show, cartons d'invitation (2 séries), plateforme d'inscription/RSVP, salon VIP/green room. Partagés : sélection de l'agence locale, assurances, plan d'implantation, stratégie invitations et quotas, mapping VIP/protocole, plans de table, visas et lettres d'invitation, badges (550), hôtesses, décor, sécurité des officiels (Drive: CDC Production Sommet Cotonou.xlsx, 2026-10-05).
 - Répartition validée le 12/11 : Ecobank = thème, audience, KPI, interventions des dirigeants ; Choiseul = vision, concept, DA, programme, intervenants, identité visuelle, MC bilingue, budget maître ; MA = chef d'orchestre, fournisseurs, run of show, invitations/quotas, RSVP, interprétation ; agence locale = production technique (scène, LED 12 m, son, lumière, captation, Wi-Fi, groupe électrogène, badges, hôtesses). Identité visuelle confiée à une graphiste (« Powered by Choiseul »). Communication / RP hors périmètre MA (Drive: 1- Pilotage Bénin, 2026-11-13).
 - Phasage (79 jours-hommes, note du 13/11) : 1. cadrage et sélection de l'agence (nov.-déc. 2026, 16 j, repérage n°1 à Cotonou 4 j) ; 2. conception et architecture (janv.-fév. 2027, 14 j) ; 3. production et visite technique (fév.-mars 2027, 22 j, visite n°2 4 j) ; 4. exécution et run of show (fin mars-avr. 2027, 23 j, présence J-4 à J+1) ; 5. clôture et recommandations (avr.-mai 2027, 4 j).
+- **Cadrage du lot CTO** par [[florian-woisel]] (30/11) : 3 packages, Essentiel ~11,5 j (9 à 14 j), Recommandé ~16 j (12,5 à 19,5 j), Complet ~20 j (15 à 24,5 j), build et accompagnement compris sur ~12 semaines ; sous-traitance de MA, à distance, sans présence sur place ni COPIL ; outil socle recommandé pretix (un code par partenaire plafonné au quota, inscription, badges, check-in ; 0 à 50 € pour 500 invités), alternative Luma si les quotas restent indicatifs ; options : portail speakers (Softr), signature électronique, site statique ou WordPress, sous-titres IA, bilatérales, agent IA ; hors scope : équipement d'accueil, kit délégué, plan technique, chatbot délégués (agence Virage AI) ; risque principal : connexion internet du Sofitel ; marge conseillée 15 à 20 % sur le devis, l'accompagnement pèse un tiers du total (Drive: Sommet Ecobank × Choiseul – Cadrage outils (lot CTO), 2026-11-30).
 - Outil proposé : Airtable dédié (contacts, tags VIP/speaker/protocole, déroulé temps réel), vues en lecture seule pour le client, propriété transférée à Choiseul ; Choiseul utilise Teams, Notion, HubSpot.
 - Options hors forfait : lead technique (CTO), responsable protocole d'État, pôle relations presse.
 
 ## Argent
 - **2026-11-23, projet de contrat Choiseul** (non signé) : prix forfaitaire global « [80 000] € HT » (entre crochets), répartition phase 1 / phase 2 non remplie ; phase 1 (cadrage, sélection de l'agence) payée 100 % à son achèvement ; phase 2 (production, exécution, jusqu'au 30/04/2027) 30 % à l'activation, 40 % au 15/03/2027, 30 % après le sommet ; paiement à 30 jours ; **l'équipe entière, CTO, protocole et stagiaire compris, est incluse dans le forfait** ; frais de mission à la charge de Choiseul (vols en économie) ; MA n'avance aucun frais pour des tiers (Drive: Choiseul - Contrat Maréchal Advisory - projet 23 nov 2026, 2026-11-23).
-- **2026-12-01, business model MA** : base 80 000 € HT ; coûts : Virginie Augagneur 65 j à 550 €/j = 35 750 €, GM 10 j sans coût décaissé, stagiaire « Founder's Associate » 60 j (~1 827 €) ; marge de base 42 423 € (53 %). Add-ons : CTO Florian 12 j vendus 900 €/j = 10 800 € HT (coût 500 €/j), protocole [[cassandre-terninck]] 12 j vendus 1 000 €/j = 12 000 € HT (coût 750 €/j). **Scénario A** (add-ons en sus) : 102 800 € HT, marge 50 223 € (48,9 %) ; **scénario B** (add-ons inclus, comme dans le projet de contrat) : 80 000 € HT, marge 27 423 € (34,3 %) (Drive: Chiffrage Bénin, 2026-12-01).
-- Protocole recadré sur 30 VIP (01/12) : proposition de Cassandre (cheffe 25 j + chargée 20 j = 28 750 €) ramenée à 12 j / 9 000 €, la chargée remplacée par un bras droit de l'agence locale ; retirés du périmètre : transport et hébergement des VVIP, visas, hôtesses senior (même source).
+- **2026-12-02, business model MA (mis à jour)** : base 80 000 € HT ; coûts : Virginie Augagneur 65 j à 550 €/j = 35 750 €, GM 10 j valorisés 1 500 €/j = 15 000 € (sa rémunération, pas de coût décaissé), stagiaire « Founder's Associate » 60 j (~1 827 €) ; marge de base 27 423 € (34,3 %). Add-ons : CTO Florian 12 j vendus 900 €/j = 10 800 € HT (coût 500 €/j ; renfort optionnel 2 j sur commande écrite, plafond 14 j), protocole [[cassandre-terninck]] 12 j vendus 1 000 €/j = 12 000 € HT (coût 750 €/j). **Scénario A** (add-ons en sus) : 102 800 € HT, coûts 67 577 €, marge 35 223 € (34,3 %) ; **scénario B** (add-ons inclus, comme dans le projet de contrat) : 80 000 € HT, marge 12 423 € (15,5 %) (Drive: Chiffrage Bénin, 2026-12-02).
+- **2026-12-02, variante « forfait tout compris »** (onglet de travail, non envoyée) : TJM vendu de GM 1 500 € HT (décision de Guillaume du 02/12, voir [[decisions]]), équipe (Virginie 65 j, Florian 12 j, Cassandre 12 j) vendue 750 € HT/j, haut de la fourchette 650-750 € annoncée à Choiseul, pour un coût de 625 €/j ; stagiaire 60 j vendus 150 €/j (coût 5 595 € sur 6 mois) ; total **90 750 € HT** (P1 14 250 €, P2 76 500 €), marge 14 530 € (16,0 %) ; 18,5 % si l'équipe coûte 600 €/j, 13,6 % à 650 €/j (même source).
+- Protocole recadré sur 30 VIP (01/12) : proposition de Cassandre (cheffe 25 j + chargée 20 j = 28 750 €) ramenée à 12 j / 9 000 €, la chargée remplacée par un bras droit de l'agence locale ; retirés du périmètre : transport et hébergement des VVIP, visas, hôtesses senior (Drive: Chiffrage Bénin, 2026-12-01). La proposition initiale de Cassandre (mail du 01/12) portait sur **40 VVIP** : cheffe 25 j à 750 € HT/j (dont 6 à 10 j sur place), chargée 20 j à 500 € HT/j, 2 à 5 hôtesses senior à tarif local, frais non inclus (Drive: Proposition Choiseul x Ecobank, Bénin - 5-6 avril 2027, 2026-12-01).
 Quatre chiffrages successifs, du plus ancien au plus récent ; le prix final envoyé à Choiseul n'est pas documenté.
 - **2026-11-02, brouillon de mail à Léa** (première approche) : « Senior (moi) 2000€ HT TJM », chef de projet « 750 / 650 € HT TJM », déplacements à la charge de Choiseul (Drive: Mail Léa Choiseul Bénin nov 2026, 2026-11-02).
 - **2026-11-02, chiffrage** (version antérieure) : Founder & CEO 2 500 €/j x 21 j + junior 650 €/j x 55 j = 76 jours, **88 250 € HT** (phase 1 22 250 €, phase 2 36 250 €, phase 3 21 500 €, phase 4 8 250 €) (Drive: Chiffrage Bénin, 2026-11-02).
@@ -75,6 +77,7 @@ Quatre chiffrages successifs, du plus ancien au plus récent ; le prix final env
 ## Décisions
 - 2026-11-12 : déjeuner en intérieur, tente extérieure écartée. Pourquoi : clims visibles, bruit, image dégradée (Drive: 1- Pilotage Bénin).
 - 2026-11-12 : enveloppe 70-80 k€ ; +10 % absorbé, au-delà de +15 % avenant. Pourquoi : cadrage budgétaire (même source).
+- 2026-12-02 : TJM vendu de GM fixé à 1 500 € HT sur ce sommet, même montant en coût. Pourquoi : décision de Guillaume inscrite dans le Chiffrage Bénin ([[decisions]]).
 - 2026-11-13 (proposition, non signée) : MA en marque blanche, Choiseul garde la relation Ecobank ; remise partenaire −30 % sur le TJM de GM. Pourquoi : rester dans l'enveloppe Choiseul et préserver la relation Choiseul-Ecobank (Drive: Interne - Note de cadrage Bénin).
 - Exigence MA : droit de validation sur devis, BAT et bons à payer de l'agence locale, et participation à sa sélection (pas seulement consultative). Pourquoi : l'agence porte ~48 postes.
 
@@ -94,9 +97,13 @@ Quatre chiffrages successifs, du plus ancien au plus récent ; le prix final env
 
 ## Questions ouvertes
 - Prix : 80 000 € HT (projet de contrat du 23/11 et business model du 01/12) contre 76 150 € HT (note de cadrage du 13/11) : le montant de 80 000 € est-il celui envoyé à Choiseul ?
-- CTO et protocole : options hors forfait (note du 13/11 ; scénario A du 01/12, 102 800 € HT) ou inclus dans le forfait (projet de contrat du 23/11, art. 3 ; marge ramenée à 34 %) ? À trancher avant signature.
+- CTO et protocole : options hors forfait (note du 13/11 ; scénario A du 01/12, 102 800 € HT) ou inclus dans le forfait (projet de contrat du 23/11, art. 3 ; marge ramenée à 15,5 % selon le modèle du 02/12) ? À trancher avant signature.
+- Prix à proposer : 80 000 € (contrat Choiseul, marge 15,5 % si CTO et protocole inclus), 90 750 € HT tout compris (variante du 02/12, marge 16 %) ou 102 800 € HT add-ons en sus (marge 34,3 %) ?
+- Taille du sommet : 350 participants (CDC du 19/11) contre « 500 invités, sur invitation uniquement » dans le cadrage CTO du 30/11 ; le chiffre dimensionne quotas, badges et licences.
+- CTO : 12 j dans le business model (01-02/12) contre 11,5 j (Essentiel), 16 j (Recommandé) ou 20 j (Complet) dans le cadrage de Florian ; quel package vendre ?
+- Protocole : base 30 VIP (recadrage MA du 01/12) ou 40 VVIP (proposition de Cassandre du 01/12) ?
 - Sélection de l'agence locale : MA exigeait un droit de validation et une participation à la sélection ; le projet de contrat ne prévoit qu'une recommandation écrite, décision finale à Choiseul (art. 5).
-- Non-concurrence et non-sollicitation de 24 mois après le terme (Ecobank et éditions suivantes, réseau, partenaires, mécènes et fournisseurs de Choiseul), aucune référence au sommet sans accord écrit (art. 12) ; NDA de 5 ans, MA signant pour toutes les personnes associées (Drive: Choiseul - NDA Maréchal Advisory - projet 23 nov 2026, 2026-11-23) : compatibilité avec la prospection mécénat de MA à vérifier.
+- Non-concurrence et non-sollicitation de 24 mois après le terme (Ecobank et éditions suivantes, réseau, partenaires, mécènes et fournisseurs de Choiseul), aucune référence au sommet sans accord écrit (art. 12) ; NDA de 5 ans, MA signant pour toutes les personnes associées (Drive: Choiseul - NDA Maréchal Advisory - projet 23 nov 2026, 2026-11-23) : compatibilité avec la prospection mécénat de MA à vérifier. Contre-propositions MA dans le NDA (version modifiée le 02/12, non signée) : exceptions à la non-sollicitation (relation antérieure justifiée, sollicitation spontanée, demande d'un autre client MA sans lien avec le projet) ; droit de citer Choiseul Associates en référence sans mention du projet ; durée ramenée à 2 ans après la mission (art. 6 sans limite), l'ancienne rédaction à 5 ans restant dans le fichier ; exception pour informer le CTO et la responsable du protocole pressentis ; annexe : GM, Virginie Augagneur, Florian, Cassandre, un stagiaire dès janvier 2027 (Drive: Choiseul - NDA Maréchal Advisory - projet 23 nov 2026, 2026-12-02). Acceptation par Choiseul inconnue.
 - Le rôle « chef de projet 360°, direction opérationnelle de A à Z » (20/11) élargit-il le périmètre chiffré à 79 j (13/11) ou 60 JH (18/11) ? À refléter dans la proposition révisée.
 - Jours de la cheffe de projet : 69 j dans la note de cadrage du 13/11 (forfait 76 150 € HT) vs « 60 jours vendus » dans le rétroplanning du 18/11 (les notes de réunion parlaient d'environ 70 j) ; le forfait a-t-il été revu à 60 JH ? Tout dépassement passe par l'avenant au-delà de +15 %.
 - Quel prix final a été envoyé à Choiseul : 76 150 € HT (13/11), 88 250 € HT (02/11) ou un montant dans la fourchette 70-80 k€ (12/11) ? Le contrat est-il signé ?
@@ -108,6 +115,8 @@ Quatre chiffrages successifs, du plus ancien au plus récent ; le prix final env
 - 1- Pilotage Bénin Choiseul Ecobank (10ipwynHiPwE51H6Jujv2Gyj7_cDZj5JawLkjO7bXxMo)
 - Interne - Note de cadrage Bénin (1Iq4gWd4AB81zU2KPmG3YCADxBBKIp2d6uuJmFyN4q10)
 - Chiffrage Bénin (13MPkKt_6jkBxMr3ZetrhSrd-KMrGDpZns7wW3OBCvbU)
+- Sommet Ecobank × Choiseul – Cadrage outils (lot CTO), PDF (1d4r24Rb2px9Z2iCzpTZd8t_i-LTskTOu)
+- Proposition Choiseul x Ecobank, Bénin - 5-6 avril 2027, PDF du mail de Cassandre (1qvZ-AN6M0NCtwF4hFS3h37crDuLqkQYR)
 - CDC Production Sommet Cotonou.xlsx (1m8iiOZcUB8d_tGUXQwKhuTp8cXwZ2gen)
 - Mail Léa Choiseul Bénin nov 2026 (1jNpI06YyFcAemLLiBTYg8X_-6rWpnwuC-M_ZoPIfGOM)
 - Choiseul - Contrat Maréchal Advisory - projet 23 nov 2026 (1jsarFiNgCdsWvJ4VEDnJVL0N_-9ASr1P)
@@ -115,4 +124,5 @@ Quatre chiffrages successifs, du plus ancien au plus récent ; le prix final env
 - CDC PAES 2027 - GM & team (.xlsx 1U8pE0zBIr9WR0Hj6Pe9V0aSKV941ouDB ; .pdf 1eU5VLbobgYxvvdtSLkkxuB77ZNwJJ7e-)
 
 ## History
+- Jusqu'au 2026-12-02 : « business model MA du 01/12 : GM 10 j sans coût décaissé ; marge de base 42 423 € (53 %) ; scénario A 102 800 € HT, marge 50 223 € (48,9 %) ; scénario B 80 000 € HT, marge 27 423 € (34,3 %) » (Drive: Chiffrage Bénin, 2026-12-01). Remplacé par la version du 02/12, qui valorise GM à 1 500 €/j.
 - Jusqu'au 2026-11-13 : « Sofitel Cotonou (lieu confirmé, contrat en attente de signature client), Dôme 500 places ; base 500 participants (650 à l'édition précédente) ; Jour 1 soir cocktail + dîner VIP ~50 personnes ; Jour 2 soir dîner de gala (black tie) ; ~100 chambres x 3 nuits » (Drive: 1- Pilotage Bénin Choiseul Ecobank, 2026-11-13). Remplacé par le RDV du 20/11 (voir Périmètre).

@@ -3,8 +3,8 @@ title: Global Ocean Accelerator
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-02
-review_by: 2027-01-01
+updated: 2026-12-03
+review_by: 2027-01-02
 importance: 5
 supersedes: ""
 superseded_by: ""
@@ -30,6 +30,7 @@ En construction active : prospection lancée le 12/10/2026, **aucun sponsor sign
 - 01/12/2026, point Virginie x Léonie : Kresk4Oceans (« ont de l'argent »), le Fonds AXA et la Fondation Albert II butent sur la même contrainte de structure commerciale ; EDF Pulse complet en décembre, Virginie rappelle en janvier ; 11th Hour Racing n'a pas encore répondu (même source).
 - Piste de montage en deux véhicules (note du 30/11) : (1) une structure commerciale qui opère le programme, signe avec Station F et vend des partenariats aux corporates (EDF, Groupama, Arkéa, CNP ; sponsoring déductible en charge), « faisable pour janvier » ; (2) un véhicule d'intérêt général pour l'argent philanthropique (11th Hour Racing, KRESK 4 Oceans, Fondation Albert II), finançant mesure d'impact, données ouvertes, validation scientifique, événements publics, de préférence une **fondation abritée** (ex. sous l'égide de la Fondation de la Mer) plutôt qu'un fonds de dotation : plus rapide, marque crédible, pas de dotation (Drive: COMMENT ALLER CHERCHER CORPOS ET FONDATIONS, 2026-11-30).
 - Mails de suite rédigés le 01/12 : à CMA CGM (deck avec budget détaillé des deux niveaux, retour après présentation à ZEBOX et à l'équipe innovation, invitation à Station F), à AXA (Ariane Portier, Anne Lainé : deck pour les équipes sustainability), à l'ESA (lien Station F et deck) ; nouvelles approches de GM vers Danone/Evian (Thomas Kyiaco, directeur RSE de Danone) et SWEN (Giulia Lecarrié, Head of Engagement), pitch « 2 à 3 co-partenaires » (Drive: OA - Mails/WhatsApp, 2026-12-01). Envoi effectif non vérifiable sans Gmail.
+- Nouvelles approches au 02/12 : WhatsApp de GM à Jérôme Goulard (Orange) avant un rendez-vous à la Climate House, angle câbles sous-marins ; mail de GM à Jean Hauss pour une mise en relation avec l'équipe d'André Hoffmann (The André Hoffmann Fellowship), rencontre évoquée au World Economic Forum de janvier 2027 (Drive: GOA - Lettre & mail type, 2026-12-02).
 
 ## Objectif
 - Créer la verticale océan de [[station-f]] : le « Global Ocean Accelerator ». BlueTech Seed+ à Série A ; 10-12 startups par cohorte ; 6-8 mois ; 1 thématique par an co-définie avec les partenaires (Drive: Global Ocean Accelerator Deck FR.pptx, 2026-11-12).

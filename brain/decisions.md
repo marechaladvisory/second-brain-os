@@ -3,12 +3,16 @@ title: Decisions
 type: decision
 status: active
 created: 2026-11-17
-updated: 2026-11-26
+updated: 2026-12-03
 summary: Décisions datées de Maréchal Advisory avec leur raison, les plus récentes d'abord (reprises du Drive au setup du 2026-11-18).
 ---
 # Decisions
 Format: `## YYYY-MM-DD <décision>` puis `Why:` et `Replaces:` si besoin. Source Drive en fin de ligne.
 Décisions antérieures au 2026-11-18 : reprises du Drive lors du setup (raw/2026-11-18-drive-setup/).
+
+## 2026-12-02 Choiseul Cotonou : TJM vendu de GM fixé à 1 500 € HT sur le sommet Ecobank PAES 2027, même montant en coût dans le modèle
+Why: décision de Guillaume inscrite dans le Chiffrage Bénin (onglet Pricing forfait) ; elle fait passer la marge du scénario « add-ons inclus » (80 000 € HT) de 34,3 % à 15,5 %. [[choiseul-cotonou-2027]] (Drive: Chiffrage Bénin, 2026-12-02)
+Replaces: GM compté « sans coût décaissé » dans le modèle du 01/12 ; TJM 1 750 € HT après remise partenaire dans la note de cadrage du 13/11.
 
 ## 2026-11-30 CN27 : offre Suisse ramenée à 50 000 € (au lieu de 60 000 €, valeur affichée 70 000 €), recentrée sur un Swiss AI & Data Pavilion + le partenariat du Forum AI & Data
 Why: positionner ChangeNOW comme tremplin européen deux mois avant le Geneva AI Summit (21-22/06/2027) ; raison du nouveau prix non écrite. Replaces: AI for Impact House à 60 000 € (concept note du 28/10/2026). [[changenow-cn27]] [[presence-suisse]] (Drive: Switzerland X Geneva AI summit x ChangeNOW April 2027, 2026-11-30 ; CN27 - Mails personnalisés, 2026-11-30)

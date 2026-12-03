@@ -3,8 +3,8 @@ title: EDL Génération 2030
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-11-24
-review_by: 2026-12-24
+updated: 2026-12-03
+review_by: 2027-01-02
 importance: 5
 supersedes: ""
 superseded_by: ""
@@ -42,7 +42,7 @@ Actif au 2026-11-12 : pipeline mené par Helen Frankenthaler Foundation (200 000
 | Fonds AXA pour le Progrès Humain ([[axa]], [[josephine-de-fontaines]]) | Pas de don au fonds (contrainte fiscale de « cascade ») ; suivi de GM du 27/10 : bourses, métiers de la restauration, synergie Villa Albertine (Gmail: Suite à notre échange - Fonds AXA…, 2026-10-27) | Soutien direct à l'École possible | Montage tripartite École x AXA x [[villa-albertine]] ; deck envoyé (Drive: EDL - Suivi, réunion du 20/10/2026) ; AXA demande le 10/11 un « interlocuteur unique » (Gmail, 2026-11-10) |
 | [[societe-generale]] (fondation) | Non alignée à court terme | — | Piste collection d'art / médiation (Drive: FEDL - Fiche Fondation SG, 2026-10-13) |
 | Les Petites Pierres (Somfy) | Décision interne à prendre | 15 000 € possibles si nouvelle campagne en 2027 (plafond 15 000 €/projet, 90 jours en tout ou rien) | Candidature 2027 (Drive: FEDL - Fiche SOMFY / Les Petites Pierres, 2026-10-14) |
-| [[fondation-cartier]] (Alain-Dominique Perrin) | Rendez-vous en planification | — | Fixer le rendez-vous (Drive: EDL - Mails, 2026-11-12) |
+| [[fondation-cartier]] (Alain-Dominique Perrin) | Rendez-vous en planification ; après un appel de son assistante, GM lui renvoie le courrier de Claire Barbillon (Drive: EDL - Mails, 2026-12-02) | — | Fixer le rendez-vous Claire x Perrin |
 | Fondation Aga Khan ; Enowe ; LVMH | Dossier Maison des élèves envoyé ; rendez-vous à venir ; lettre transmise via Jean-Paul Claverie | — | Relances |
 | US seed : Marina Kellen French, Béatrice Stern, Peter et Judy Kovler, Robert de Rothschild | Lettres du 16/02/2026, campagne « in a lull » | « $100K plus » ; 100 000 $ ; 50-150 K$ ; 25 k€/an sur 2 ans (Drive: USA Campaign xlsx, 2026-02-23) | Dépend de la suite du contrat de Sue |
 | US élargi : Terra Foundation, Bank of America (compte d'[[audrey-chazal]]), Anne Dias, Richard Roth (MoMA) | Maintenus en sept. 2026 ; Roth rendez-vous le 22/10 | — | Ryan Fisher, Christopher Forbes, Michael Ovitz mis en pause (Drive: EDL - Mails, 2026-11-12) |
@@ -52,7 +52,7 @@ Mécènes existants cités dans l'argumentaire : [[francis-bacon-mb-art-foundati
 ### Campagne US (Sue Devine / Myriad USA)
 - [[sue-devine]] (Sue Devine Consulting LLC, ex-directrice des American Friends of the Louvre), contrat via [[myriad-usa]] (American Friends Fund du FEDL) (Drive: DRAFT Agreement vdef[34].docx, 2025-07-20).
 - Phase I : lever jusqu'à 200 000 $ pour financer la campagne US, Sue pro bono jusqu'à 1 an ; phase II : 5 000 000 €, contrat d'un an renouvelable (même source). Niveaux « Founding Donor » : Benefactor 100 000 $, Sustainer 50 000 $, Patron dès 25 000 $ (Drive: Founding Donor Giving Levels.docx, 2026-01-05).
-- Statut : en sommeil (« campaign has been in a lull since initial letters went out », 2026-06-30) ; contrat de Sue « ends mid-November » 2026, revue prévue avec Claire, Sandrine, GM et Sue (Drive: EDL - Suivi, 2026-10-21).
+- Statut : en sommeil (« campaign has been in a lull since initial letters went out », 2026-06-30) ; contrat de Sue « ends mid-November » 2026, revue prévue avec Claire, Sandrine, GM et Sue (Drive: EDL - Suivi, 2026-10-21). Au 02/12 : le travail de Sue pour l'École « wrapped up in November » ; GM prépare un mail de remerciement (Drive: EDL - Mails, 2026-12-02).
 - Freins : pas de budget voyage US, Claire réticente à engager des fonds institutionnels, inquiétude du comité sur la petite taille du fonds ; piste d'un sponsor corporate (BofA France, Sotheby's) (Drive: EDL - Suivi, point du 30/06/2026).
 - Risque pointé par MA : « double jeu » de Sue (Drive: EDL - Fiche posture, 2026-07-02) ; « Gestion chronophage de Sue » (Drive: FEDL - Bilan Septembre 2026, 2026-09-07).
 
@@ -60,6 +60,7 @@ Mécènes existants cités dans l'argumentaire : [[francis-bacon-mb-art-foundati
 - Chaire UNESCO, 22-23 juin 2026 : MA a invité 36 contacts ; 800 inscrits, 600 places, ~250 présents au maximum (canicule) (Drive: EDL - Suivi, 2026-10-21) ; la communication externe annonce « plus de 400 participants » (Drive: EDL - Mail remerciement réseau Chaire UNESCO, 2026-07-23). « Camille ne souhaite pas partager les KPIs car décevants » (Drive: EDL - Post LinkedIn Chaire UNESCO, 2026-07-08).
 - Conférence FAMM (femmes artistes, Musée FAMM de Mougins), 19 octobre 2026 avant Art Basel Paris : 191 RSVP, 85-90 présents, dont HFF, JMF et L'Oréal côté prospects MA (Drive: EDL - Suivi ; École du Louvre x FAMM - Invitations, 2026-10-12).
 - Inauguration de l'amphithéâtre Louise Bourgeois (mécène Majid Boustany) : reportée du 5 au 17 novembre 2026 à 18h15 (mobilisation étudiante) ; 36 invités proposés par MA, y compris ceux qui ont décliné (Drive: FEDL - Inauguration amphi - Mail d'invitation, 2026-11-05 ; Liste d'invités MA, 2026-10-27). Le 05/11, GM (signature EDL « Global Development Director ») envoie l'invitation à [[societe-generale]] et au Fonds AXA : mardi 17/11/2026 à 18h15, inauguration et présentation d'une nouvelle donation d'œuvres, cocktail, à l'invitation de [[claire-barbillon]] et de [[majid-boustany]], « grand mécène du projet » (Gmail: Invitation exclusive : Inauguration de l'amphithéâtre Louise Bourgeois – École du Louvre, 2026-11-05). Le Fonds AXA décline le 10/11 (« contraintes d'agenda ») et demande à rester l'« interlocuteur unique » d'AXA (même objet, 2026-11-10).
+- Mail post-événement rédigé par MA (02/12, FR vouvoiement et tutoiement, EN à décliner) : l'inauguration « s'est tenu[e] le 17 novembre », amphithéâtre comble, mécènes, personnalités et élèves ; dons de [[majid-boustany]] : un bronze d'Auguste Rodin (La Méditation dite de La Porte) et trois photographies de Louise Bourgeois par Jean-François Jaussaud ; l'article du Figaro est joint (Drive: FEDL - Inauguration amphi Louise Bourgeois - Mail d'invitation, 2026-12-02). Envoi non vérifiable sans Gmail.
 - Retombée presse : article du Figaro « L'École du Louvre parachève sa modernisation avec un nouvel amphithéâtre » (Carole Bellemare, 20/11/2026, rubrique « Les décideurs engagés ») : amphithéâtre historique (ex-Cézanne) rebaptisé Louise-Bourgeois, rénové en plus de quatre mois (architecte Caroline Géhu) grâce à près d'un million d'euros de [[majid-boustany]] ; don d'œuvres (bronze de Rodin « La Méditation », trois photographies de Louise Bourgeois par Jean-François Jaussaud) ; mécènes cités : Fondation Culture et Diversité, Fondations Malatier-Jacquet, Etrillard, Daniel et Nina Carasso, Antoine de Galbert, Louis Vuitton Malletier ; l'article situe la soirée le 18 novembre (Drive: Le Figaro L'École du Louvre parachève sa modernisation avec un nouvel amphithéâtre.pdf, 2026-11-23). Utilisable dans le deck COMEX et le livre blanc.
 - Référence 2025 : crowdfunding Ulule du 28 avril au 20 juin 2025 (voir Questions ouvertes pour les chiffres).
 
@@ -113,8 +114,11 @@ Mécènes existants cités dans l'argumentaire : [[francis-bacon-mb-art-foundati
 - Départ de Claire : 31/12/2025 (note d'onboarding, Drive: Connaissance Louvre, 2026-06-09, périmé), « retraite en décembre » (fiches de juillet 2026) ou mars 2027 (EDL - Suivi, 2026-10-21, le plus récent).
 - Crowdfunding 2025 : 123 635 € au 20 juin, 125 000 € le 23 juin, 680+ donateurs (Drive: Bilan Financement participatif 2025.pdf, 2025-09-29) ; 126 230 € et 640 donateurs (Bilan & Feuille de route, 2025-10-01) ; 131 860 €, 263 %, 725 contributeurs (Fiche posture, 2026-07-02). Aucun chiffre ne remplace les autres.
 - Terminologie de la grille : « Ami » 50-100 k€ (PDF 2026) vs « Cercle des Amis 200-500 k€ » (plaquette v2 de 2025).
-- Date de l'inauguration de l'amphithéâtre : mardi 17/11/2026 à 18h15 (invitation envoyée par GM le 05/11) ou 18/11 au soir (Figaro, 20/11/2026) ? La note garde le 17/11 tant que personne de MA ne l'a confirmé.
-- Résultats de l'inauguration du 17/11 et du rendez-vous Dentressangle ; suite du contrat de Sue après mi-novembre ; livre blanc remis ou non.
+- Fin de la mission MA ? Le brouillon de remerciement à Sue (02/12) dit que la mission de GM « will be coming to an end as well » ; aucune décision écrite ailleurs (reconduction 2027 abandonnée, date de fin, livre blanc ?) (Drive: EDL - Mails, 2026-12-02).
+- Résultats du rendez-vous Dentressangle ; livre blanc remis ou non.
+
+## History
+- Jusqu'au 2026-12-03, question ouverte : « Date de l'inauguration : 17/11 (invitation de GM) ou 18/11 au soir (Figaro, 20/11/2026) ? » Tranchée par le mail post-événement de MA (17/11), le Figaro restant à 18/11.
 
 ## Documents Drive
 - EDL - Fiche posture (1PY20bO_FQsfekiVDJ-bOBVEq-1ZBg5jOeByOfbOt0aI)
