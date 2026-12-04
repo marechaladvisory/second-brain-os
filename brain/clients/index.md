@@ -1,8 +1,8 @@
-# clients/ index (generated 2026-12-03, 83 notes)
+# clients/ index (generated 2026-12-04, 83 notes)
 
 ## active
+- [[renault]] (updated 2026-12-04, imp 4): Constructeur automobile, prospect chaud d'Art Paris 2027 ; réunion du 01/12/2026 : flotte recalibrée à 10 véhicules avec chauffeurs par jour x 5 jours, Art Car à 50 k€ en add-on jugée trop chère, contre-proposition de Renault attendue le 11/12, COPIL Renault le 17/12 pour un go/no-go.
 - [[axa]] (updated 2026-12-02, imp 4): Groupe d'assurance sollicité sur plusieurs fronts (Global Ocean Accelerator, École du Louvre, conseil en philanthropie, Waves of Change) ; aucun engagement signé ; RDV GOA du 01/12/2026 avec le pôle Nature : le Fonds AXA pour le Progrès Humain ne peut pas financer une structure commerciale, deck transmis aux équipes sustainability business d'AXA, retour en janvier 2027.
-- [[renault]] (updated 2026-12-02, imp 4): Constructeur automobile, prospect chaud d'Art Paris 2027 ; réunion du 01/12/2026 : flotte recalibrée à 10 véhicules avec chauffeurs par jour x 5 jours, Art Car à 50 k€ en add-on jugée trop chère, contre-proposition de Renault attendue le 11/12, COPIL Renault le 17/12 pour un go/no-go.
 - [[ambassade-egypte]] (updated 2026-12-01, imp 4): Prospect avancé de MA : pavillon Égypte à ChangeNOW 2027 (60 000 €, deck retouché le 30/11/2026) et invitation gratuite de l'ambassadeur au PEF 2026.
 - [[cma-cgm]] (updated 2026-12-01, imp 2): Armateur ; prospect du Global Ocean Accelerator, RDV GOA tenu le 30/11/2026 avec Caroline Roux (RSE) et Vanessa Van Houtte (New Energies Coalition), offre Tier 1 à 300 k€/an présentée, deck budgété Tier 1/Tier 2 à envoyer ; aussi intéressé par un partenariat ChangeNOW (lead GM) et cible de Spotlight Nigeria.
 - [[eic]] (updated 2026-12-01, imp 4): Agence européenne de l'innovation ; client de ChangeNOW via MA depuis CN26 (premier partenariat, 15 k€ selon le reporting), proposition CN27 du 25/11/2026 à 50 k€ (EIC Energy House) ou 100 k€ (avec l'Electrification Forum), RDV avec Stéphane Ouaki tenu le 27/11/2026 (issue non écrite) ; prescripteur de startups pour l'offre Open Doors.
@@ -60,6 +60,7 @@
 - [[ecolab-cgdd]] (updated 2026-05-30, imp 2): Laboratoire d'innovation du ministère de la Transition écologique ; co-organisateur du forum Waves of Change 2026 et co-pilote de la verticale « AI & Ocean » de la Coalition pour une IA durable.
 
 ## draft
+- [[helen-frankenthaler-foundation]] (updated 2026-12-04, imp 3): Fondation américaine ; prospect actif du FEDL, proposition d'un « Dedicated Scholarship Fund » de 200 000 € après la rencontre de GM à New York (23/09/2026).
 - [[edb-singapore]] (updated 2026-11-16, imp 2): Agence singapourienne ; prospect récurrent (VIP lunch CN 2025, speaker DTW 2026), refus pour le PEF 2026 (« ne veulent jamais être early-adopter »), prospect 2027.
 - [[champagne-jeeper]] (updated 2026-11-13, imp 3): Maison de champagne (1949) rachetée par Nicolas Grosbois ; premier client visé de l'offre vins/champagne de MA (stratégie et plateforme de marque).
 - [[expertise-france]] (updated 2026-11-13, imp 3): Agence publique de coopération (filiale AFD) ; prospect de MA (approche ICC via Yannick Gaudin, veille appels d'offres) et partenaire CN26 en Tunisie et Ukraine.
@@ -68,7 +69,6 @@
 - [[societe-generale]] (updated 2026-11-12, imp 2): Fondation d'entreprise (55 M€ sur 2024-2028) ; rendez-vous obtenu par la campagne de lettres de l'École du Louvre mais non alignée, aussi dans le pipeline du Global Ocean Accelerator.
 - [[carmignac]] (updated 2026-11-10, imp 3): Société de gestion et fondation d'art ; prospect Her Art (15 k€ en 2024) et AP27, et demandeur d'une privatisation à la Fondation Cartier (dîner de 120 personnes, décembre 2026).
 - [[groupe-adp]] (updated 2026-11-10, imp 3): Gestionnaire des aéroports parisiens ; prospect Her Art (30 k€ proposés en décembre 2024) relancé pour AP27 (« fort potentiel, budget estimé 20-30K »).
-- [[helen-frankenthaler-foundation]] (updated 2026-11-09, imp 3): Fondation américaine ; prospect actif du FEDL, proposition d'un « Dedicated Scholarship Fund » de 200 000 € après la rencontre de GM à New York (23/09/2026).
 - [[zimmermann]] (updated 2026-11-05, imp 2): Maison de mode australienne ; prospect AP27 (call du 2/11/2026 sur une proposition « à tiroirs »).
 - [[deloitte-africa]] (updated 2026-11-04, imp 2): Prospect sponsor de l'Africa Zone de ChangeNOW 2027 (15 k€ en pipe, idée « Africa for Change powered by Deloitte »).
 - [[smart-africa]] (updated 2026-11-04, imp 2): Alliance panafricaine du numérique ; prospect ChangeNOW (51 k€ demandés en CN26 sans conclusion, 20-25 k€ visés en CN27).

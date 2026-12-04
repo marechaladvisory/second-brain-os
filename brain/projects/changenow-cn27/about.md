@@ -3,7 +3,7 @@ title: ChangeNOW 2027 - Délégations internationales et pavillons (CN27)
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-01
+updated: 2026-12-04
 review_by: 2026-12-31
 importance: 5
 supersedes: ""
@@ -143,6 +143,8 @@ Montants en € HT ; « juin » = CN27 - Pipeline (2026-06-23), valeur cible CN2
 - Relancer IOM, Réunion, Pacific Tech après les lettres (AD), avant la deadline mi-décembre ; tenir compte de l'absence de Charlotte du 20/11 au 8/12/2026.
 - Préparer le kick-off du 20/01/2027.
 - Obtenir un contrat / des conditions MA CN27 écrits (GM).
+
+- ODJ le plus récent (non daté, modifié le 03/12) : envoyer des bullets à la Positive Impact Team ; [[um6p]] : communication sur sa visibilité de partenaire institutionnel ; goûter de Noël / Secret Santa ; piste Sunryse - Shibuya Startup ; CMA CGM : partager les bullet points avec Ian (Drive: CN27 - ODJ et prise de note, 2026-12-03).
 
 ## Questions ouvertes
 - Montant signé de la Ukraine House (proposition 20 k€, pavillon remisé à 17 k€ le 21/09) : à confirmer.

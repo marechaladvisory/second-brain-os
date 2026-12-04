@@ -228,3 +228,7 @@ Why: ADN projet, créativité, devis détaillé. [[cta-rham-cape-town-2024]] (Dr
 
 ## 2023-05-16 Beaux Arts : TJM 1 250 € remisé à 950 € HT + commission 14 %/4 %
 Why: prix d'entrée pour une première mission. [[beaux-arts-art-market-day-2023]] (Drive: Accompagnement Beaux Arts - GM 160523.pptx)
+
+## 2026-12-03 Waves of Change : recrutement des stagiaires par sourcing école par école, en continu
+Why: JobTeaser national payant et résultats décevants (~45 candidatures, peu de profils engagés) ; un fil rouge toute l'année (EDHEC, ESSEC, Sciences Po, JobTeaser locaux gratuits) constitue un vivier sans urgence, avec entretiens collectifs tous les 2-3 mois (Drive: Waves of Change - Suivi, 2026-12-03). Projet : [[mission-waves-of-change]].
+Replaces: diffusion sur JobTeaser national (relance de mi-octobre 2026).

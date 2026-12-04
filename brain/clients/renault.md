@@ -3,7 +3,7 @@ title: Renault
 type: entity
 status: active
 created: 2026-11-20
-updated: 2026-12-02
+updated: 2026-12-04
 review_by: 2027-05-31
 importance: 4
 supersedes: ""
@@ -44,8 +44,10 @@ Détail et contraintes dans [[art-paris-2027]] (pipeline au 2026-11-18 et au 202
 - Léonie : ajouter au deck une slide KPIs / dashboard ROI (visiteurs touchés, expériences VVIP en voiture, trafic flagship) (même source).
 - MA : contre-proposition consolidée avant le 11/12 ; voir avec Art Paris la mise à disposition en amont et la soirée au 53 (Drive: Art Paris 2027 - Mails, 2026-12-01).
 
+- 2026-12-03, brouillon de mail « next steps » à Naomi Nascimento et Annejela Royoux : MA prépare le dashboard ROI / KPIs pour la prochaine réunion ; véhicules floqués Renault x Art Paris, mise à disposition en amont à voir avec Art Paris ; pistes Art Car, série limitée (reveal le 31/03), fléchage vers le Défilé Renault (53 Champs-Élysées), soirée Art Paris au 53 ; **réunion de suivi proposée le jeudi 10/12 à 15h30** ; rencontre physique avec Guillaume Piens et Audrey Keita, date laissée en blanc (Drive: Art Paris 2027 - Mails, 2026-12-03). Envoi non vérifié (Gmail absent).
+
 ## Questions ouvertes
-- Dates à confirmer : le suivi du 01/12 parle d'une visio la semaine du 14/12 et d'une rencontre physique chez Art Paris la semaine du 17/12 ; les mails rédigés le même jour proposent une visio le jeudi 10/12 à 17h30 et une rencontre les 14, 15 ou 16/12 (GM absent, en déplacement) (Drive: Art Paris 2027 - Suivi, 2026-12-01 ; Art Paris 2027 - Mails, 2026-12-01).
+- Dates à confirmer : le suivi du 01/12 parle d'une visio la semaine du 14/12 et d'une rencontre physique chez Art Paris la semaine du 17/12 ; les mails rédigés le même jour proposent une visio le jeudi 10/12 à 17h30 et une rencontre les 14, 15 ou 16/12 (GM absent, en déplacement) (Drive: Art Paris 2027 - Suivi, 2026-12-01 ; Art Paris 2027 - Mails, 2026-12-01). Le brouillon du 03/12 propose la visio le jeudi 10/12 à **15h30** et laisse la date de la rencontre physique en blanc (Drive: Art Paris 2027 - Mails, 2026-12-03).
 
 ## History
 - Jusqu'au 2026-11-23 : Naomi Nascimento notée « Partnerships & Brand Image » et Stéphane Barbat « directeur Partenariats » (Drive: Art Paris 2027 - Suivi, 2026-11-17) ; titres remplacés par ceux des signatures mail (Gmail, 2026-11-06 et 2026-11-20).

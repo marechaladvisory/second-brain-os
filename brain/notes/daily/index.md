@@ -1,6 +1,7 @@
-# notes/daily/ index (generated 2026-12-03, 7 notes)
+# notes/daily/ index (generated 2026-12-04, 8 notes)
 
 ## active
+- [[2026-12-04]] (updated 2026-12-04, imp 2): Visio Fondation Prince Albert II à 9h30 ; veille Drive du 03/12 intégrée (Choiseul : marges revues à la baisse ; Renault : visio du 10/12 à 15h30 ; WoC : nouveau sourcing des stagiaires).
 - [[2026-12-03]] (updated 2026-12-03, imp 2): Point Fondation Cartier (5 arbitrages en attente) ; veille Drive du 02/12 intégrée (Choiseul : TJM GM 1 500 €, marges revues, cadrage CTO ; FEDL : fin de mission évoquée).
 - [[2026-12-02]] (updated 2026-12-02, imp 2): Journée du Paris Economic Forum (délégations Égypte, Singapour, Hong Kong) ; veille Drive du 01/12 intégrée (Choiseul, GOA, Art Paris/Renault).
 - [[2026-12-01]] (updated 2026-12-01, imp 2): État du 01/12/2026 - RDV AXA (pôle Nature) à 14h pour le GOA, ouverture du PEF (séminaire Ambassade d'Égypte, cocktail à l'Élysée) ; veille Drive du 30/11 intégrée (RDV CMA CGM et ESA tenus, offre Suisse à 50 k€, AFBA décalé au 15/12).

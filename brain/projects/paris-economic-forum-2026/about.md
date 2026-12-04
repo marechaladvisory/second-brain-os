@@ -3,7 +3,7 @@ title: Paris Economic Forum 2026
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-02
+updated: 2026-12-04
 review_by: 2027-01-01
 importance: 4
 supersedes: ""
@@ -15,6 +15,7 @@ summary: Mission MA « participation internationale » au PEF des 1-2/12/2026 ; 
 # Paris Economic Forum 2026
 
 ## Statut
+- Forum tenu le 02/12/2026 : selon le brouillon de post LinkedIn d'Armand, 300 décideurs réunis à l'Automobile Club de France (thème « Time for New Coalitions », Global Initiative for Action) ; MA a coordonné la délégation égyptienne avec l'ambassade d'Égypte et la CCFE, avec S.E. Umej Bhatia (Singapour) et Kasper Ng (HKETO) ; photos reçues (Umej Bhatia, ouverture de Vincent Ducrey, prise de parole du maire), manquent celles avec l'ambassadeur et de l'Égypte (Drive: PEF - Messages et mails types, 2026-12-03).
 - Journée du forum le 02/12/2026 (Automobile Club de France) : délégations portées par MA = **Égypte** (Emad Sonbaty, président de la CCFE et Head of Global Rewards d'Orange Business, vu deux fois par MA pour le PEF et ChangeNOW ; Mahmoud Soliman, CEO de TMT for Multi Trading & Distribution ; [[bassem-badr]], ministre plénipotentiaire de l'ambassade, présent le matin ; confusion signalée sur la prise de parole de l'ambassadeur), **Singapour** (S.E. Umej Bhatia, ambassadeur, prise de parole à 17h35 « The Other Growths : le modèle de Singapour »), **Hong Kong** (Kasper Ng, Deputy Representative du HKETO ; 30e anniversaire de la rétrocession en 2027) ; ouverture Vincent Ducrey x Philippe Aghion à 8h45, gala dinner 19h-22h30 (Drive: PEF - One-pager Forum, 2026-12-01).
 Actif, « last mile » avant le forum (au 2026-11-16) : 1 deal (Nigeria, 8 000 € HT), MoU tripartite daté mais signature non confirmée, invitations d'ambassadeurs envoyées (Drive: PEF - ODJ et compte rendu, 2026-11-16).
 - KPIs de l'ODJ du 18/11/2026 avec Vincent Ducrey : participations internationales 2026 = 2 (Hong Kong, Égypte) ; leads 2027 = Italie, Singapour, Nigeria ; 12 rendez-vous externes depuis le début de la mission (Drive: PEF - ODJ et compte rendu, 2026-11-18). Contradiction avec « seul deal = Nigeria » : voir Questions ouvertes.

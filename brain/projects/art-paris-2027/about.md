@@ -3,7 +3,7 @@ title: Art Paris 2027
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-02
+updated: 2026-12-04
 review_by: 2026-12-31
 importance: 5
 supersedes: ""
@@ -114,6 +114,10 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - Retours de la simulation de pitch de GM (même source) : présence et maîtrise, format ~15 min idéal ; à travailler : posture de closing, répéter qu'il s'agit d'activation de marque / sponsoring et non de mécénat en ouvrant par Global Partner avant Promesses, distinguer Art Basel (prestige) d'Art Paris (foire du printemps, plus grande fréquentation, plateforme de marque et d'émergence), simplifier les slides (4 piliers sur 1 slide, « Autres initiatives », slide dédiée aux prix).
 - Art Paris a partagé des exemples d'activations des deux dernières éditions (photos) : prix BNP Paribas Banque Privée, Roche Bobois, stands Camille Fournet, Vilebrequin, Vortic, Art Absolument, Château d'Estoublon (aftershow), Ruinart, Alpine ; billets 2027 : 33 € en semaine, 38 € le week-end (Drive: AP27 - Infos, 2026-12-01).
 
+- Slide « Devenez Sponsor du Secteur Promesses » (03/12) : partenaire associé 30 000 €, partenaire fondateur 100 000 € ; options : espace d'expression 60 m² à 40 000 € HT ou 120 m² à 80 000 € HT (666 € HT/m² au lieu de 770 €), soirée privée 350 pers. à 65 000 € (balcon de l'Horloge + deux rotondes) ; le niveau fondateur ajoute siège au jury, prise de parole à la remise du prix, brunch 100 pers., 2 masterclass, 40 + 40 invitations ; nombre de visites privées encore « [xx] » (Drive: Art Paris 2027 – Secteur Promesses.pptx, 2026-12-03).
+- Questions de MA à Art Paris sur Promesses (03/12) : inclure une conférence dans le package (argument pour les cabinets d'avocats) ? quelle différence de visibilité entre les deux niveaux, le logo sur l'affichage et la bâche du Grand Palais semblant exclu ? combien de visites privées ? (Drive: Art Paris 2027 - Mails, 2026-12-03).
+- Mastercard : nouvelle lettre AP27 datée du 03/12/2026, adressée à Benoit Ripault (directeur Marketing et Communication, Mastercard France) ; argument : partenariats muséaux et expériences Priceless (Drive: AP27 - Lettres FR.docx, 2026-12-03). Envoi non vérifié (Gmail absent).
+
 ## Argent
 - « Rémunération de MA uniquement à la commission : la viabilité de chaque produit dépend d'un ticket financier suffisant » (Drive: Art Paris - Fiche projet, 2026-09-03). Taux de commission absent de tous les documents.
 - Auto : « commission applicable uniquement sur la partie financière (pas sur la valorisation en nature) » ; « Les 20 000 € de ticket financier doivent revenir intégralement à Maréchal Advisory » (point du 26/06/2026, formulation ambiguë) (Drive: Art Paris 2027 - Suivi, 2026-11-05).
@@ -157,7 +161,7 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - Chiffrer avec Art Paris les petits-déjeuners de niveau 1 (50 invités) et 2 (150 invités) (Drive: AP27 - Infos, 2026-11-25).
 - GM : répondre à Julie Valette et Jasmine Khounnala (Apple France), en attente depuis le 16/11 (Gmail: Art Paris Avril 2027 - Lettre…, 2026-11-16).
 - GM : fixer le café avec Jean-Philippe Abautret (Isabel Marant), 23, 25 ou 27/11 au matin proposés le 06/11, réponse attendue (Gmail: Art Paris Avril 2027 - Lettre…, 2026-11-06).
-- Renvoyer la lettre Mastercard (non distribuée le 05/11, pas de renvoi vu) ; relancer Tesla, Vinci, Eurazeo et Hyundai Europe (renvois du 09/11 sans réponse) et Matthis Danglades (Toyota Europe, mail du 29/10) avant la fin des envois du 5-6/12 (Gmail: Art Paris Avril 2027 - Lettre…, 2026-11-05 et 2026-11-09 ; Contact via Todd Blickenstaff / Art Paris 2027, 2026-10-29).
+- Lettre Mastercard : nouvelle version datée du 03/12 pour Benoit Ripault, à envoyer ou envoi à vérifier (non distribuée le 05/11) ; relancer Tesla, Vinci, Eurazeo et Hyundai Europe (renvois du 09/11 sans réponse) et Matthis Danglades (Toyota Europe, mail du 29/10) avant la fin des envois du 5-6/12 (Gmail: Art Paris Avril 2027 - Lettre…, 2026-11-05 et 2026-11-09 ; Contact via Todd Blickenstaff / Art Paris 2027, 2026-10-29).
 - Point avec Audrey : prospection (Zimmermann, AFBA, Aston Martin), Apple, Isabel Marant, activation du compte Australie (Drive: Art Paris 2027 - Mails, 2026-11-18).
 - Rétroplanning de la campagne de lettres (Léonie) ; intégrer les signatures JPEG d'Audrey ; lancer le phoning (avocats et auto d'abord).
 - Faire traduire la plaquette en anglais par le client, pour activer les réseaux australiens.
@@ -181,6 +185,8 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - Renault : le retrait de l'affichage et de la bâche des contreparties (deck du 26/11) vient-il d'Art Paris ? (Deck bien envoyé le 26/11 au soir, Suivi du 30/11.)
 - BYD et DS (demandes entrantes) vs exclusion des constructeurs chinois (27/07) et offre auto unique : comment traiter ces deux demandes face à Renault ?
 - Stellantis : lettre du 05/11 adressée à Julien Bich, alors que le Drive cite Arnaud Belloni comme contact : qui est l'interlocuteur ?
+
+- Mastercard : la lettre du 03/12 lève-t-elle l'exclusion « CB : prio pas de contact » (Visa, Mastercard, Cartes Bancaires, 27/10) ? Validation d'Art Paris à confirmer.
 
 ## History
 - Jusqu'au 2026-12-01 : « petit-déjeuner AFBA le 4 décembre 2026 » ; remplacé par le 15/12/2026 (Drive: Art Paris 2027 - Suivi, 2026-11-30).

@@ -3,7 +3,7 @@ title: Mission Waves of Change
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-11-24
+updated: 2026-12-04
 review_by: 2026-12-24
 importance: 4
 supersedes: ""
@@ -47,6 +47,9 @@ Actif au 2026-11-10 : volet forum 2026 terminé ; recrutement du stagiaire méc�
   - Entretien collectif tenu le lundi 23/11/2026 : deck du jour présentant [[nicolas-occhiminuti]], [[minh-trinh]] et GM (« Partner »), même cas pratique écrit de 30 min (deux sponsors pour le Tideline Startup Program 2027 + mail d'approche) ; la grille du 23/11 ne liste que 3 candidats (Bastien D., Grace M., Hadi C.), notes saisies pour un seul ; grille d'entretien individuel de 30 min à signaux vert / rouge (débrief du cas pratique, compréhension de l'offre MA, loi mécénat, relance flash, test du stylo, closing) (Drive: WoC - Grille entretien collectif & individuel - Nov 2026, 2026-11-23 ; WoC - Deck entretien collectif - Nov 26, 2026-11-23).
 - Boîte de GM (Gmail, au 23/11/2026) : aucun mail de la vague 3 (sélection de 7 candidats, entretien collectif du 23/11), qui passe probablement par l'adresse WoC de GM. Un seul fil WoC : le 15/11/2026, GM (adresse WoC) répond à un ancien candidat WoC, qui envisage plutôt l'étranger pour la suite de sa césure, propose de « rest[er] en contact, notamment pour décembre » et écrit : « Si l'activité continue de se développer, nous continuerons à chercher des forces vives, déjà en stage. » Aucun recrutement en vue par ce fil (Gmail: Suite à notre échange, 2026-11-15).
 
+- **Réunion du 03/12/2026 avec [[nicolas-occhiminuti]]** (Drive: Waves of Change - Suivi, 2026-12-03) : bilan du recrutement décevant (~45 candidatures via JobTeaser, peu de profils engagés sur le climat ; profils visés : Sciences Po, grandes écoles, EDHEC, « des gens qui apportent de la structure » ; les bons profils partent souvent chez AXA ou de grands fonds) ; stage à élargir au-delà du fundraising (innovation côtière, veille startups, délégations ; profil « couteau suisse » startups / mécènes) ; mécénat moins urgent, Lisa (non stagiaire) activée sur ce volet.
+- Événement [[bpifrance]] du 11/01/2027 : angle « One Health » (santé humaine, animale et environnementale), qui justifie les thèmes WoC (tourisme durable, eau, déchets, mobilité) ; cibler 2 à 4 délégations : Nigeria (candidat idéal selon Nicolas), Taïwan (MOU existant avec Rich et Oliver, à relancer), Chypre (via un projet européen piloté par un institut maritime) ; Biarritz : réunion de travail avec la ville sur les délégations à l'honneur, accord pluriannuel en cours (même source).
+
 ## Argent
 - Aucun contrat ni honoraire MA ↔ WoC dans les documents (Drive, dossier Waves of Change, lu le 2026-11-17).
 - Objectif de levée de fonds du client pour 2027 : 50-150 k€ (Drive: note rdv, 2026-07-09).
@@ -73,7 +76,13 @@ Actif au 2026-11-10 : volet forum 2026 terminé ; recrutement du stagiaire méc�
 - Septembre 2026 : plan B après la vague 2, relance sur JobTeaser mi-octobre pour un démarrage en janvier (Drive: WoC - Mails).
 - 2026-11-10 : 7 candidats soumis, entretien collectif le 23/11. Pourquoi : « le calendrier de recrutement s'accélère à cette période de l'année pour les stages de janvier » (Drive: WoC - Mails).
 
+- 2026-12-03 : abandon de JobTeaser national pour un sourcing école par école (JobTeaser local gratuit ; EDHEC, ESSEC, Sciences Po), annonce en continu toute l'année et entretiens collectifs tous les 2-3 mois. Pourquoi : JobTeaser national payant, résultats décevants ; constituer un vivier sans urgence (Drive: Waves of Change - Suivi, 2026-12-03). Voir [[decisions]].
+
 ## Prochaines étapes
+- Envoyer le mailing de l'événement BPI du 11/01 la semaine du 07/12 — Léonie (Drive: Waves of Change - Suivi, 2026-12-03).
+- Construire un Airtable de suivi des contacts et pistes (Nigeria, Taïwan, Chypre, Biarritz) la semaine du 07/12 — Léonie (même source).
+- Relancer Taïwan (Rich et Oliver) sur le thème One Health (même source).
+- À partir de janvier 2027 : annonces de stage sur 4-5 écoles cibles, orientées curation startups / innovation côtière (même source).
 - Entretien collectif du 23/11/2026 tenu (3 candidats inscrits sur la grille, contre 7 soumis le 10/11) : compléter les notes de la grille — GM.
 - Entretiens individuels avec demande de 1-2 références, choix du stagiaire pour janvier 2027 — GM.
 - Reprendre contact en décembre 2026 avec un ancien candidat WoC, comme proposé le 15/11 — GM (Gmail: Suite à notre échange, 2026-11-15).
@@ -84,7 +93,8 @@ Actif au 2026-11-10 : volet forum 2026 terminé ; recrutement du stagiaire méc�
 - Cadre contractuel MA ↔ WoC (honoraires, mandat, durée) ? GM est-il « Partner » de WoC à titre personnel ou au nom de MA ?
 - Vagues 1 et 2 : un stagiaire a-t-il été recruté ? Le lancement de la vague 3 suggère que non (non confirmé).
 - Vague 3 : quelle liste OUI fait foi, le Doc feedback ou le dossier Drive ? Entretien collectif au 09/11 (fiche) ou au 23/11 (mail du 10/11, plus récent, probable report) ?
-- Départ de Léonie mi-décembre 2026 : qui suit le stagiaire et le client ensuite ?
+- Départ de Léonie mi-décembre 2026 : qui suit le stagiaire et le client ensuite ? Le mailing BPI et l'Airtable lui sont encore confiés pour la semaine du 07/12.
+- Le stagiaire de janvier 2027 est-il recruté ? Le point du 03/12 parle de résultats décevants et de nouvelles annonces en janvier.
 - Numéro d'édition du forum 2026 : « 6th edition » (note G7) ou « 7th » (plaquette Coastal Cities) ?
 
 ## Documents Drive

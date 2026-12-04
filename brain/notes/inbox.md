@@ -1147,3 +1147,99 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - open_loops: 
 - verbatim: 
 - result: projects/global-ocean-accelerator/about.md
+
+## q-20261204-062049 | integrated
+- date: 2026-12-04
+- source: drive
+- session: drive:13MPkKt_6jkBxMr3ZetrhSrd-KMrGDpZns7wW3OBCvbU@2026-12-03T09:25:49.674Z
+- certainty: fact
+- entities: choiseul-cotonou-2027; cassandre-terninck
+- facts: Business model MA mis à jour le 03/12 : coût Virginie Augagneur 625 €/j (65 j = 40 625 €), GM 10 j valorisés 1 500 €/j (15 000 €, pas de coût décaissé), stagiaire 60 j (1 827 €) ; base 80 000 € HT, marge de base 22 548 € (28,2 %) ; add-on CTO Florian 12 j coût 625 €/j vendus 800 €/j = 9 600 € HT (marge 21,9 %, option renfort 2 j = 1 600 €, plafond 14 j) ; add-on protocole Cassandre Terninck 12 j coût 750 €/j vendus 800 €/j = 9 600 € HT (marge 6,3 %) ; scénario A (add-ons en sus) 99 200 € HT, coûts 73 952 €, marge 25 248 € (25,5 %) ; scénario B (add-ons inclus) 80 000 € HT, marge 6 048 € (7,6 %) (Drive: Chiffrage Bénin, 2026-12-03). Onglet « Pricing forfait » inchangé : 90 750 € HT, marge 16,0 % (même source).
+- decisions: 
+- open_loops: CONFLICT choiseul-cotonou-2027: scénario A 102 800 € HT marge 34,3 % / scénario B marge 15,5 % (modèle du 02/12) vs scénario A 99 200 € HT marge 25,5 % / scénario B marge 7,6 % (modèle du 03/12)
+- verbatim: 
+- result: projects/choiseul-cotonou-2027/about.md
+
+## q-20261204-062050 | integrated
+- date: 2026-12-04
+- source: drive
+- session: drive:1wNLsYdJdAMeeGMt62MRwzqivDTLI2jTw@2026-12-03T11:06:20.868Z
+- certainty: fact
+- entities: art-paris-2027
+- facts: Nouvelle lettre AP27 datée du 03/12/2026 adressée à Benoit Ripault, directeur Marketing et Communication de Mastercard France (les 59 autres lettres du fichier sont datées du 02/11/2026) ; argument : partenariats de Mastercard avec des musées internationaux et expériences Priceless (Drive: AP27 - Lettres FR.docx, 2026-12-03).
+- decisions: 
+- open_loops: Lettre Mastercard renvoyée à un nouveau destinataire le 03/12 (envoi non vérifié) alors que la prospection excluait « CB : prio pas de contact » (Visa, Mastercard, Cartes Bancaires, 27/10) : exclusion levée ?
+- verbatim: 
+- result: projects/art-paris-2027/about.md
+
+## q-20261204-062051 | integrated
+- date: 2026-12-04
+- source: drive
+- session: drive:1qJjdNbYXckCABX49hfUsHjPpeYlofypOM05D36B1dSY@2026-12-03T13:48:39.422Z
+- certainty: fact
+- entities: changenow-cn27; um6p; cma-cgm
+- facts: ODJ CN27 le plus récent (non daté, modifié le 03/12) : envoyer des bullets à la Positive Impact Team ; UM6P : communication sur sa visibilité de partenaire institutionnel ; goûter de Noël / Secret Santa ; piste Sunryse - Shibuya Startup ; CMA CGM : partager les bullet points avec Ian (Drive: CN27 - ODJ et prise de note, 2026-12-03).
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: projects/changenow-cn27/about.md
+
+## q-20261204-062052 | integrated
+- date: 2026-12-04
+- source: drive
+- session: drive:13ft-NBCJW9n3qSANInRS02SES0k8957TZvSM8cpitwM@2026-12-03T14:45:05.637Z
+- certainty: hypothesis
+- entities: helen-frankenthaler-foundation; edl-generation-2030
+- facts: Brouillon de réponse de GM à Elizabeth Smith (HFF) : elle a partagé la proposition avec un certain James, désormais dans la boucle ; le Board de la fondation définit ses priorités 2027 et MA « comprend son calendrier » (pas de décision avant) ; GM signale l'inauguration du 17/11 (amphithéâtre Louise Bourgeois, donation Rodin et photographies) (Drive: EDL - Mails, 2026-12-03).
+- decisions: 
+- open_loops: HFF : envoi de la réponse non vérifié (Gmail absent) ; décision attendue après la définition des priorités 2027 du Board
+- verbatim: 
+- result: clients/helen-frankenthaler-foundation.md (open question)
+
+## q-20261204-062053 | integrated
+- date: 2026-12-04
+- source: drive
+- session: drive:130oMA3Gkg5y0vQr_4BfCWBywUbMjPYQVUlx-GUYMVn8@2026-12-03T15:31:23.348Z
+- certainty: fact
+- entities: renault; art-paris-2027
+- facts: Brouillon de mail « Renault next steps » à Naomi Nascimento et Annejela Royoux (03/12) : compte rendu = flotte 10 véhicules/jour x 5 jours chauffeurs inclus (Renault revient sur la valorisation), véhicules floqués Renault x Art Paris, mise à disposition en amont à discuter avec Art Paris, dashboard ROI/KPIs préparé par MA pour la prochaine réunion ; pistes retenues : Art Car, série limitée (reveal le 31/03, vernissage le même jour), fléchage vers le Défilé Renault (53 Champs-Élysées), idée de soirée Art Paris au 53 ; Collection / Fondation Renault en accompagnement seulement ; **réunion de suivi proposée le jeudi 10/12 à 15h30** ; rencontre physique avec Guillaume Piens et Audrey Keita, date laissée en blanc (Drive: Art Paris 2027 - Mails, 2026-12-03). Questions de MA sur l'offre Promesses : inclure une conférence (intéressant pour les cabinets d'avocats) ? différence de visibilité entre les deux niveaux, sachant que le logo sur l'affichage et la bâche du Grand Palais semble exclu ? nombre de visites privées ? (même source).
+- decisions: 
+- open_loops: Renault : la visio du 10/12 passe à 15h30 (brouillon du 03/12) au lieu de 17h30 ; date de la rencontre physique encore en blanc
+- verbatim: 
+- result: clients/renault.md; projects/art-paris-2027/about.md
+
+## q-20261204-062054 | integrated
+- date: 2026-12-04
+- source: drive
+- session: drive:1LhVRaEGiNFCRafkujt5NVlt2yBNuJPrJAWMTDsG6XMk@2026-12-03T16:46:35.363Z
+- certainty: fact
+- entities: mission-waves-of-change; waves-of-change; bpifrance; recrutement-janvier-2027
+- facts: Nouveau doc « Waves of Change - Suivi », réunion du 03/12 avec Nicolas (Nico) : bilan du recrutement décevant (~45 candidatures via JobTeaser, peu de profils engagés climat ; profils visés : Sciences Po, grandes écoles, EDHEC ; bons profils souvent partis chez AXA ou de grands fonds) ; stage à élargir au-delà du fundraising (innovation côtière, veille startups, délégations) ; mécénat moins urgent : Lisa (non stagiaire) activée sur ce volet (Drive: Waves of Change - Suivi, 2026-12-03). Événement BPI du 11/01/2027 : angle « One Health » (santé humaine, animale, environnementale) ; cibler 2 à 4 délégations : Nigeria (candidat idéal selon Nicolas), Taïwan (MOU existant avec Rich et Oliver, à relancer), Chypre (via un projet européen piloté par un institut maritime) ; Biarritz : réunion de travail avec la ville pour les délégations à l'honneur, accord pluriannuel en cours (même source).
+- decisions: Abandon de JobTeaser national au profit d'un sourcing école par école (JobTeaser local gratuit ; EDHEC, ESSEC, Sciences Po, 4-5 formations), annonce en continu toute l'année, entretiens collectifs tous les 2-3 mois | why: JobTeaser national payant et résultats décevants ; constituer un vivier sans urgence et faire de la com gratuite
+- open_loops: Léonie : envoyer le mailing de l'événement BPI la semaine du 07/12 ; Léonie : Airtable de suivi des contacts (Nigeria, Taïwan, Chypre, Biarritz) la semaine du 07/12 ; relancer Taïwan (Rich et Oliver) sur One Health ; remettre les annonces de stage sur 4-5 écoles à partir de janvier 2027
+- verbatim: 
+- result: projects/mission-waves-of-change/about.md; decisions.md
+
+## q-20261204-062055 | integrated
+- date: 2026-12-04
+- source: drive
+- session: drive:1tqtz85rvmAfFWncIKSb3_xotLAW_y_gb@2026-12-03T16:49:19.344Z
+- certainty: fact
+- entities: art-paris-2027
+- facts: Slide « Devenez Sponsor du Secteur Promesses » (03/12) : partenaire associé 30 000 €, partenaire fondateur 100 000 € ; options : espace d'expression 60 m² à 40 000 € HT ou 120 m² à 80 000 € HT (666 € HT/m² au lieu de 770 €), soirée privée 350 pers. à 65 000 € (balcon de l'Horloge + deux rotondes) ; contreparties fondateur en plus : siège au jury, prise de parole à la remise du prix, brunch 100 pers., 2 masterclass, 40 + 40 invitations ; nombre de visites privées encore « [xx] » (Drive: Art Paris 2027 – Secteur Promesses.pptx, 2026-12-03).
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: projects/art-paris-2027/about.md
+
+## q-20261204-062056 | integrated
+- date: 2026-12-04
+- source: drive
+- session: drive:1nQ3RtxWO-sx_17_0ij8uWTAssqzo7yPcd81GZDUD4DU@2026-12-03T18:28:08.173Z
+- certainty: fact
+- entities: paris-economic-forum-2026
+- facts: Brouillon de post LinkedIn d'Armand après le forum : le PEF 2026 (2e édition, thème « Time for New Coalitions », Global Initiative for Action) a réuni 300 décideurs à l'Automobile Club de France ; MA a coordonné la délégation égyptienne avec l'ambassade d'Égypte et la CCFE, avec la participation de S.E. Umej Bhatia (Singapour) et de Kasper Ng (HKETO) ; photos reçues (Umej Bhatia, ouverture de Vincent Ducrey, prise de parole du maire), pas encore celles avec l'ambassadeur ni de l'Égypte (Drive: PEF - Messages et mails types, 2026-12-03).
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: projects/paris-economic-forum-2026/about.md
