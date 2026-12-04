@@ -3,7 +3,7 @@ Updated 2026-12-04 (veille Drive jusqu'au 03/12 18:28 UTC ; Gmail arrêté au 23
 
 ## Cette semaine
 - Ven 4/12 : visio [[fondation-prince-albert-ii]] à 9h30 ([[global-ocean-accelerator]]).
-- 5-6/12 : fin des envois de lettres (départ de Léonie mi-décembre). Semaine du 7/12 : auditions des agences locales à Cotonou ([[choiseul-cotonou-2027]]) ; mailing BPI et Airtable des délégations WoC (Léonie).
+- 5-6/12 : fin des envois de lettres (départ de Léonie mi-décembre). Semaine du 7/12 : auditions des agences locales à Cotonou ([[choiseul-cotonou-2027]]).
 - Jeu 10/12 : visio de suivi [[renault]] proposée à 15h30 (brouillon du 03/12).
 
 ## Priorities
@@ -12,7 +12,7 @@ Updated 2026-12-04 (veille Drive jusqu'au 03/12 18:28 UTC ; Gmail arrêté au 23
 - [[art-paris-2027]] : aucun partenaire signé. Renault : contre-proposition le 11/12, COPIL le 17/12. UGGC : budget sous 2-3 semaines. Slide Promesses : 30 k€ / 100 k€, espace 60 m² 40 k€ ou 120 m² 80 k€.
 - [[changenow-cn27]] : clôture mi-décembre ; Suisse à 50 k€ ; EIC : issue du RDV du 27/11 non écrite.
 - [[mission-waves-of-change]] : recrutement décevant, nouveau sourcing école par école ; événement BPI du 11/01 sur « One Health » (Nigeria, Taïwan, Chypre).
-- [[edl-generation-2030]] : fin de mission de GM évoquée (brouillon) ; HFF attend les priorités 2027 de son Board.
+- [[edl-generation-2030]] : fin de mission de GM évoquée (brouillon).
 
 ## En retard (invérifiable sans Gmail)
 - Apple France (depuis le 16/11) ; réponse aux candidats du 10/11 ; envoi des mails de suite GOA (CMA CGM, AXA, ESA), du mail post-inauguration FEDL, de la réponse à HFF et des next steps Renault.
