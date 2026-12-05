@@ -1,5 +1,5 @@
 # hot.md (rewritten daily by brain-daily, max 500 words)
-Updated 2026-12-05 (veille Drive jusqu'au 04/12 12:57 UTC ; Gmail arrêté au 23/11 08:51 UTC, connecteur absent des runs depuis le 24/11).
+Updated 2026-12-05 (veille Drive jusqu'au 04/12 12:57 UTC ; Gmail arrêté au 23/11).
 
 ## Cette semaine
 - Ven 4/12 : visio [[fondation-prince-albert-ii]] ([[global-ocean-accelerator]]) : issue non écrite.
