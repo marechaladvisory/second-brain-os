@@ -1,4 +1,4 @@
-# notes/daily/ index (generated 2026-12-04, 9 notes)
+# notes/daily/ index (generated 2026-12-05, 9 notes)
 
 ## active
 - [[2026-11]] (updated 2026-12-04, imp 2): Synthèse de novembre 2026 - mise en place du second brain (18/11), passe Gmail initiale (23/11), offres Renault et UGGC pour AP27, RDV EIC du 27/11, cadrage Cotonou (76 150 € HT), RETEX lettres ; veille Gmail arrêtée depuis le 23/11.

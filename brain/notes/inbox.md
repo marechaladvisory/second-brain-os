@@ -1243,3 +1243,15 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - open_loops: 
 - verbatim: 
 - result: projects/paris-economic-forum-2026/about.md
+
+## q-20261205-061859 | integrated
+- date: 2026-12-05
+- source: drive
+- session: drive:13MPkKt_6jkBxMr3ZetrhSrd-KMrGDpZns7wW3OBCvbU@2026-12-04T12:57:30.222Z
+- certainty: hypothesis
+- entities: choiseul-cotonou-2027; cassandre-terninck; florian-woisel
+- facts: Nouvel onglet « Simulateur » (04/12) : mission découpée en 4 lots, objectif lots 1 et 2 = 80 000 € HT (art. 8 du projet de contrat) ; lot 1 Virginie Augagneur 65 j, lot 2 GM 10 j à 1 500 €/j, lot 3 CTO 12 j, lot 4 Cassandre Terninck protocole 12 j ; toute l'équipe à 625 €/j de coût et 750 € HT/j facturés (Cassandre ramenée de 750 à 625 €/j de coût) ; stagiaire 60 j non facturé, coût 5 595 € (4,50 €/h, minimum légal 2027, 6 mois, bureau 250 €/mois) ; total facturé 81 750 € HT, coûts 76 220 €, marge 5 530 € (6,8 %) (Drive: Chiffrage Bénin, 2026-12-04)
+- decisions: 
+- open_loops: Le Simulateur (750 €/j, Cassandre à 625 €/j) diverge du Business model du 03/12 (add-ons vendus 800 €/j, Cassandre à 750 €/j de coût, stagiaire 1 827 € à 4,35 €/h) : quelle version fait foi ?
+- verbatim: 
+- result: projects/choiseul-cotonou-2027/about.md

@@ -1,13 +1,13 @@
 # hot.md (rewritten daily by brain-daily, max 500 words)
-Updated 2026-12-04 (veille Drive jusqu'au 03/12 18:28 UTC ; Gmail arrêté au 23/11 08:51 UTC, connecteur absent des runs depuis le 24/11).
+Updated 2026-12-05 (veille Drive jusqu'au 04/12 12:57 UTC ; Gmail arrêté au 23/11 08:51 UTC, connecteur absent des runs depuis le 24/11).
 
 ## Cette semaine
-- Ven 4/12 : visio [[fondation-prince-albert-ii]] à 9h30 ([[global-ocean-accelerator]]).
+- Ven 4/12 : visio [[fondation-prince-albert-ii]] ([[global-ocean-accelerator]]) : issue non écrite.
 - 5-6/12 : fin des envois de lettres (départ de Léonie mi-décembre). Semaine du 7/12 : auditions des agences locales à Cotonou ([[choiseul-cotonou-2027]]).
 - Jeu 10/12 : visio de suivi [[renault]] proposée à 15h30 (brouillon du 03/12).
 
 ## Priorities
-- [[choiseul-cotonou-2027]] : contrat et NDA non signés. Modèle du 03/12 (équipe à 625 €/j, add-ons vendus 800 €/j) : 80 000 € HT CTO et protocole inclus = marge 7,6 % ; tout compris 90 750 € HT = 16 % ; add-ons en sus 99 200 € HT = 25,5 %.
+- [[choiseul-cotonou-2027]] : contrat et NDA non signés. Modèle du 03/12 (équipe à 625 €/j, add-ons vendus 800 €/j) : 80 000 € HT CTO et protocole inclus = marge 7,6 % ; tout compris 90 750 € HT = 16 % ; add-ons en sus 99 200 € HT = 25,5 %. Simulateur du 04/12 : 81 750 € HT = 6,8 %.
 - [[global-ocean-accelerator]] : aucun sponsor ; budget présentable 381 888 € (slide du 03/12). AXA ne finance pas une structure commerciale ; piste fondation abritée.
 - [[art-paris-2027]] : aucun partenaire signé. Renault : contre-proposition le 11/12, COPIL le 17/12. UGGC : budget sous 2-3 semaines.
 - [[changenow-cn27]] : clôture mi-décembre ; Suisse à 50 k€ ; EIC : issue du RDV du 27/11 non écrite.
@@ -21,7 +21,7 @@ Updated 2026-12-04 (veille Drive jusqu'au 03/12 18:28 UTC ; Gmail arrêté au 23
 - 9/12 : demo day AlUla ; 10/12 : visio Renault ; 11/12 : contre-proposition Renault, go/no-go Florian (CTO) ; 15/12 : petit-déjeuner AFBA ; 17/12 : COPIL Renault ; 18/12 : fermeture MA (engager Cassandre avant) ; 11/01 : événement BPI (WoC) ; mi-décembre : UGGC, Suisse, deadline CN27, départ de Léonie
 
 ## Open loops
-- Choiseul : prix (80 000 / 90 750 / 99 200 € HT) et TJM vendu équipe (750 ou 800 €) ; taille du sommet (350 ou 500) ; package CTO ; protocole 30 ou 40 VIP ; agence ; non-concurrence.
+- Choiseul : prix (80 000 / 81 750 / 90 750 / 99 200 € HT) et TJM vendu équipe (750 ou 800 €), version du modèle qui fait foi ; taille du sommet (350 ou 500) ; package CTO ; protocole 30 ou 40 VIP ; agence ; non-concurrence.
 - GOA : budget à annoncer ; montage et fondation abritée.
 - Renault : rencontre physique chez Art Paris sans date.
 - Art Paris : lettre Mastercard du 03/12 malgré l'exclusion des cartes de paiement.

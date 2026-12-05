@@ -1,4 +1,4 @@
-# people/ index (generated 2026-12-04, 66 notes)
+# people/ index (generated 2026-12-05, 66 notes)
 
 ## active
 - [[cassandre-terninck]] (updated 2026-12-03, imp 2): Cheffe du protocole pressentie (add-on) sur le sommet Ecobank PAES 2027 de Choiseul ; ex-VivaTech ; 12 jours vendus 1 000 €/j dans le business model MA du 01/12/2026.

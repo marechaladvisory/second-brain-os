@@ -3,14 +3,14 @@ title: Sommet Choiseul x Ecobank Cotonou 2027
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-04
-review_by: 2027-01-02
+updated: 2026-12-05
+review_by: 2027-01-04
 importance: 5
 supersedes: ""
 superseded_by: ""
 sources: []
 aliases: [Ecobank PAES 2027, Pan-African Economic Summit, Cotonou 2027, Sommet Économique International de Cotonou, Choiseul Bénin, Bénin Choiseul Ecobank, AMO Cotonou]
-summary: MA en marque blanche, direction de projet opérationnelle du sommet « Ecobank PAES 2027, powered by Choiseul » (Sofitel Cotonou, 5-6 avril 2027, 350 participants) ; projet de contrat Choiseul du 23/11/2026 à 80 000 € HT forfaitaires en 2 phases (phase 2 conditionnée au contrat Choiseul-Ecobank), non signé ; modèle interne mis à jour le 03/12 (GM valorisé 1 500 €/j, équipe à 625 €/j) : marge 7,6 % si CTO et protocole inclus, 25,5 % s'ils sont facturés en sus (99 200 € HT) ; variante « tout compris » à 90 750 € HT (16 %) étudiée.
+summary: MA en marque blanche, direction de projet opérationnelle du sommet « Ecobank PAES 2027, powered by Choiseul » (Sofitel Cotonou, 5-6 avril 2027, 350 participants) ; projet de contrat Choiseul du 23/11/2026 à 80 000 € HT forfaitaires en 2 phases (phase 2 conditionnée au contrat Choiseul-Ecobank), non signé ; modèle interne mis à jour le 03/12 (GM valorisé 1 500 €/j, équipe à 625 €/j) : marge 7,6 % si CTO et protocole inclus, 25,5 % s'ils sont facturés en sus (99 200 € HT) ; variante « tout compris » à 90 750 € HT (16 %) étudiée ; simulateur du 04/12 : 81 750 € HT, marge 6,8 %.
 ---
 # Sommet Choiseul x Ecobank Cotonou 2027
 
@@ -41,6 +41,7 @@ Prospect avancé au 2026-11-20 : deuxième réunion tenue le 20/11/2026 (Simone,
 
 ## Argent
 - **2026-11-23, projet de contrat Choiseul** (non signé) : prix forfaitaire global « [80 000] € HT » (entre crochets), répartition phase 1 / phase 2 non remplie ; phase 1 (cadrage, sélection de l'agence) payée 100 % à son achèvement ; phase 2 (production, exécution, jusqu'au 30/04/2027) 30 % à l'activation, 40 % au 15/03/2027, 30 % après le sommet ; paiement à 30 jours ; **l'équipe entière, CTO, protocole et stagiaire compris, est incluse dans le forfait** ; frais de mission à la charge de Choiseul (vols en économie) ; MA n'avance aucun frais pour des tiers (Drive: Choiseul - Contrat Maréchal Advisory - projet 23 nov 2026, 2026-11-23).
+- **2026-12-04, simulateur par lot** (nouvel onglet « Simulateur », hypothèse de travail, non envoyé) : 4 lots, objectif lots 1 et 2 = 80 000 € HT (art. 8 du projet de contrat) ; lot 1 Virginie Augagneur 65 j, lot 2 GM 10 j à 1 500 €/j, lot 3 CTO ([[florian-woisel]]) 12 j, lot 4 protocole [[cassandre-terninck]] 12 j ; toute l'équipe à 625 €/j de coût et 750 € HT/j facturés (Cassandre ramenée de 750 à 625 €/j de coût) ; stagiaire 60 j non facturé, coût 5 595 € (4,50 €/h, minimum légal 2027, 6 mois, bureau 250 €/mois) ; total facturé **81 750 € HT**, coûts 76 220 €, marge 5 530 € (6,8 %) (Drive: Chiffrage Bénin, 2026-12-04).
 - **2026-12-03, business model MA (mis à jour)** : base 80 000 € HT ; coûts : Virginie Augagneur 65 j à 625 €/j = 40 625 €, GM 10 j valorisés 1 500 €/j = 15 000 € (sa rémunération, pas de coût décaissé), stagiaire « Founder's Associate » 60 j (1 827 €) ; marge de base 22 548 € (28,2 %). Add-ons : CTO Florian 12 j, coût 625 €/j, vendus 800 €/j = 9 600 € HT (marge 21,9 % ; renfort optionnel 2 j = 1 600 € sur commande écrite, plafond 14 j), protocole [[cassandre-terninck]] 12 j, coût 750 €/j, vendus 800 €/j = 9 600 € HT (marge 6,3 %). **Scénario A** (add-ons en sus) : 99 200 € HT, coûts 73 952 €, marge 25 248 € (25,5 %) ; **scénario B** (add-ons inclus, comme dans le projet de contrat) : 80 000 € HT, marge 6 048 € (7,6 %) (Drive: Chiffrage Bénin, 2026-12-03). L'onglet « Pricing forfait » (90 750 € HT, 16,0 %) est inchangé.
 - **2026-12-02, variante « forfait tout compris »** (onglet de travail, non envoyée) : TJM vendu de GM 1 500 € HT (décision de Guillaume du 02/12, voir [[decisions]]), équipe (Virginie 65 j, Florian 12 j, Cassandre 12 j) vendue 750 € HT/j, haut de la fourchette 650-750 € annoncée à Choiseul, pour un coût de 625 €/j ; stagiaire 60 j vendus 150 €/j (coût 5 595 € sur 6 mois) ; total **90 750 € HT** (P1 14 250 €, P2 76 500 €), marge 14 530 € (16,0 %) ; 18,5 % si l'équipe coûte 600 €/j, 13,6 % à 650 €/j (même source).
 - Protocole recadré sur 30 VIP (01/12) : proposition de Cassandre (cheffe 25 j + chargée 20 j = 28 750 €) ramenée à 12 j / 9 000 €, la chargée remplacée par un bras droit de l'agence locale ; retirés du périmètre : transport et hébergement des VVIP, visas, hôtesses senior (Drive: Chiffrage Bénin, 2026-12-01). La proposition initiale de Cassandre (mail du 01/12) portait sur **40 VVIP** : cheffe 25 j à 750 € HT/j (dont 6 à 10 j sur place), chargée 20 j à 500 € HT/j, 2 à 5 hôtesses senior à tarif local, frais non inclus (Drive: Proposition Choiseul x Ecobank, Bénin - 5-6 avril 2027, 2026-12-01).
@@ -99,6 +100,7 @@ Quatre chiffrages successifs, du plus ancien au plus récent ; le prix final env
 - Prix : 80 000 € HT (projet de contrat du 23/11 et business model du 01/12) contre 76 150 € HT (note de cadrage du 13/11) : le montant de 80 000 € est-il celui envoyé à Choiseul ?
 - CTO et protocole : options hors forfait (note du 13/11 ; scénario A du 01/12, 102 800 € HT) ou inclus dans le forfait (projet de contrat du 23/11, art. 3 ; marge ramenée à 7,6 % selon le modèle du 03/12) ? À trancher avant signature.
 - Prix à proposer : 80 000 € (contrat Choiseul, marge 7,6 % si CTO et protocole inclus), 90 750 € HT tout compris (variante du 02/12, marge 16 %) ou 99 200 € HT add-ons en sus (marge 25,5 %) ? (Drive: Chiffrage Bénin, 2026-12-03)
+- Simulateur du 04/12 (équipe vendue 750 €/j, Cassandre à 625 €/j de coût, 81 750 € HT, marge 6,8 %) contre business model du 03/12 (add-ons vendus 800 €/j, Cassandre à 750 €/j de coût, stagiaire à 1 827 €) : quelle version fait foi ? (Drive: Chiffrage Bénin, 2026-12-04)
 - Le modèle du 03/12 garde des add-ons vendus 800 €/j alors que l'onglet « tout compris » vend l'équipe 750 €/j : quel TJM vendu retenir pour l'équipe ?
 - Taille du sommet : 350 participants (CDC du 19/11) contre « 500 invités, sur invitation uniquement » dans le cadrage CTO du 30/11 ; le chiffre dimensionne quotas, badges et licences.
 - CTO : 12 j dans le business model (01-02/12) contre 11,5 j (Essentiel), 16 j (Recommandé) ou 20 j (Complet) dans le cadrage de Florian ; quel package vendre ?

@@ -1,4 +1,4 @@
-# clients/ index (generated 2026-12-04, 83 notes)
+# clients/ index (generated 2026-12-05, 83 notes)
 
 ## active
 - [[renault]] (updated 2026-12-04, imp 4): Constructeur automobile, prospect chaud d'Art Paris 2027 ; réunion du 01/12/2026 : flotte recalibrée à 10 véhicules avec chauffeurs par jour x 5 jours, Art Car à 50 k€ en add-on jugée trop chère, contre-proposition de Renault attendue le 11/12, COPIL Renault le 17/12 pour un go/no-go.
