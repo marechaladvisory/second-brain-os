@@ -49,3 +49,4 @@
 ## [2026-12-05] watch | drive: 1 listed, 0 excluded, 1 read, 1 entry queued, 0 skipped ; gmail: sauté, outils Gmail absents de la session (curseur inchangé au 2026-11-23T08:51Z) | touched: notes/inbox.md, notes/sync-state.md
 ## [2026-12-05] daily | 1 capture (veille Drive, intégrée), 0 connector items | touched: projects/choiseul-cotonou-2027/about.md, hot.md, notes/inbox.md
 ## [2026-12-05] queued | gmail : rattrapage depuis le 2026-11-23T08:51Z dès que le connecteur est disponible
+## [2026-12-06] daily | nothing new (veille Drive : 0 fichier modifié depuis le 2026-12-04T12:57Z ; Gmail sauté, outils absents de la session, curseur inchangé au 2026-11-23T08:51Z) | touched: notes/sync-state.md
