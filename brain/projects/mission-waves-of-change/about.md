@@ -3,8 +3,8 @@ title: Mission Waves of Change
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-04
-review_by: 2026-12-24
+updated: 2026-12-07
+review_by: 2027-01-06
 importance: 4
 supersedes: ""
 superseded_by: ""
@@ -79,6 +79,7 @@ Actif au 2026-11-10 : volet forum 2026 terminé ; recrutement du stagiaire méc�
 - 2026-12-03 : abandon de JobTeaser national pour un sourcing école par école (JobTeaser local gratuit ; EDHEC, ESSEC, Sciences Po), annonce en continu toute l'année et entretiens collectifs tous les 2-3 mois. Pourquoi : JobTeaser national payant, résultats décevants ; constituer un vivier sans urgence (Drive: Waves of Change - Suivi, 2026-12-03). Voir [[decisions]].
 
 ## Prochaines étapes
+- Compléter le RETEX du recrutement (document créé le 07/12 : bilan chiffré des vagues 1 à 3, points forts et difficultés encore vides) et redéfinir la fiche de poste (innovation côtière, curation de startups, délégations) avant la diffusion de janvier sur le JobTeaser local de 4-5 écoles (Drive: WoC - Recrutement - RETEX, 2026-12-07).
 - Envoyer le mailing de l'événement BPI du 11/01 la semaine du 07/12 — Léonie (Drive: Waves of Change - Suivi, 2026-12-03).
 - Construire un Airtable de suivi des contacts et pistes (Nigeria, Taïwan, Chypre, Biarritz) la semaine du 07/12 — Léonie (même source).
 - Relancer Taïwan (Rich et Oliver) sur le thème One Health (même source).

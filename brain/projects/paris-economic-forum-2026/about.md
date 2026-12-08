@@ -3,8 +3,8 @@ title: Paris Economic Forum 2026
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-04
-review_by: 2027-01-01
+updated: 2026-12-07
+review_by: 2027-01-06
 importance: 4
 supersedes: ""
 superseded_by: ""
@@ -85,6 +85,7 @@ Actif, « last mile » avant le forum (au 2026-11-16) : 1 deal (Nigeria, 8 000 �
 - 2026-11-04 : MoU tripartite réduit à 1 an (au lieu de 2). Pourquoi : sécuriser le rôle de MA (Drive: Tripartite MoU PDF).
 
 ## Prochaines étapes
+- Remerciements post-forum rédigés le 07/12 (envoi non vérifié) : EN aux délégations Égypte, Singapour et HKETO ; FR à [[bassem-badr]] et Passant pour la coordination de la délégation égyptienne ; interne à Vincent Ducrey. MA finalise un reporting à partager avec Vincent Ducrey, puis propose un retour d'expérience — GM, Armand (Drive: PEF - Messages et mails types, 2026-12-07).
 - Égypte (en KAM) : MA attend les 2 devis pour les deux CEOs égyptiens ; prise de parole de l'ambassadeur à confirmer (Drive: PEF - ODJ et compte rendu, 2026-11-18).
 - Hong Kong : 1 participation HKETO sans bilatéral ni interview TV, mail de confirmation en anglais à envoyer (même source).
 - Singapour : sécuriser la prise de parole de l'ambassadeur et 1 participation Enterprise Singapore ; le PEF peut annoncer la présence de l'ambassadeur (même source).

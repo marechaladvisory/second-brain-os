@@ -3,8 +3,8 @@ title: EDL Génération 2030
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-03
-review_by: 2027-01-02
+updated: 2026-12-07
+review_by: 2027-01-06
 importance: 5
 supersedes: ""
 superseded_by: ""
@@ -103,6 +103,7 @@ Mécènes existants cités dans l'argumentaire : [[francis-bacon-mb-art-foundati
 - Revenu MA dépendant de la commission et d'un retainer non garanti en 2027.
 
 ## Prochaines étapes
+- Finaliser et envoyer, au 07/12 toujours en brouillon : le mail post-inauguration (FR vouvoiement retravaillé : présence d'une personne du ministère et de membres du CA, public de directeurs et conservateurs de musées et de journalistes ; EN « à décliner quand validé ») (Drive: FEDL - Inauguration amphi Louise Bourgeois - Mail d'invitation, 2026-12-07) ; la réponse à Elizabeth Smith ([[helen-frankenthaler-foundation]]), complétée d'une phrase encore en français (« après discussion avec les membres du conseil, tout le monde est enthousiaste à l'idée d'écrire un chapitre avec votre fondation ») ; le mail de fin de mission à [[sue-devine]] (Drive: EDL - Mails, 2026-12-07). Envois non vérifiables sans Gmail.
 - Rédiger et remettre le livre blanc / bilan 2 ans (GM, nov.-déc. 2026).
 - Finaliser le deck du COMEX FEDL de novembre 2026 (brouillon de script du 19/11, date du COMEX non précisée) : édito bilan « non polémique, valorisant » de l'action MA ; deux missions complémentaires (structuration du fonds ; ouverture et accélération USA) ; montée en puissance du community engagement ; campagne de lettres ciblées = vivier de 20 prospects très qualifiés et base de 400 ; axes de recommandation pour les années à venir ; remerciements à Claire Barbillon, Sandrine, Sandie et Camille (Drive: FEDL - COMEX Nov - Script pour deck, 2026-11-19).
 - Négocier la reconduction du retainer 2027 (GM, décembre 2026).
@@ -110,6 +111,7 @@ Mécènes existants cités dans l'argumentaire : [[francis-bacon-mb-art-foundati
 - Suivi HFF et Dentressangle ; transmettre les dossiers de Léonie avant son départ.
 
 ## Questions ouvertes
+- Nouveau directeur : le brouillon de mail de fin de mission à Sue (retravaillé le 07/12) propose de « reconnect and align [...] when the new director is appointed » ; quel poste (École du Louvre ou Fonds de dotation), quand, et quel effet sur la fin de mission de MA et le retainer 2027 ? (hypothèse) (Drive: EDL - Mails, 2026-12-07).
 - Rémunération : commission seule (2026-07-02) ou retainer 800 €/mois + commission (2026-07-15, plus récent) ? Taux ?
 - Départ de Claire : 31/12/2025 (note d'onboarding, Drive: Connaissance Louvre, 2026-06-09, périmé), « retraite en décembre » (fiches de juillet 2026) ou mars 2027 (EDL - Suivi, 2026-10-21, le plus récent).
 - Crowdfunding 2025 : 123 635 € au 20 juin, 125 000 € le 23 juin, 680+ donateurs (Drive: Bilan Financement participatif 2025.pdf, 2025-09-29) ; 126 230 € et 640 donateurs (Bilan & Feuille de route, 2025-10-01) ; 131 860 €, 263 %, 725 contributeurs (Fiche posture, 2026-07-02). Aucun chiffre ne remplace les autres.

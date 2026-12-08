@@ -3,14 +3,14 @@ title: Renault
 type: entity
 status: active
 created: 2026-11-20
-updated: 2026-12-04
-review_by: 2027-05-31
+updated: 2026-12-07
+review_by: 2027-06-05
 importance: 4
 supersedes: ""
 superseded_by: ""
 sources: []
 aliases: [Groupe Renault, Fonds Renault pour l'Art et la Culture]
-summary: Constructeur automobile, prospect chaud d'Art Paris 2027 ; réunion du 01/12/2026 : flotte recalibrée à 10 véhicules avec chauffeurs par jour x 5 jours, Art Car à 50 k€ en add-on jugée trop chère, contre-proposition de Renault attendue le 11/12, COPIL Renault le 17/12 pour un go/no-go.
+summary: Constructeur automobile, prospect chaud d'Art Paris 2027 ; réunion du 01/12/2026 : flotte recalibrée à 10 véhicules avec chauffeurs par jour x 5 jours, Art Car à 50 k€ en add-on jugée trop chère, contre-proposition de Renault attendue le 11/12, COPIL Renault le 17/12 pour un go/no-go ; visio de suivi le 10/12 à 15h30, rencontre physique chez Art Paris le 14/12 à 10h.
 ---
 # Renault
 
@@ -45,9 +45,10 @@ Détail et contraintes dans [[art-paris-2027]] (pipeline au 2026-11-18 et au 202
 - MA : contre-proposition consolidée avant le 11/12 ; voir avec Art Paris la mise à disposition en amont et la soirée au 53 (Drive: Art Paris 2027 - Mails, 2026-12-01).
 
 - 2026-12-03, brouillon de mail « next steps » à Naomi Nascimento et Annejela Royoux : MA prépare le dashboard ROI / KPIs pour la prochaine réunion ; véhicules floqués Renault x Art Paris, mise à disposition en amont à voir avec Art Paris ; pistes Art Car, série limitée (reveal le 31/03), fléchage vers le Défilé Renault (53 Champs-Élysées), soirée Art Paris au 53 ; **réunion de suivi proposée le jeudi 10/12 à 15h30** ; rencontre physique avec Guillaume Piens et Audrey Keita, date laissée en blanc (Drive: Art Paris 2027 - Mails, 2026-12-03). Envoi non vérifié (Gmail absent).
+- 2026-12-07, mail « next steps » finalisé (envoi non vérifié, Gmail absent) : **visio de suivi le jeudi 10/12 à 15h30** ; **rencontre physique le lundi 14/12/2026 à 10h dans les locaux d'Art Paris** avec Guillaume Piens (commissaire général) et Audrey Keïta (directrice communication) ; GM en déplacement cette semaine-là, donc Guillaume Robic et Léonie ; dashboard ROI / KPIs désormais « à co-construire ensemble » ; valorisation de la flotte en cours de chiffrage par Renault (Drive: Art Paris 2027 - Mails, 2026-12-07).
 
 ## Questions ouvertes
-- Dates à confirmer : le suivi du 01/12 parle d'une visio la semaine du 14/12 et d'une rencontre physique chez Art Paris la semaine du 17/12 ; les mails rédigés le même jour proposent une visio le jeudi 10/12 à 17h30 et une rencontre les 14, 15 ou 16/12 (GM absent, en déplacement) (Drive: Art Paris 2027 - Suivi, 2026-12-01 ; Art Paris 2027 - Mails, 2026-12-01). Le brouillon du 03/12 propose la visio le jeudi 10/12 à **15h30** et laisse la date de la rencontre physique en blanc (Drive: Art Paris 2027 - Mails, 2026-12-03).
 
 ## History
+- Jusqu'au 2026-12-07 : dates de la rencontre physique non fixées (semaine du 14/12 ou du 17/12 selon les sources du 01/12, laissées en blanc le 03/12) ; fixées au lundi 14/12 à 10h chez Art Paris (Drive: Art Paris 2027 - Mails, 2026-12-07).
 - Jusqu'au 2026-11-23 : Naomi Nascimento notée « Partnerships & Brand Image » et Stéphane Barbat « directeur Partenariats » (Drive: Art Paris 2027 - Suivi, 2026-11-17) ; titres remplacés par ceux des signatures mail (Gmail, 2026-11-06 et 2026-11-20).

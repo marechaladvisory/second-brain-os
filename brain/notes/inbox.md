@@ -1255,3 +1255,111 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - open_loops: Le Simulateur (750 €/j, Cassandre à 625 €/j) diverge du Business model du 03/12 (add-ons vendus 800 €/j, Cassandre à 750 €/j de coût, stagiaire 1 827 € à 4,35 €/h) : quelle version fait foi ?
 - verbatim: 
 - result: projects/choiseul-cotonou-2027/about.md
+
+## q-20261208-061920 | integrated
+- date: 2026-12-08
+- source: drive
+- session: drive:1HXr9d0bL_zRbPJwkCtodi3GvESCWsWp5@2026-12-07T10:38:02.631Z
+- certainty: fact
+- entities: art-paris-2027
+- facts: Slide « Devenez Global Partner » (version du 07/12) : partenaire associé 100 000 €, partenaire premium 150 000 € ; mêmes options que Promesses (espace 60 m² à 40 000 € HT ou 120 m² à 80 000 € HT, soirée privée 350 pers. 65 000 €) ; premium ajoute logo sur la campagne d'affichage (bus, métro, Champs-Élysées, MUI) et sur la bâche 2027 du Grand Palais, pack RS 3 posts, logo section premium ; billetterie 40+40 (associé) et 50+50 (premium) invitations Prestige / Daily Preview ; visibilité du niveau associé encore « [à définir] », soirée du premium « [Soirée ?] » (Drive: Art Paris 2027 – Secteur Promesses (1).pptx, 2026-12-07)
+- decisions: 
+- open_loops: CONFLICT projects/art-paris-2027/about.md: Global Partner partenaire associé 75 000 € (tableau des offres, fiche argumentaire 01/12 : 75-150 k€) vs 100 000 € (slide du 07/12)
+- verbatim: 
+- result: projects/art-paris-2027/about.md
+
+## q-20261208-061921 | integrated
+- date: 2026-12-08
+- source: drive
+- session: drive:1vg9_xLMOsqxVE-yX_MXGZJPdcbGDKZj8bneZbNG6CrM@2026-12-07T14:42:35.046Z
+- certainty: fact
+- entities: mission-waves-of-change
+- facts: Document RETEX du recrutement WoC créé le 07/12 : bilan quantitatif des vagues 1 à 3, points forts et difficultés encore vides ; next steps repris de la réunion du 03/12 (fiche de poste élargie à l'innovation côtière, curation de startups et délégations ; diffusion gratuite sur le JobTeaser local de 4-5 écoles à partir de janvier ; recrutement en fil rouge) (Drive: WoC - Recrutement - RETEX, 2026-12-07)
+- decisions: 
+- open_loops: Compléter le RETEX recrutement WoC (bilan chiffré des vagues 1-3, points forts, difficultés) et redéfinir la fiche de poste avant janvier
+- verbatim: 
+- result: projects/mission-waves-of-change/about.md
+
+## q-20261208-061951 | integrated
+- date: 2026-12-08
+- source: drive
+- session: drive:1O9IO1JSRTmKWEAOBhJBYxEWuA6I2i3pEUZsnIzR5PbY@2026-12-07T17:31:36.268Z
+- certainty: fact
+- entities: global-ocean-accelerator; fondation-prince-albert-ii; station-f; assia-dalla-vedova; virginie-augagneur; cma-cgm; axa
+- facts: Réunion Station F x MA du 07/12 : point du 4/01 décalé au 11/01/2027 (même heure), revue commerciale complète en physique à Station F proposée le 11/01, rythme bi-hebdomadaire confirmé (Drive: OA - Suivi, 2026-12-07); Visio Fondation Prince Albert II tenue le 4/12 : le DG et Raphaël (bras droit) très intéressés et bien renseignés sur Station F ; atouts : fonds d'investissement, réseau océanographique, Blue Economic Finance Forum (chefs d'État), concours de startups ; capacité estimée ~100 k€/an sur 3 ans (300 k€, ~1/3 du budget) ; à pousser en Tier 1, à challenger avec Assia début janvier (même source); CMA CGM a confirmé ne pas avoir de problème avec un co-partenaire de ce profil (même source); Kresk4Oceans : fonds de dotation intéressé mais bloqué juridiquement (structure commerciale) ; les marques SVR et Lazartigue ne mettront pas de ticket (même source); Juridique : un fonds de dotation (AXA, Kresk4Oceans) ne peut ni financer une structure commerciale ni recevoir de fonds publics ; la Fondation Albert II n'est pas une fondation française, donc OK (même source); Contrat tripartite Station F / Maréchal Advisory / Tier 1 ; reste à préciser si le Tier 1 finance tout ou s'il y a place pour un Tier 2 ; modèle Care Forward (Roche x Doctolib x AP-HP, AP-HP « en présence de » sans être signataire) ; partenaires arrivant en cours de route (ex. ESA) par avenant ou par un MOU type en annexe du contrat Tier 1, validé par Station F (même source); Naming : Station F ne dépose généralement pas de nom (exception Care Forward, déposé à l'INPI par Roche) ; piste : déposer « Global Ocean Accelerator » et le mettre gratuitement à disposition d'AXA et des partenaires (même source); Feedback d'Assia sur les rendez-vous en tandem avec GM : fluide et efficace ; crainte que le côté corporate dépasse la cible de janvier (même source); Arkéa : rendez-vous physique de Virginie le mercredi 9/12, filière maritime, si possible à Station F (même source)
+- decisions: 
+- open_loops: CONFLICT projects/global-ocean-accelerator/about.md: Fondation Albert II bute sur la contrainte de structure commerciale (point du 01/12) vs « pas une fondation française ; OK » (réunion du 07/12); Envoyer à Assia un mail de suivi proposant de déposer gratuitement la marque « Global Ocean Accelerator » à l'INPI, mise à disposition d'AXA et des partenaires — GM; Virginie confirme à Assia que le RDV Arkéa du mercredi se tient à Station F; Caler des rendez-vous physiques CMA CGM et Fondation Albert II pour une visite du campus Station F à partir du 10/01/2027; Assia : faisabilité juridique d'un MOU type en annexe du contrat Tier 1 avec l'équipe légale de Station F
+- verbatim: 
+- result: projects/global-ocean-accelerator/about.md, clients/fondation-prince-albert-ii.md
+
+## q-20261208-061952 | integrated
+- date: 2026-12-08
+- source: drive
+- session: drive:1O9IO1JSRTmKWEAOBhJBYxEWuA6I2i3pEUZsnIzR5PbY@2026-12-07T17:31:36.268Z
+- certainty: hypothesis
+- entities: global-ocean-accelerator
+- facts: Notes brutes « Point GOA 0712 » (entre parenthèses dans le document) : 1er contact visé Cuna del Mar, Walton Family Foundation (Walmart), Stanford Center for Ocean Solutions ; relances Bloomberg Philanthropies, Eiffage, Google Earth Outreach, Maersk, Wilhelmsen, Louis Dreyfus Armateurs, Suez, Veolia, Engie, Vinci, KAUST, avec un RDV en cours de planification avec Wilhelmsen ; liste à arbitrer avec Station F (Tier 1/Tier 2) : Wilhelmsen, Walton Family Foundation, SWEN, Ponant, Michelin, MSC, Maersk, Google Earth Outreach, Eiffage, Danone, Cuna del Mar, Crédit Agricole, Bloomberg Philanthropies ; RDV faits : AXA, ESA, CMA CGM, Fondation Prince Albert II ; à brainstormer : Accor, AXA, EDF Pulse, EIC, MAIF, MACIF (Drive: OA - Suivi, 2026-12-07)
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: projects/global-ocean-accelerator/about.md (Questions ouvertes, notes brutes non validées)
+
+## q-20261208-062017 | integrated
+- date: 2026-12-08
+- source: drive
+- session: drive:1EQGTcqmVJc_TIWMnEUAVhLHx7m7J1D7COGyfrc34wCM@2026-12-07T16:57:56.434Z
+- certainty: fact
+- entities: art-paris-2027
+- facts: Deck AP27 mis à jour le 07/12 : Promesses partenaire associé 30 000 € avec [5] visites privées (10 pers., valorisées 450 € l'unité) et 1 masterclass (800 €) ; partenaire fondateur 100 000 € avec [10] visites privées, 2 masterclass et, nouveau, 1 conférence dédiée au Prix Promesses avec participation du partenaire + visibilité dans les outils liés aux conférences (Drive: Deck AP27, 2026-12-07); Global Partner : partenaire associé 100 000 € (brunch 100 pers. balcon de l'Horloge valorisé 35 000 €, 2 masterclass, [10] visites, 40 + 40 invitations), partenaire premium 150 000 € (+ affichage bus/métro/Champs-Élysées/MUI, bâche 2027 du Grand Palais, pack RS 3 posts, soirée/brunch 150 pers. valorisé 65 000 €, 5 masterclass, [10] visites, 50 + 50 invitations) (même source); Slide Partenaire Officiel Automobile reprise du deck Renault (10 véhicules avec chauffeurs × 5 jours + 30 000 €, petit-déjeuner 50 pers. valorisé 15 000 € +5 000 € HT le jour du vernissage 31/03) ; options communes aux 3 offres : espace 60 m² à 40 000 € HT ou 120 m² à 80 000 € HT, soirée privée 350 pers. 65 000 € ; chiffres 2026 : 87 275 visiteurs, 165 exposants de 20 pays, plan média valorisé 4 M€ ; édition 2027 annoncée avec ~170 galeries ; équipe partenaires : Audrey Keïta et Justin Lagniez (Art Paris), Léonie Vankemmel, Guillaume Robic, GM (même source)
+- decisions: 
+- open_loops: CONFLICT projects/art-paris-2027/about.md: Global Partner partenaire associé 75 000 € vs 100 000 € (Deck AP27, 2026-12-07); Question MA du 03/12 sur la conférence dans Promesses tranchée : 1 conférence Prix Promesses au niveau fondateur ; visites privées fixées entre crochets à 5 / 10 (à confirmer)
+- verbatim: 
+- result: projects/art-paris-2027/about.md
+
+## q-20261208-062018 | integrated
+- date: 2026-12-08
+- source: drive
+- session: drive:1jcBXhu4_OMHoT7QPdrzMDEACMAan5iRTvg1jC2QXyxU@2026-12-07T15:09:28.433Z
+- certainty: hypothesis
+- entities: edl-generation-2030
+- facts: Mail post-inauguration FEDL (version vouvoiement retravaillée le 07/12, brouillon) : public élargi à « directeurs et conservateurs de musées, journalistes » et mention d'une personne du ministère et de membres du CA présents ; version EN toujours « à décliner quand validé » (Drive: FEDL - Inauguration amphi Louise Bourgeois - Mail d'invitation, 2026-12-07)
+- decisions: 
+- open_loops: Mail post-inauguration FEDL toujours en brouillon au 07/12 : valider puis envoyer (FR) et décliner l'EN
+- verbatim: 
+- result: projects/edl-generation-2030/about.md
+
+## q-20261208-062035 | integrated
+- date: 2026-12-08
+- source: drive
+- session: drive:13ft-NBCJW9n3qSANInRS02SES0k8957TZvSM8cpitwM@2026-12-07T20:56:35.056Z
+- certainty: hypothesis
+- entities: edl-generation-2030; sue-devine; helen-frankenthaler-foundation
+- facts: Brouillon de mail de fin de mission à Sue retravaillé le 07/12 : la mission de GM « will be coming to an end » ; GM salue « une base solide et une nouvelle approche » et propose de « reconnect and align [...] when the new director is appointed » : un nouveau directeur (de l'École ou du Fonds, non précisé) serait à nommer (Drive: EDL - Mails, 2026-12-07); Brouillon de réponse à Elizabeth Smith (HFF) complété le 07/12 : après discussion avec les membres du conseil, « tout le monde est enthousiaste à l'idée d'écrire un chapitre avec votre fondation » (passage en français dans un mail en anglais, non finalisé) ; vœux de fin d'année (même source)
+- decisions: 
+- open_loops: EDL : quel « new director » doit être nommé (École du Louvre ou Fonds de dotation) et quand ? Impact sur la fin de mission de MA et le retainer 2027; Envoi des mails à Sue et à Elizabeth Smith (HFF) toujours non vérifiable sans Gmail
+- verbatim: 
+- result: projects/edl-generation-2030/about.md
+
+## q-20261208-062050 | integrated
+- date: 2026-12-08
+- source: drive
+- session: drive:130oMA3Gkg5y0vQr_4BfCWBywUbMjPYQVUlx-GUYMVn8@2026-12-07T21:29:39.950Z
+- certainty: fact
+- entities: renault; art-paris-2027
+- facts: Mail « Renault next steps » à Naomi Nascimento et Annejela Royoux finalisé le 07/12 : réunion de suivi proposée le jeudi 10/12 à 15h30 ; Guillaume Piens (commissaire général) et Audrey Keïta (directrice communication) disponibles le lundi 14/12/2026 à 10h pour accueillir Renault dans les locaux d'Art Paris ; dashboard ROI / KPIs désormais « à co-construire ensemble » ; valorisation de la flotte en cours de chiffrage par Renault ; reste inchangé : 10 véhicules/jour × 5 jours avec chauffeurs, floqués Renault x Art Paris, jusqu'à 20 véhicules disponibles (Scénic, R5, Rafale hybride), Art Car avec prêt possible de la Collection Renault, série limitée révélée le 31/03, fléchage vers le Défilé Renault au 53 Champs-Élysées, soirée Art Paris au 53 proposée par Renault (Drive: Art Paris 2027 - Mails, 2026-12-07)
+- decisions: 
+- open_loops: Renault : la date de rencontre physique (lundi 14/12 à 10h chez Art Paris) règle la question ouverte sur les dates (semaine du 14/12 vs 10/12 17h30) ; GM en déplacement cette semaine-là, donc Guillaume Robic et Léonie (dont le départ est prévu mi-décembre) ; envoi du mail non vérifiable sans Gmail
+- verbatim: 
+- result: clients/renault.md, projects/art-paris-2027/about.md
+
+## q-20261208-062115 | integrated
+- date: 2026-12-08
+- source: drive
+- session: drive:1nQ3RtxWO-sx_17_0ij8uWTAssqzo7yPcd81GZDUD4DU@2026-12-07T22:08:58.031Z
+- certainty: hypothesis
+- entities: paris-economic-forum-2026; bassem-badr
+- facts: Mails de remerciement post-PEF rédigés le 07/12 (brouillons, envoi non vérifié) : EN aux délégations Égypte, Singapour et HKETO (« 300 decision-makers, including ministers, CEOs, ambassadors and mayors », proposition de rencontre dans les semaines suivantes) ; FR à Bassem Badr et Passant pour la coordination de la délégation égyptienne (présence d'Emad Sonbaty et de Mahmoud Soliman) ; interne à Vincent Ducrey : félicitations pour la 2e édition, MA finalise un reporting et proposera un retour d'expérience dans les prochains jours (Drive: PEF - Messages et mails types, 2026-12-07)
+- decisions: 
+- open_loops: PEF : finaliser et partager le reporting avec Vincent Ducrey, puis organiser le RETEX ; envoyer les remerciements aux délégations (Égypte, Singapour, HKETO) — GM, Armand
+- verbatim: 
+- result: projects/paris-economic-forum-2026/about.md

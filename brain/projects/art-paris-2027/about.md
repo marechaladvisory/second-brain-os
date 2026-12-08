@@ -3,14 +3,14 @@ title: Art Paris 2027
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-04
-review_by: 2026-12-31
+updated: 2026-12-07
+review_by: 2027-01-06
 importance: 5
 supersedes: ""
 superseded_by: ""
 sources: []
 aliases: [AP27, Art Paris, mission Art Paris 2027]
-summary: MA cherche des sponsors pour Art Paris 2027 (Grand Palais, 1-4 avril 2027) avec Guillaume Robic, payée uniquement à la commission ; offre refondue (30 k€ à 150 k€), 67 lettres envoyées le 05/11/2026 ; aucun partenaire signé au 2026-11-30 ; pistes chaudes Renault (deck envoyé le 26/11 pour sa réunion de direction du 27/11, retour attendu, choix de l'espace en cours, rencontre le 10/12 17h30 à confirmer) et UGGC (budget 2027 décidé sous 2-3 semaines, deck à faire valider) ; demandes entrantes BYD, DS, Hiscox ; refus d'August Debouzy et de Matmut.
+summary: MA cherche des sponsors pour Art Paris 2027 (Grand Palais, 1-4 avril 2027) avec Guillaume Robic, payée uniquement à la commission ; offre refondue (30 k€ à 150 k€), 67 lettres envoyées le 05/11/2026 ; aucun partenaire signé au 2026-11-30 ; pistes chaudes Renault (deck envoyé le 26/11 pour sa réunion de direction du 27/11, retour attendu, choix de l'espace en cours, visio de suivi le 10/12 à 15h30, rencontre physique chez Art Paris le 14/12 à 10h) et UGGC (budget 2027 décidé sous 2-3 semaines, deck à faire valider) ; offre du 07/12 : Global Partner 100-150 k€, Promesses 30-100 k€ (conférence Prix Promesses au niveau fondateur) ; demandes entrantes BYD, DS, Hiscox ; refus d'August Debouzy et de Matmut.
 ---
 # Art Paris 2027
 
@@ -57,7 +57,7 @@ Actif au 2026-11-18 : aucun partenaire signé ; pistes chaudes [[renault]] (1er 
 |---|---|---|
 | Promesses, partenaire associé (niv. 1) | 30 000 € et plus | Signalétique, page catalogue, masterclass, petit-déjeuner 50 pers., 20 + 20 invitations (valorisées 25 000 €) |
 | Promesses, partenaire fondateur (niv. 2) | 100 000 € | Prix Promesses, siège au jury, brunch 100 pers. balcon de l'Horloge (valorisé 35 000 €), 2 masterclass, 40 + 40 invitations (50 000 €), prise de parole à la remise du prix |
-| Global Partner, partenaire associé | 75 000 € | Affichage (bus, métro, Champs-Élysées), bâche du Grand Palais, 25 + 25 invitations (31 250 €) |
+| Global Partner, partenaire associé | 75 000 € (100 000 € depuis le 07/12, voir plus bas) | Affichage (bus, métro, Champs-Élysées), bâche du Grand Palais, 25 + 25 invitations (31 250 €) |
 | Partenaire premium | 150 000 € | + catalogue, demi-page du plan (65 000 ex.), 3 posts, brunch 150 pers., 50 + 50 invitations (62 500 €) |
 | Sponsor auto, fournisseur | 95 000 € = 75 000 € nature (20 véhicules/jour × 3 jours) + 20 000 € cash | Véhicules à l'entrée, desk d'accueil, 30 + 30 invitations (37 500 €) |
 | Sponsor auto, fournisseur premium | 150 000 € = 75 000 € nature (5 jours) + 75 000 € cash | — |
@@ -116,6 +116,7 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 
 - Slide « Devenez Sponsor du Secteur Promesses » (03/12) : partenaire associé 30 000 €, partenaire fondateur 100 000 € ; options : espace d'expression 60 m² à 40 000 € HT ou 120 m² à 80 000 € HT (666 € HT/m² au lieu de 770 €), soirée privée 350 pers. à 65 000 € (balcon de l'Horloge + deux rotondes) ; le niveau fondateur ajoute siège au jury, prise de parole à la remise du prix, brunch 100 pers., 2 masterclass, 40 + 40 invitations ; nombre de visites privées encore « [xx] » (Drive: Art Paris 2027 – Secteur Promesses.pptx, 2026-12-03).
 - Questions de MA à Art Paris sur Promesses (03/12) : inclure une conférence dans le package (argument pour les cabinets d'avocats) ? quelle différence de visibilité entre les deux niveaux, le logo sur l'affichage et la bâche du Grand Palais semblant exclu ? combien de visites privées ? (Drive: Art Paris 2027 - Mails, 2026-12-03).
+- **Offre mise à jour le 07/12** (Deck AP27 et slide Secteur Promesses) : **Global Partner associé porté à 100 000 €** (au lieu de 75 000 €), premium 150 000 € (+ affichage bus/métro/Champs-Élysées/MUI, bâche 2027 du Grand Palais, pack RS 3 posts, soirée/brunch 150 pers. valorisé 65 000 €, 5 masterclass, 50 + 50 invitations) ; l'associé reçoit brunch 100 pers. balcon de l'Horloge (35 000 €), 2 masterclass, 40 + 40 invitations. Promesses : associé 30 000 € avec [5] visites privées (450 € l'unité) et 1 masterclass (800 €) ; fondateur 100 000 € avec [10] visites, 2 masterclass et **1 conférence dédiée au Prix Promesses** avec participation du partenaire (réponse à la question du 03/12 sur la conférence). Options communes : espace 60 m² à 40 000 € HT ou 120 m² à 80 000 € HT, soirée privée 350 pers. 65 000 €. Le deck reprend la slide Partenaire Officiel Automobile du deck Renault (Drive: Deck AP27, 2026-12-07 ; Art Paris 2027 – Secteur Promesses (1).pptx, 2026-12-07). La fiche argumentaire affiche encore « Global Partner 75k€ – 150k€ » (Drive: Art Paris 2027 - Fiche argumentaire, 2026-12-07).
 - Mastercard : nouvelle lettre AP27 datée du 03/12/2026, adressée à Benoit Ripault (directeur Marketing et Communication, Mastercard France) ; argument : partenariats muséaux et expériences Priceless (Drive: AP27 - Lettres FR.docx, 2026-12-03). Envoi non vérifié (Gmail absent).
 
 ## Argent
@@ -170,7 +171,6 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - Organiser la passation après le départ de Léonie (GM, GR).
 
 ## Questions ouvertes
-- Renault, dates : visio la semaine du 14/12 et rencontre physique la semaine du 17/12 (suivi du 01/12) ou visio le 10/12 à 17h30 et rencontre les 14, 15 ou 16/12 (mails rédigés le 01/12) ? GM sera en déplacement la semaine du 14/12.
 - Offre Renault : le deck du 25/11 suit l'option 2 (package unique + options) ; validation d'Art Paris et de Guillaume Robic non écrite.
 - Brunch du niveau 2 Promesses : 100 personnes dans le deck UGGC et la grille du 25/11, mais Art Paris parle de 150 invités au niveau 2 dans ses réponses du même jour (Drive: AP27 - Infos, 2026-11-25) : jauge à fixer.
 - Contrat : « signé en juin » (point du 04/11/2026, plus récent) contre « signature en attente » (23/09/2026) ; taux de commission et termes exacts inconnus, aucun contrat dans le Drive.
@@ -186,9 +186,12 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - BYD et DS (demandes entrantes) vs exclusion des constructeurs chinois (27/07) et offre auto unique : comment traiter ces deux demandes face à Renault ?
 - Stellantis : lettre du 05/11 adressée à Julien Bich, alors que le Drive cite Arnaud Belloni comme contact : qui est l'interlocuteur ?
 
+- Fiche argumentaire : passer Global Partner de « 75k€ – 150k€ » à « 100k€ – 150k€ » pour l'aligner sur le Deck AP27 du 07/12 ; visites privées encore entre crochets ([5] / [10]) : à confirmer avec Art Paris.
 - Mastercard : la lettre du 03/12 lève-t-elle l'exclusion « CB : prio pas de contact » (Visa, Mastercard, Cartes Bancaires, 27/10) ? Validation d'Art Paris à confirmer.
 
 ## History
+- Jusqu'au 2026-12-07 : Global Partner, partenaire associé à 75 000 € (offre VF du 2026-10-27 ; fiche argumentaire du 2026-12-01 : « 75-150 k€ ») ; remplacé par 100 000 € (Drive: Deck AP27, 2026-12-07).
+- Jusqu'au 2026-12-07, question ouverte sur les dates Renault (visio le 10/12 et rencontre physique la semaine du 14/12 ou du 17/12) ; tranchée : visio de suivi le jeudi 10/12 à 15h30, rencontre physique chez Art Paris le lundi 14/12 à 10h (Drive: Art Paris 2027 - Mails, 2026-12-07).
 - Jusqu'au 2026-12-01 : « petit-déjeuner AFBA le 4 décembre 2026 » ; remplacé par le 15/12/2026 (Drive: Art Paris 2027 - Suivi, 2026-11-30).
 - Jusqu'au 2026-11-26 : niveau 2 Promesses avec « brunch 150 pers. balcon de l'Horloge » (Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27) ; remplacé par « brunch 100 pers. » (Drive: Deck AP27 x UGGC Avocats, 2026-11-25).
 - Jusqu'au 2026-11-26 : offre Renault en deux options étudiées (90 k€ / 150 k€ ou package + options) (Drive: Art Paris 2027 - Mails, 2026-11-24) ; remplacé par le package unique du deck du 25/11.
