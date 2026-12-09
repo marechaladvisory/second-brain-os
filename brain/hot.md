@@ -9,12 +9,12 @@ Updated 2026-12-09 (veille Drive jusqu'au 08/12 18:07 UTC ; Gmail arrêté au 23
 
 ## Priorities
 - [[choiseul-cotonou-2027]] : contrat et NDA non signés. Marge du modèle du 03/12 : 7,6 % à 80 000 € HT tout inclus, 25,5 % à 99 200 € HT add-ons en sus.
-- [[global-ocean-accelerator]] : aucun sponsor signé. Budget présentable porté à 401 888 € le 08/12 (pilotage 170 k€), slide 22 soumise à Station F ; Fondation Albert II ~100 k€/an sur 3 ans estimés, à pousser en Tier 1 ; contrat tripartite Station F / MA / Tier 1 en discussion ; nouvelles approches Danone/Evian, SWEN, Wilhelmsen.
+- [[global-ocean-accelerator]] : aucun sponsor signé. Budget présentable porté à 401 888 € le 08/12 (pilotage 170 k€), slide 22 soumise à Station F ; Fondation Albert II ~100 k€/an estimés (Tier 1 à pousser) ; nouvelles approches Danone/Evian, SWEN, Wilhelmsen.
 - [[art-paris-2027]] : aucun partenaire signé. Offre du 07-08/12 : Global Partner 100-150 k€, Promesses 30-100 k€ ; deck envoyé (à vérifier) à UGGC, budget mi-décembre. Renault : COPIL le 17/12.
 - [[changenow-cn27]] : clôture mi-décembre ; nouvelles offres Hub 6 m² et 9 m² à confirmer ; RDV EIC (Stéphane Ouaki) le 18/12 ; propositions Autriche, Estonie, Italie, Togo ; Suisse à 50 k€.
 - [[paris-economic-forum-2026]] : reporting et RETEX à partager avec Vincent Ducrey ; mail « Highlights » aux prospects ; déplacement de GM au Caire les 28-29/12.
 - [[mission-waves-of-change]] : RETEX recrutement ouvert le 07/12 (à remplir) ; événement BPI du 11/01 « One Health ».
-- [[edl-generation-2030]] : fin de mission de GM évoquée ; un « new director » serait à nommer (brouillon du 07/12).
+- [[edl-generation-2030]] : fin de mission de GM évoquée (brouillon du 07/12).
 
 ## En retard (invérifiable sans Gmail)
 - Apple France (depuis le 16/11) ; mails de suite GOA (CMA CGM, AXA, ESA) ; mail post-inauguration FEDL ; réponse à HFF ; mail à Sue ; envoi du deck à UGGC ; remerciements PEF.
