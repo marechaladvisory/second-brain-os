@@ -3,8 +3,8 @@ title: ChangeNOW 2027 - Délégations internationales et pavillons (CN27)
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-04
-review_by: 2026-12-31
+updated: 2026-12-09
+review_by: 2027-01-08
 importance: 5
 supersedes: ""
 superseded_by: ""
@@ -144,6 +144,7 @@ Montants en € HT ; « juin » = CN27 - Pipeline (2026-06-23), valeur cible CN2
 - Préparer le kick-off du 20/01/2027.
 - Obtenir un contrat / des conditions MA CN27 écrits (GM).
 
+- ODJ du 08/12 (titre « ODJ 1811 » recopié, section en tête du document) : urgent, confirmer les nouvelles offres Hub 6 m² et 9 m² (prix, labellisation, dimensions, matériel) ; pipe Airtable revu (« go ! ») ; **[[eic]] : RDV avec [[stephane-ouaki]] confirmé le 18/12/2026** ; Égypte : avancée avec l'ambassade et la CCFE, RDV avec 2 startups sur 4 pour sécuriser le financement ; [[iom]] : RDV avec le siège pour la validation d'un budget ; Inde : échanges avec plusieurs entités ; Nouvelle-Calédonie ([[pacific-tech]]) : stratégie à définir avec La French Tech, relance de Johanito ; propositions en cours : Autriche, Estonie, Italie, Togo ; 5 RDV dans la semaine : Japon, UM6P, MGP, Singapour, Flandres (Drive: CN27 - ODJ et prise de note, 2026-12-08).
 - ODJ le plus récent (non daté, modifié le 03/12) : envoyer des bullets à la Positive Impact Team ; [[um6p]] : communication sur sa visibilité de partenaire institutionnel ; goûter de Noël / Secret Santa ; piste Sunryse - Shibuya Startup ; CMA CGM : partager les bullet points avec Ian (Drive: CN27 - ODJ et prise de note, 2026-12-03).
 
 ## Questions ouvertes

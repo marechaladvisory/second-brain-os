@@ -3,8 +3,8 @@ title: Art Paris 2027
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-07
-review_by: 2027-01-06
+updated: 2026-12-09
+review_by: 2027-01-08
 importance: 5
 supersedes: ""
 superseded_by: ""
@@ -117,6 +117,7 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - Slide « Devenez Sponsor du Secteur Promesses » (03/12) : partenaire associé 30 000 €, partenaire fondateur 100 000 € ; options : espace d'expression 60 m² à 40 000 € HT ou 120 m² à 80 000 € HT (666 € HT/m² au lieu de 770 €), soirée privée 350 pers. à 65 000 € (balcon de l'Horloge + deux rotondes) ; le niveau fondateur ajoute siège au jury, prise de parole à la remise du prix, brunch 100 pers., 2 masterclass, 40 + 40 invitations ; nombre de visites privées encore « [xx] » (Drive: Art Paris 2027 – Secteur Promesses.pptx, 2026-12-03).
 - Questions de MA à Art Paris sur Promesses (03/12) : inclure une conférence dans le package (argument pour les cabinets d'avocats) ? quelle différence de visibilité entre les deux niveaux, le logo sur l'affichage et la bâche du Grand Palais semblant exclu ? combien de visites privées ? (Drive: Art Paris 2027 - Mails, 2026-12-03).
 - **Offre mise à jour le 07/12** (Deck AP27 et slide Secteur Promesses) : **Global Partner associé porté à 100 000 €** (au lieu de 75 000 €), premium 150 000 € (+ affichage bus/métro/Champs-Élysées/MUI, bâche 2027 du Grand Palais, pack RS 3 posts, soirée/brunch 150 pers. valorisé 65 000 €, 5 masterclass, 50 + 50 invitations) ; l'associé reçoit brunch 100 pers. balcon de l'Horloge (35 000 €), 2 masterclass, 40 + 40 invitations. Promesses : associé 30 000 € avec [5] visites privées (450 € l'unité) et 1 masterclass (800 €) ; fondateur 100 000 € avec [10] visites, 2 masterclass et **1 conférence dédiée au Prix Promesses** avec participation du partenaire (réponse à la question du 03/12 sur la conférence). Options communes : espace 60 m² à 40 000 € HT ou 120 m² à 80 000 € HT, soirée privée 350 pers. 65 000 €. Le deck reprend la slide Partenaire Officiel Automobile du deck Renault (Drive: Deck AP27, 2026-12-07 ; Art Paris 2027 – Secteur Promesses (1).pptx, 2026-12-07). La fiche argumentaire affiche encore « Global Partner 75k€ – 150k€ » (Drive: Art Paris 2027 - Fiche argumentaire, 2026-12-07).
+- Deck AP27 complété le 08/12 : slide « Une équipe dédiée pour les partenaires » (Audrey Keïta et Justin Lagniez côté Art Paris ; Léonie Vankemmel « Strategic Partnership Associate », Guillaume Robic et GM « Strategic Partnership Advisors » côté MA) ; Promesses partenaire associé : ajout d'un petit-déjeuner 50 pers. (valorisé 15 000 € hors catering, +5 000 € HT le jour du vernissage) en plus d'1 masterclass et de [5] visites privées ; Global Partner associé : brunch 100 pers. (35 000 €), 2 visites professionnelles sur mesure, [10] visites privées, 40 + 40 invitations ; chiffres 2026 repris : 87 275 visiteurs, 165 exposants de 20 pays, 181 institutions et cercles de collectionneurs, plan média 4 M€ (Drive: Deck AP27, 2026-12-08).
 - Mastercard : nouvelle lettre AP27 datée du 03/12/2026, adressée à Benoit Ripault (directeur Marketing et Communication, Mastercard France) ; argument : partenariats muséaux et expériences Priceless (Drive: AP27 - Lettres FR.docx, 2026-12-03). Envoi non vérifié (Gmail absent).
 
 ## Argent
@@ -153,6 +154,7 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - 2026-11-06 : consigne de GM à Léonie : dès qu'une réponse d'absence donne une autre adresse, renvoyer le mail à cette adresse en gardant les autres personnes en boucle, pour ne perdre aucun destinataire (Gmail: Art Paris Avril 2027 - Letter from Guillaume Piens, Valentine and Julien Lecêtre, 2026-11-06). Voir [[decisions]].
 
 ## Prochaines étapes
+- [[uggc]] : mail d'envoi du deck Art Paris avec l'offre Promesses rédigé le 08/12 pour Laure Assumpçao et Maëlle Deniaud (envoi non vérifié, Gmail absent) ; décision budgétaire attendue mi-décembre (Drive: Art Paris 2027 - Mails, 2026-12-08).
 - Renault : contre-proposition de Renault d'ici le 11/12, COPIL Renault le 17/12 (go/no-go) ; MA prépare une contre-proposition consolidée, Léonie ajoute une slide KPIs / dashboard ROI au deck ; rencontre physique chez Art Paris à caler (voir Questions ouvertes) ; Léonie part mi-décembre : prévoir la reprise du dossier (Drive: Art Paris 2027 - Suivi, 2026-12-01). Détail : [[renault]].
 - Demander à Justin si l'espace dédié permet la vente directe ou seulement l'échantillonnage (clé pour le ROI) (Drive: Art Paris 2027 - Fiche argumentaire, 2026-12-01).
 - Justin : confirmer la disponibilité d'Audrey et de Guillaume Piens pour la réunion du 10/12 à 17h30, puis envoyer l'invitation ; clarifier avec Audrey l'origine des contacts BYD et DS (Drive: Art Paris 2027 - Suivi, 2026-11-30).

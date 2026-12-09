@@ -3,8 +3,8 @@ title: Paris Economic Forum 2026
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-07
-review_by: 2027-01-06
+updated: 2026-12-09
+review_by: 2027-01-08
 importance: 4
 supersedes: ""
 superseded_by: ""
@@ -85,6 +85,8 @@ Actif, « last mile » avant le forum (au 2026-11-16) : 1 deal (Nigeria, 8 000 �
 - 2026-11-04 : MoU tripartite réduit à 1 an (au lieu de 2). Pourquoi : sécuriser le rôle de MA (Drive: Tripartite MoU PDF).
 
 ## Prochaines étapes
+- **Déplacement de GM au Caire, rendez-vous visés les lundi 28 et mardi 29/12/2026** (ministères, chambre de commerce, Flat6Labs, AUC) pour renforcer les ponts France-Égypte ; point préalable proposé à [[bassem-badr]] dans le remerciement complété le 08/12 (Drive: PEF - Messages et mails types, 2026-12-08).
+- Mail « Highlights » aux prospects rédigé le 08/12 (300 décideurs, opening remarks de Philippe Aghion, intervention de l'ambassadeur de Singapour Umej Bhatia, replay ; délégation égyptienne, Singapour et HKETO coordonnés par MA) pour rouvrir la discussion sur leurs priorités 2027 ; WhatsApp de félicitations rédigés pour Vincent Ducrey, Michael Migueres, Marion Joubert et Adeline Jouanne (envois non vérifiés) — GM (même source).
 - Remerciements post-forum rédigés le 07/12 (envoi non vérifié) : EN aux délégations Égypte, Singapour et HKETO ; FR à [[bassem-badr]] et Passant pour la coordination de la délégation égyptienne ; interne à Vincent Ducrey. MA finalise un reporting à partager avec Vincent Ducrey, puis propose un retour d'expérience — GM, Armand (Drive: PEF - Messages et mails types, 2026-12-07).
 - Égypte (en KAM) : MA attend les 2 devis pour les deux CEOs égyptiens ; prise de parole de l'ambassadeur à confirmer (Drive: PEF - ODJ et compte rendu, 2026-11-18).
 - Hong Kong : 1 participation HKETO sans bilatéral ni interview TV, mail de confirmation en anglais à envoyer (même source).

@@ -1363,3 +1363,75 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - open_loops: PEF : finaliser et partager le reporting avec Vincent Ducrey, puis organiser le RETEX ; envoyer les remerciements aux délégations (Égypte, Singapour, HKETO) — GM, Armand
 - verbatim: 
 - result: projects/paris-economic-forum-2026/about.md
+
+## q-20261209-061916 | integrated
+- date: 2026-12-09
+- source: drive
+- session: drive:1WtVvoissbgjDin8JlZ7IIo49EEaSEtZc@2026-12-08T10:48:15.858Z
+- certainty: fact
+- entities: global-ocean-accelerator
+- facts: Budget présentable au partenaire (onglet « Feuille 1 ») porté à 401 888 € (au lieu de 381 888 € le 01/12) : ligne « Pilotage et accompagnement du programme » passée de 150 000 € à 170 000 € (Program Manager / équipe projet, masterclasses, coaching 1-to-1, suivi des parties prenantes, rehearsal du Demo Day) ; autres lignes inchangées : frais admin 35 000 € (1re année), espace Station F 111 888 € (40 postes, négociable à 36, cohorte de 10-12 startups), sourcing et sélection 50 000 € (Seed+ à Série A, majoritairement deeptech/BlueTech, via Station F, Bpifrance, French Tech, Business France), Demo Day 35 000 € (50 participants dont fonds Blue Economy) ; RP (Climate Weeks, Davos, VivaTech, LEAP) et relations presse en add-on à définir avec le partenaire. Onglets « brouillon » (fourchette basse 381 888 €) et « kickstart - GO » (301 888 €) inchangés (Drive: Modèle économique budget ocean accelerator.xlsx, 2026-12-08)
+- decisions: 
+- open_loops: Budget à annoncer : 401 888 € (budget présentable du 08/12) remplace 381 888 € ; trancher face au kickstart 301 888 € et aux « 400 000 à 450 000 € » dits à AXA le 01/12
+- verbatim: 
+- result: projects/global-ocean-accelerator/about.md
+
+## q-20261209-061928 | integrated
+- date: 2026-12-09
+- source: drive
+- session: drive:1EQGTcqmVJc_TIWMnEUAVhLHx7m7J1D7COGyfrc34wCM@2026-12-08T11:06:07.689Z
+- certainty: fact
+- entities: art-paris-2027; art-paris
+- facts: Deck AP27 complété le 08/12 : slide « Une équipe dédiée pour les partenaires » = Audrey Keïta (Directrice Communication & Partenariats, Art Paris), Justin Lagniez (Chargé de Communication & Partenariats, Art Paris), Léonie Vankemmel (Strategic Partnership Associate, MA), Guillaume Robic et GM (Strategic Partnership Advisors) ; Promesses partenaire associé : ajout d'un petit-déjeuner 50 pers. (valorisé 15 000 € hors catering, +5 000 € HT le jour du vernissage) en plus d'1 masterclass et de [5] visites privées ; Global Partner associé : brunch 100 pers. (35 000 €), 2 visites professionnelles sur mesure, [10] visites privées, 40 + 40 invitations ; chiffres 2026 du deck : 87 275 visiteurs, 165 exposants de 20 pays, 181 institutions et cercles de collectionneurs, plan média valorisé 4 M€, 2 800+ affiches, 100 partenaires médias (Drive: Deck AP27, 2026-12-08)
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: projects/art-paris-2027/about.md
+
+## q-20261209-061950 | integrated
+- date: 2026-12-09
+- source: drive
+- session: drive:1QqIBlc8TAPfJtV6KDi1QjXTHyafW4vayjbu1OCaeeT0@2026-12-08T14:18:09.173Z
+- certainty: fact
+- entities: global-ocean-accelerator; assia-dalla-vedova; station-f
+- facts: Mail de Léonie à Assia (CR de la réunion du 07/12) : deck GOA enrichi d'une slide budgétaire (slide 22) soumis à Station F pour validation ; Station F ne dépose généralement pas de nom de programme (« porté par » l'entreprise), d'où la piste de déposer « Global Ocean Accelerator » et de le mettre à disposition des partenaires ; feedback des RDV en tandem « fluide et efficace », prochaine étape : caler une visite de Station F (Drive: GOA - Mails/WhatsApp, 2026-12-08); Nouvelles approches rédigées : Thomas Kyiaco (Directeur RSE Danone) pour Danone/Evian, angle agriculture régénératrice et protection de la source ; Giulia Lecarrié (Head of Engagement, SWEN), angle régénération des océans, rencontre proposée début janvier avant ou après Davos (Drive: GOA - Mails/WhatsApp, 2026-12-08); ODJ du point avec Assia : prochain RDV prospect Wilhelmsen (transport maritime norvégien) ; question posée à Station F : des fonds de dotation ou fondations d'entreprise ont-ils déjà été partenaires de programmes ? (Drive: GOA - Mails/WhatsApp, 2026-12-08); Mail à AXA (Ariane, Anne) : rencontre des équipes sustainability proposée en janvier, avant ou après Davos ; « discussions actives » citées avec CMA CGM, Fondation Albert II, EDF et ESA ; modèle de coalition comparé aux programmes Station F Pioneers et Moove (Drive: GOA - Mails/WhatsApp, 2026-12-08)
+- decisions: 
+- open_loops: Validation par Station F (Assia) de la slide budgétaire 22 du deck GOA ; RDV Wilhelmsen à caler ou tenu ? ; réponses de Danone/Evian (Thomas Kyiaco) et SWEN (Giulia Lecarrié)
+- verbatim: 
+- result: projects/global-ocean-accelerator/about.md
+
+## q-20261209-062000 | integrated
+- date: 2026-12-09
+- source: drive
+- session: drive:130oMA3Gkg5y0vQr_4BfCWBywUbMjPYQVUlx-GUYMVn8@2026-12-08T16:37:09.250Z
+- certainty: fact
+- entities: uggc; art-paris-2027; laure-assumpcao
+- facts: Mail de GM à Laure Assumpçao et Maëlle Deniaud (UGGC) rédigé : envoi du deck de présentation d'Art Paris incluant l'offre dédiée au secteur Promesses, « nous serions ravis de continuer l'aventure avec vous » ; retours ou questions attendus (Drive: Art Paris 2027 - Mails, 2026-12-08)
+- decisions: 
+- open_loops: UGGC : envoi du deck Promesses à vérifier (Gmail absent) ; retour sur le budget 2027 attendu mi-décembre
+- verbatim: 
+- result: projects/art-paris-2027/about.md, clients/uggc.md
+
+## q-20261209-062021 | integrated
+- date: 2026-12-09
+- source: drive
+- session: drive:1qJjdNbYXckCABX49hfUsHjPpeYlofypOM05D36B1dSY@2026-12-08T16:48:51.479Z
+- certainty: fact
+- entities: changenow-cn27; eic; stephane-ouaki; iom; pacific-tech
+- facts: ODJ CN27 le plus récent (titre « ODJ 1811 » recopié, section en tête du document modifiée le 08/12) : urgent, confirmer les nouvelles offres Hub 6 m² et 9 m² (prix, labellisation, dimensions, matériel) ; revue du pipe dans Airtable validée (« go ! ») (Drive: CN27 - ODJ et prise de note, 2026-12-08); EIC : RDV avec Stéphane Ouaki confirmé le 18/12/2026 (Drive: CN27 - ODJ et prise de note, 2026-12-08); Égypte : avancée avec l'ambassade et la CCFE, RDV avec 2 startups sur 4 pour sécuriser le financement ; IOM : RDV avec le siège pour avancer sur la validation d'un budget ; Inde : échanges avec plusieurs entités, RDV à venir ; Nouvelle-Calédonie : stratégie à définir, échanges avec La French Tech et relance de Johanito (Drive: CN27 - ODJ et prise de note, 2026-12-08); Propositions commerciales en cours : Autriche, Estonie, Italie, Togo ; 5 RDV dans la semaine : Japon, UM6P, MGP, Singapour, Flandres (Drive: CN27 - ODJ et prise de note, 2026-12-08)
+- decisions: 
+- open_loops: CN27 : préparer le RDV EIC du 18/12 avec Stéphane Ouaki ; prix et contenu des offres Hub 6 m² et 9 m² à confirmer ; suivre les propositions Autriche, Estonie, Italie, Togo avant la clôture mi-décembre
+- verbatim: 
+- result: projects/changenow-cn27/about.md, clients/eic.md
+
+## q-20261209-062033 | integrated
+- date: 2026-12-09
+- source: drive
+- session: drive:1nQ3RtxWO-sx_17_0ij8uWTAssqzo7yPcd81GZDUD4DU@2026-12-08T18:07:06.558Z
+- certainty: fact
+- entities: paris-economic-forum-2026; bassem-badr; ambassade-egypte
+- facts: Mail « Highlights » aux prospects rédigé : PEF du 02/12/2026 à l'Automobile Club de France, 300 décideurs, opening remarks de Philippe Aghion (Nobel d'économie 2025), intervention de l'ambassadeur de Singapour Umej Bhatia, replay en ligne ; MA y a coordonné la délégation égyptienne, la participation d'Umej Bhatia et celle du HKETO Bruxelles ; objectif : échanger sur les priorités 2027 des prospects (Drive: PEF - Messages et mails types, 2026-12-08); Remerciement à Bassem Badr complété : GM prépare un déplacement au Caire avec des rendez-vous les lundi 28 et mardi 29 décembre 2026 (ministères, chambre de commerce, Flat6Labs, AUC) pour renforcer les ponts France-Égypte, et propose un point préalable avec l'ambassade (Drive: PEF - Messages et mails types, 2026-12-08); Messages WhatsApp de félicitations rédigés pour l'équipe PEF : Vincent Ducrey, Michael Migueres, Marion Joubert, Adeline Jouanne (Drive: PEF - Messages et mails types, 2026-12-08)
+- decisions: 
+- open_loops: Déplacement de GM au Caire les 28-29/12/2026 : rendez-vous à caler (ministères, CCFE, Flat6Labs, AUC), point avec Bassem Badr avant ; envoi du mail Highlights aux prospects
+- verbatim: 
+- result: projects/paris-economic-forum-2026/about.md, people/bassem-badr.md

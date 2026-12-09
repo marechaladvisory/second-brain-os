@@ -3,8 +3,8 @@ title: European Innovation Council
 type: entity
 status: active
 created: 2026-11-18
-updated: 2026-12-01
-review_by: 2027-05-30
+updated: 2026-12-09
+review_by: 2027-06-07
 importance: 4
 supersedes: ""
 superseded_by: ""
@@ -30,6 +30,8 @@ summary: Agence européenne de l'innovation ; client de ChangeNOW via MA depuis 
 - MA a assisté à l'EIC Summit le 3/06/2026.
 
 - 2026-11-24 : RDV fixé au vendredi 27/11/2026 avec [[stephane-ouaki]], Santiago Lefebvre et GM ; offre présentée : Tier 1 EIC House 50 k€ (1 des 5 pavillons, jusqu'à 6 startups co-sélectionnées), Tier 2 House + Major Sponsor de l'Electrification Forum 100 k€ ; EIC à positionner sur la thématique Accelerate (conflit China House sur l'énergie) ; benchmarks : Next Unicorn Award VivaTech 2021 (~30 k€ d'aide de l'EIC), pavillon européen EIC à BIO 2026 (Drive: CN - Préparation RDV Stéphane Ouaki, 2026-11-24 ; EIC x ChangeNOW 2711, 2026-11-24).
+
+- 2026-12-08 : nouveau RDV avec [[stephane-ouaki]] confirmé le 18/12/2026 (Drive: CN27 - ODJ et prise de note, 2026-12-08). Issue du RDV du 27/11 toujours non écrite.
 
 ## Projets liés
 - [[changenow-cn27]] ; [[changenow-cn26]] ; [[offre-open-doors-startups]] ; [[inskip-deeptech-week-2026]] ; prospect écosystème du [[global-ocean-accelerator]].
