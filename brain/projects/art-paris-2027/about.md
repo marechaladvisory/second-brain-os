@@ -3,14 +3,14 @@ title: Art Paris 2027
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-09
-review_by: 2027-01-08
+updated: 2026-12-10
+review_by: 2027-01-09
 importance: 5
 supersedes: ""
 superseded_by: ""
 sources: []
 aliases: [AP27, Art Paris, mission Art Paris 2027]
-summary: MA cherche des sponsors pour Art Paris 2027 (Grand Palais, 1-4 avril 2027) avec Guillaume Robic, payée uniquement à la commission ; offre refondue (30 k€ à 150 k€), 67 lettres envoyées le 05/11/2026 ; aucun partenaire signé au 2026-11-30 ; pistes chaudes Renault (deck envoyé le 26/11 pour sa réunion de direction du 27/11, retour attendu, choix de l'espace en cours, visio de suivi le 10/12 à 15h30, rencontre physique chez Art Paris le 14/12 à 10h) et UGGC (budget 2027 décidé sous 2-3 semaines, deck à faire valider) ; offre du 07/12 : Global Partner 100-150 k€, Promesses 30-100 k€ (conférence Prix Promesses au niveau fondateur) ; demandes entrantes BYD, DS, Hiscox ; refus d'August Debouzy et de Matmut.
+summary: MA cherche des sponsors pour Art Paris 2027 (Grand Palais, 1-4 avril 2027) avec Guillaume Robic, payée uniquement à la commission ; offre refondue (30 k€ à 150 k€), 67 lettres envoyées le 05/11/2026 ; aucun partenaire signé au 2026-11-30 ; pistes chaudes Renault (deck envoyé le 26/11 pour sa réunion de direction du 27/11, retour attendu, choix de l'espace en cours, visio de suivi le 10/12 à 15h30, rencontre physique chez Art Paris le 14/12 à 10h) et UGGC (budget 2027 décidé sous 2-3 semaines, deck à faire valider) ; offre du 07/12 : Global Partner 100-150 k€, Promesses 30-100 k€ (conférence Prix Promesses au niveau fondateur) ; demandes entrantes BYD, DS, Hiscox ; Škoda approché le 09/12 (rencontré au PEF) ; refus d'August Debouzy et de Matmut.
 ---
 # Art Paris 2027
 
@@ -119,6 +119,8 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - **Offre mise à jour le 07/12** (Deck AP27 et slide Secteur Promesses) : **Global Partner associé porté à 100 000 €** (au lieu de 75 000 €), premium 150 000 € (+ affichage bus/métro/Champs-Élysées/MUI, bâche 2027 du Grand Palais, pack RS 3 posts, soirée/brunch 150 pers. valorisé 65 000 €, 5 masterclass, 50 + 50 invitations) ; l'associé reçoit brunch 100 pers. balcon de l'Horloge (35 000 €), 2 masterclass, 40 + 40 invitations. Promesses : associé 30 000 € avec [5] visites privées (450 € l'unité) et 1 masterclass (800 €) ; fondateur 100 000 € avec [10] visites, 2 masterclass et **1 conférence dédiée au Prix Promesses** avec participation du partenaire (réponse à la question du 03/12 sur la conférence). Options communes : espace 60 m² à 40 000 € HT ou 120 m² à 80 000 € HT, soirée privée 350 pers. 65 000 €. Le deck reprend la slide Partenaire Officiel Automobile du deck Renault (Drive: Deck AP27, 2026-12-07 ; Art Paris 2027 – Secteur Promesses (1).pptx, 2026-12-07). La fiche argumentaire affiche encore « Global Partner 75k€ – 150k€ » (Drive: Art Paris 2027 - Fiche argumentaire, 2026-12-07).
 - Deck AP27 complété le 08/12 : slide « Une équipe dédiée pour les partenaires » (Audrey Keïta et Justin Lagniez côté Art Paris ; Léonie Vankemmel « Strategic Partnership Associate », Guillaume Robic et GM « Strategic Partnership Advisors » côté MA) ; Promesses partenaire associé : ajout d'un petit-déjeuner 50 pers. (valorisé 15 000 € hors catering, +5 000 € HT le jour du vernissage) en plus d'1 masterclass et de [5] visites privées ; Global Partner associé : brunch 100 pers. (35 000 €), 2 visites professionnelles sur mesure, [10] visites privées, 40 + 40 invitations ; chiffres 2026 repris : 87 275 visiteurs, 165 exposants de 20 pays, 181 institutions et cercles de collectionneurs, plan média 4 M€ (Drive: Deck AP27, 2026-12-08).
 - Mastercard : nouvelle lettre AP27 datée du 03/12/2026, adressée à Benoit Ripault (directeur Marketing et Communication, Mastercard France) ; argument : partenariats muséaux et expériences Priceless (Drive: AP27 - Lettres FR.docx, 2026-12-03). Envoi non vérifié (Gmail absent).
+- [[skoda]] : lettre AP27 datée du 09/12/2026 adressée à Julien Bessière (Directeur France, Škoda), même proposition de **Fournisseur Officiel** (flotte mise à disposition pour le transport des invités VIP, artistes et collectionneurs) que les 14 lettres du segment automobile ; accroches : sport de haut niveau et exposition au Palazzo del Senato (Milan Design Week 2026) (Drive: AP27 - Lettres FR.docx, 2026-12-09). Mail d'accompagnement de GM rédigé le même jour : Julien Bessière rencontré au [[paris-economic-forum-2026]], Art Paris veut associer « pour la première fois un partenaire automobile » ; demande d'un premier échange téléphonique (Drive: Art Paris 2027 - Mails, 2026-12-09). Envoi non vérifié (Gmail absent).
+- [[aesop]] : messages WhatsApp rédigés le 09/12 : à Arnaud Morant, pour le prévenir qu'Art Paris va contacter Aesop via Paul Rhoné ; à Paul Rhoné, proposition de café (Australie à l'honneur, Promesses, plan média valorisé à 4 M€, « première foire d'art éco-conçue au monde ») (Drive: Art Paris 2027 - Mails, 2026-12-09). Envoi non vérifié.
 
 ## Argent
 - « Rémunération de MA uniquement à la commission : la viabilité de chaque produit dépend d'un ticket financier suffisant » (Drive: Art Paris - Fiche projet, 2026-09-03). Taux de commission absent de tous les documents.
@@ -154,6 +156,7 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - 2026-11-06 : consigne de GM à Léonie : dès qu'une réponse d'absence donne une autre adresse, renvoyer le mail à cette adresse en gardant les autres personnes en boucle, pour ne perdre aucun destinataire (Gmail: Art Paris Avril 2027 - Letter from Guillaume Piens, Valentine and Julien Lecêtre, 2026-11-06). Voir [[decisions]].
 
 ## Prochaines étapes
+- Vérifier l'envoi du mail et de la lettre à Julien Bessière ([[skoda]]) et des WhatsApp Aesop (Arnaud Morant, Paul Rhoné), rédigés le 09/12 ; relancer par téléphone selon le mail (Drive: Art Paris 2027 - Mails, 2026-12-09).
 - [[uggc]] : mail d'envoi du deck Art Paris avec l'offre Promesses rédigé le 08/12 pour Laure Assumpçao et Maëlle Deniaud (envoi non vérifié, Gmail absent) ; décision budgétaire attendue mi-décembre (Drive: Art Paris 2027 - Mails, 2026-12-08).
 - Renault : contre-proposition de Renault d'ici le 11/12, COPIL Renault le 17/12 (go/no-go) ; MA prépare une contre-proposition consolidée, Léonie ajoute une slide KPIs / dashboard ROI au deck ; rencontre physique chez Art Paris à caler (voir Questions ouvertes) ; Léonie part mi-décembre : prévoir la reprise du dossier (Drive: Art Paris 2027 - Suivi, 2026-12-01). Détail : [[renault]].
 - Demander à Justin si l'espace dédié permet la vente directe ou seulement l'échantillonnage (clé pour le ROI) (Drive: Art Paris 2027 - Fiche argumentaire, 2026-12-01).
@@ -173,6 +176,7 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - Organiser la passation après le départ de Léonie (GM, GR).
 
 ## Questions ouvertes
+- Exclusivité automobile : Škoda est approché le 09/12 comme premier partenaire automobile (Fournisseur Officiel) alors que [[renault]] négocie ce même statut (COPIL Renault le 17/12). Une exclusivité sectorielle a-t-elle été évoquée avec Renault ? À clarifier avec Art Paris avant toute suite côté Škoda (Drive: AP27 - Lettres FR.docx ; Art Paris 2027 - Mails, 2026-12-09).
 - Offre Renault : le deck du 25/11 suit l'option 2 (package unique + options) ; validation d'Art Paris et de Guillaume Robic non écrite.
 - Brunch du niveau 2 Promesses : 100 personnes dans le deck UGGC et la grille du 25/11, mais Art Paris parle de 150 invités au niveau 2 dans ses réponses du même jour (Drive: AP27 - Infos, 2026-11-25) : jauge à fixer.
 - Contrat : « signé en juin » (point du 04/11/2026, plus récent) contre « signature en attente » (23/09/2026) ; taux de commission et termes exacts inconnus, aucun contrat dans le Drive.

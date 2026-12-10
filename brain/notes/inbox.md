@@ -1435,3 +1435,75 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - open_loops: Déplacement de GM au Caire les 28-29/12/2026 : rendez-vous à caler (ministères, CCFE, Flat6Labs, AUC), point avec Bassem Badr avant ; envoi du mail Highlights aux prospects
 - verbatim: 
 - result: projects/paris-economic-forum-2026/about.md, people/bassem-badr.md
+
+## q-20261210-061934 | integrated
+- date: 2026-12-10
+- source: drive
+- session: drive:1vg9_xLMOsqxVE-yX_MXGZJPdcbGDKZj8bneZbNG6CrM@2026-12-09T17:22:57.501Z
+- certainty: fact
+- entities: mission-waves-of-change; recrutement-janvier-2027
+- facts: RETEX recrutement WoC complété le 09/12 : stage de fin d'études 6 mois, démarrage janvier 2027 ; bilan cumulé 55 candidatures (AFF : 350 vues, 0 candidature ; Jobs That Makesense : 19 vues, 3 candidatures ; JobTeaser vague 13/07-13/08/26 avec CV + mot : 9 ; JobTeaser vague 19/10-19/11/26 CV seul : 43), soit 52 sur 55 via JobTeaser (Drive: WoC - Recrutement - RETEX, 2026-12-09); Points forts : entretien collectif (gain de temps, comparaison des postures), demandes de compléments écrits avant entretien pour filtrer les profils hybrides, volume JobTeaser dopé par la suppression de la lettre de motivation mais au prix d'une perte de qualification (effet candidature en un clic) (Drive: WoC - Recrutement - RETEX, 2026-12-09); Difficultés : profils finance/contrôle de gestion/logistique sans expérience de prospection B2B ; forte concurrence sur les stages de janvier (une candidate présélectionnée, Ninon S., a accepté une autre offre avant l'entretien) ; étudiants disponibles seulement en février-mars 2027 (Drive: WoC - Recrutement - RETEX, 2026-12-09); Formations ciblées pour la diffusion de janvier : Sciences Po Paris Climate School (Master Ecological Transition, Risks and Governance), Sciences Po PSIA (Master Environmental Policy), EDHEC (MSc Entrepreneurship & Innovation), ESSEC (MSc Sustainability Transformation), ESCP (MSc Sustainability Entrepreneurship and Innovation) ; contacts encore à trouver ; mail type aux écoles rédigé : stage 6 mois césure ou fin d'études, début mars 2027 ou dès que possible, hybride au Philanthro-Lab ou télétravail, gratification légale (Drive: WoC - Recrutement - RETEX, 2026-12-09)
+- decisions: 
+- open_loops: Trouver les contacts des 5 formations ciblées (Sciences Po Climate School, PSIA, EDHEC, ESSEC, ESCP) et compléter le mail type (description de WoC, intitulé du poste) avant la diffusion de janvier; Date de démarrage à arbitrer : fiche de poste janvier 2027 vs mail type début mars 2027
+- verbatim: 
+- result: projects/mission-waves-of-change/about.md
+
+## q-20261210-062016 | integrated
+- date: 2026-12-10
+- source: drive
+- session: drive:1wNLsYdJdAMeeGMt62MRwzqivDTLI2jTw@2026-12-09T15:15:47.286Z
+- certainty: fact
+- entities: art-paris-2027
+- facts: Nouvelle lettre AP27 datée du 09/12/2026 adressée à Julien Bessière (Directeur France, Škoda), signée Julien et Valentine Lecêtre et Guillaume Piens : proposition de devenir Fournisseur Officiel d'Art Paris en mettant une flotte de véhicules à disposition pour le transport des invités VIP, artistes et collectionneurs ; accroche sur l'engagement de Škoda dans le sport de haut niveau et son exposition au Palazzo del Senato (Milan Design Week 2026) (Drive: AP27 - Lettres FR.docx, 2026-12-09); Toutes les lettres du segment automobile (14 marques, dont Renault, Peugeot, Mercedes-Benz, BYD, DS, Tesla, Leapmotor) portent la même proposition de Fournisseur Officiel (flotte VIP) (Drive: AP27 - Lettres FR.docx, 2026-12-09)
+- decisions: 
+- open_loops: Envoi de la lettre Škoda non vérifié (Gmail absent); Lettre Škoda envoyée alors que Renault négocie le statut de fournisseur officiel mobilité (COPIL Renault le 17/12) : vérifier qu'aucune exclusivité sectorielle automobile n'a été promise à Renault
+- verbatim: 
+- result: projects/art-paris-2027/about.md; clients/skoda.md
+
+## q-20261210-062030 | integrated
+- date: 2026-12-10
+- source: drive
+- session: drive:130oMA3Gkg5y0vQr_4BfCWBywUbMjPYQVUlx-GUYMVn8@2026-12-09T15:42:31.684Z
+- certainty: fact
+- entities: art-paris-2027; skoda; aesop; paris-economic-forum-2026
+- facts: Mail de GM à Julien Bessière (Directeur France, Škoda) rédigé le 09/12, rencontré au Paris Economic Forum : Art Paris souhaite associer « pour la première fois un partenaire automobile » à l'édition 2027 ; lettre de la direction d'Art Paris jointe ; demande d'un premier échange téléphonique (Drive: Art Paris 2027 - Mails, 2026-12-09); Messages WhatsApp rédigés le 09/12 pour Aesop : à Arnaud Morant pour le prévenir qu'Art Paris va contacter Aesop via Paul Rhoné, et à Paul Rhoné pour proposer un café (arguments : Australie à l'honneur, secteur Promesses, plan média valorisé à 4 M€, première foire d'art éco-conçue au monde) (Drive: Art Paris 2027 - Mails, 2026-12-09)
+- decisions: 
+- open_loops: Envoi du mail Škoda et des WhatsApp Aesop non vérifié (Gmail absent); Škoda (lead issu du PEF) approché comme partenaire automobile alors que Renault est en négociation (COPIL Renault le 17/12) : clarifier l'exclusivité automobile avec Art Paris
+- verbatim: 
+- result: projects/art-paris-2027/about.md; clients/skoda.md; clients/aesop.md
+
+## q-20261210-062041 | integrated
+- date: 2026-12-10
+- source: drive
+- session: drive:1WtVvoissbgjDin8JlZ7IIo49EEaSEtZc@2026-12-09T15:53:52.054Z
+- certainty: fact
+- entities: global-ocean-accelerator; station-f
+- facts: Budget présentable au partenaire (onglet Feuille 1) révisé le 09/12 : 409 320 € = frais administratifs 50 000 € (1re année, au lieu de 35 000) ; espace Station F 124 320 € (40 postes, négociable à 36, au lieu de 111 888) ; sourcing et sélection 50 000 € ; pilotage et accompagnement 150 000 € (au lieu de 170 000 le 08/12) ; Demo Day et écosystème investisseurs 35 000 € (50 participants) ; RP et relations presse en add-on à définir avec le partenaire (Drive: Modèle économique budget ocean accelerator.xlsx, 2026-12-09); Onglets internes inchangés : fourchette basse 381 888 €, modèle kickstart - GO 301 888 € (dont MA 50 000 €) (Drive: Modèle économique budget ocean accelerator.xlsx, 2026-12-09)
+- decisions: 
+- open_loops: CONFLICT global-ocean-accelerator: budget présentable 401 888 € (08/12, slide 22 soumise à Station F) vs 409 320 € (fichier du 09/12) : vérifier que la slide 22 du deck Station F est à jour
+- verbatim: 
+- result: projects/global-ocean-accelerator/about.md
+
+## q-20261210-062053 | integrated
+- date: 2026-12-10
+- source: drive
+- session: drive:1sjCEyhJiyv4rnd1Byz3_dmHCfqulcPYMgNnu7xWkSvk@2026-12-09T16:38:46.765Z
+- certainty: fact
+- entities: fondation-cartier-privatisations
+- facts: Mail type petit-déjeuner : jusqu'à 100 personnes avant l'ouverture, de préférence le jeudi dès 8h30, au Petit Café puis visite guidée privée ; tarif pour 60 personnes : 3 000 € HT de location + 2 000 € HT de frais techniques et de visite ; restauration par Cojean (Petit Café) environ 6,64 € HT par personne (standard) ou 14,50 € HT (premium) (Drive: FC - Lettres et mails type, 2026-12-09); Mailing Mahama : trois formats proposés, cocktail au Cœur jusqu'à 250 invités (lundi soir, ou mardi/jeudi soir), conférence et réception au Studio Marie-Claude Beaud jusqu'à 130 invités (mardi ou jeudi), petit-déjeuner jusqu'à 100 invités suivi d'une visite (mardi ou jeudi) (Drive: FC - Lettres et mails type, 2026-12-09)
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: projects/fondation-cartier-privatisations/about.md
+
+## q-20261210-062102 | integrated
+- date: 2026-12-10
+- source: drive
+- session: drive:1rkj_SJMiMrrEJgdjq7bmtzKbe5AX9wL6oSqxkk5SfLs@2026-12-09T17:21:13.906Z
+- certainty: fact
+- entities: fondation-cartier-privatisations; ludovic-toutain
+- facts: ODJ du point du 09/12/2026 (Armand) : 16 demandes traitées (3 refusées, 4 transmises, 6 formulaires envoyés, 3 ajoutées au fichier) ; 6 demandes en attente du retour de Ludovic : Deloitte, Arkéa Banking Services, Digicert, RTB House, Aimko - Nvidia, ICS Bégué ; arbitrages demandés : privatisation de 24 h EYESIGHT - MAJE, défilés Producing Love, demande de tournage Paprika Films (Drive: FC - ODJ et compte rendu, 2026-12-09); CR du 09/12 : partenariats, reprendre le mail de Ludovic ; la plaquette sera affichée si besoin (Drive: FC - ODJ et compte rendu, 2026-12-09)
+- decisions: 
+- open_loops: Obtenir les arbitrages de Ludovic sur EYESIGHT - MAJE (24 h), Producing Love (défilés, normalement refusés) et Paprika Films (tournage), et ses retours sur les 6 demandes en attente
+- verbatim: 
+- result: projects/fondation-cartier-privatisations/about.md

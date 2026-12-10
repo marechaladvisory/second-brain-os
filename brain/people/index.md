@@ -1,4 +1,4 @@
-# people/ index (generated 2026-12-09, 66 notes)
+# people/ index (generated 2026-12-10, 66 notes)
 
 ## active
 - [[bassem-badr]] (updated 2026-12-09, imp 4): Ministre plénipotentiaire, chef de la Mission commerciale et économique de l'Ambassade d'Égypte à Paris ; interlocuteur clé de MA sur l'Egypt House CN27 (60 k€) et le PEF 2026 ; vouvoyé.

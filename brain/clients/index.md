@@ -1,6 +1,7 @@
-# clients/ index (generated 2026-12-09, 83 notes)
+# clients/ index (generated 2026-12-10, 84 notes)
 
 ## active
+- [[skoda]] (updated 2026-12-10, imp 2): Constructeur automobile, prospect Art Paris 2027 approché le 09/12/2026 comme Fournisseur Officiel (flotte VIP) via Julien Bessière (Directeur France), rencontré par GM au Paris Economic Forum.
 - [[eic]] (updated 2026-12-09, imp 4): Agence européenne de l'innovation ; client de ChangeNOW via MA depuis CN26 (premier partenariat, 15 k€ selon le reporting), proposition CN27 du 25/11/2026 à 50 k€ (EIC Energy House) ou 100 k€ (avec l'Electrification Forum), RDV avec Stéphane Ouaki tenu le 27/11/2026 (issue non écrite) ; prescripteur de startups pour l'offre Open Doors.
 - [[uggc]] (updated 2026-12-09, imp 3): Cabinet d'avocats parisien, prospect chaud d'Art Paris 2027 sur le secteur Promesses (~30 k€ visés) ; d'accord pour un échange le 06/11/2026, RDV tenu le 25/11/2026 avec Laure Assumpçao et Maëlle Deniaud ; budget 2027 pas encore arrêté au 30/11 (décision sous 2-3 semaines), MA propose un « test » d'un an ; deck + proposition commerciale à faire valider par Art Paris avant envoi (Léonie).
 - [[fondation-prince-albert-ii]] (updated 2026-12-07, imp 3): Fondation environnementale monégasque ; prospect Tier 1 du Global Ocean Accelerator : visio du 4/12/2026 tenue, très intéressée, capacité estimée ~100 k€/an sur 3 ans ; visite de Station F à caler à partir du 10/01/2027 ; partenaire de ChangeNOW.
@@ -60,6 +61,7 @@
 - [[ecolab-cgdd]] (updated 2026-05-30, imp 2): Laboratoire d'innovation du ministère de la Transition écologique ; co-organisateur du forum Waves of Change 2026 et co-pilote de la verticale « AI & Ocean » de la Coalition pour une IA durable.
 
 ## draft
+- [[aesop]] (updated 2026-12-10, imp 2): Marque cosmétique australienne (L'Oréal Luxe depuis 2023), cible prioritaire AP27 pour ses 40 ans en 2027 et l'Australie à l'honneur.
 - [[helen-frankenthaler-foundation]] (updated 2026-12-04, imp 3): Fondation américaine ; prospect actif du FEDL, proposition d'un « Dedicated Scholarship Fund » de 200 000 € après la rencontre de GM à New York (23/09/2026).
 - [[edb-singapore]] (updated 2026-11-16, imp 2): Agence singapourienne ; prospect récurrent (VIP lunch CN 2025, speaker DTW 2026), refus pour le PEF 2026 (« ne veulent jamais être early-adopter »), prospect 2027.
 - [[champagne-jeeper]] (updated 2026-11-13, imp 3): Maison de champagne (1949) rachetée par Nicolas Grosbois ; premier client visé de l'offre vins/champagne de MA (stratégie et plateforme de marque).
@@ -72,7 +74,6 @@
 - [[zimmermann]] (updated 2026-11-05, imp 2): Maison de mode australienne ; prospect AP27 (call du 2/11/2026 sur une proposition « à tiroirs »).
 - [[deloitte-africa]] (updated 2026-11-04, imp 2): Prospect sponsor de l'Africa Zone de ChangeNOW 2027 (15 k€ en pipe, idée « Africa for Change powered by Deloitte »).
 - [[smart-africa]] (updated 2026-11-04, imp 2): Alliance panafricaine du numérique ; prospect ChangeNOW (51 k€ demandés en CN26 sans conclusion, 20-25 k€ visés en CN27).
-- [[aesop]] (updated 2026-11-03, imp 2): Marque cosmétique australienne (L'Oréal Luxe depuis 2023), cible prioritaire AP27 pour ses 40 ans en 2027 et l'Australie à l'honneur.
 - [[friendship]] (updated 2026-10-26, imp 3): ONG bangladaise de Runa Khan ; prospect de MA pour la conférence « Bridge International Climate Finance Days » (21-23 mars 2027), scope proposé, budget non arrêté.
 - [[joan-mitchell-foundation]] (updated 2026-10-21, imp 2): Fondation américaine ; prospect du FEDL en pause, bloqué par le seuil de 200 000 € du fonds nommé (don possible de 50 000 €).
 - [[gide]] (updated 2026-10-19, imp 3): Cabinet d'avocats ; prospect du conseil en philanthropie (fonds Gide Pro Bono, via Alexandre Bochu) et cible des lettres « Promesses » d'AP27.

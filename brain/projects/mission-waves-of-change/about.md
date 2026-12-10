@@ -3,14 +3,14 @@ title: Mission Waves of Change
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-07
-review_by: 2027-01-06
+updated: 2026-12-10
+review_by: 2027-01-09
 importance: 4
 supersedes: ""
 superseded_by: ""
 sources: []
 aliases: [WoC, Waves of CHANGE, Forum WoC 2026, table ronde G7 Biarritz, recrutement stagiaire mécénat WoC]
-summary: Conseil intégré de MA pour Waves of Change ; forum G7 du 1er juin 2026 (GM modérateur, délégations, MOU Impact Hub Taipei) terminé ; recrutement d'un stagiaire mécénat pour janvier 2027 en vague 3 (7 présélectionnés, entretien collectif proposé le 23/11/2026).
+summary: Conseil intégré de MA pour Waves of Change ; forum G7 du 1er juin 2026 (GM modérateur, délégations, MOU Impact Hub Taipei) terminé ; recrutement du stagiaire 2027 décevant (55 candidatures, RETEX du 09/12), relance en janvier école par école (5 formations ciblées) ; événement BPI « One Health » le 11/01/2027.
 ---
 # Mission Waves of Change
 
@@ -48,6 +48,7 @@ Actif au 2026-11-10 : volet forum 2026 terminé ; recrutement du stagiaire méc�
 - Boîte de GM (Gmail, au 23/11/2026) : aucun mail de la vague 3 (sélection de 7 candidats, entretien collectif du 23/11), qui passe probablement par l'adresse WoC de GM. Un seul fil WoC : le 15/11/2026, GM (adresse WoC) répond à un ancien candidat WoC, qui envisage plutôt l'étranger pour la suite de sa césure, propose de « rest[er] en contact, notamment pour décembre » et écrit : « Si l'activité continue de se développer, nous continuerons à chercher des forces vives, déjà en stage. » Aucun recrutement en vue par ce fil (Gmail: Suite à notre échange, 2026-11-15).
 
 - **Réunion du 03/12/2026 avec [[nicolas-occhiminuti]]** (Drive: Waves of Change - Suivi, 2026-12-03) : bilan du recrutement décevant (~45 candidatures via JobTeaser, peu de profils engagés sur le climat ; profils visés : Sciences Po, grandes écoles, EDHEC, « des gens qui apportent de la structure » ; les bons profils partent souvent chez AXA ou de grands fonds) ; stage à élargir au-delà du fundraising (innovation côtière, veille startups, délégations ; profil « couteau suisse » startups / mécènes) ; mécénat moins urgent, Lisa (non stagiaire) activée sur ce volet.
+- **RETEX du recrutement** (complété le 09/12/2026) : stage de fin d'études de 6 mois, démarrage janvier 2027 ; **55 candidatures cumulées** : AFF 350 vues et 0 candidature, Jobs That Makesense 19 vues et 3 candidatures, JobTeaser 9 (vague du 13/07 au 13/08, CV + mot) puis 43 (vague du 19/10 au 19/11, CV seul), soit 52 sur 55 via JobTeaser. Points forts : entretien collectif (gain de temps, comparaison des postures « chasseurs » vs passifs), compléments écrits demandés avant entretien pour filtrer les profils hybrides ; la suppression de la lettre de motivation dope le volume mais fait perdre en qualification (« candidature en un clic »). Difficultés : profils finance, contrôle de gestion ou logistique sans expérience de prospection B2B ; forte concurrence sur les stages de janvier (une candidate présélectionnée, Ninon S., a accepté une autre offre avant l'entretien) ; étudiants souvent disponibles seulement en février-mars 2027. Diffusion de janvier ciblée sur 5 formations (Sciences Po Paris Climate School, Sciences Po PSIA, EDHEC MSc Entrepreneurship & Innovation, ESSEC MSc Sustainability Transformation, ESCP MSc Sustainability Entrepreneurship and Innovation) avec un mail type aux écoles : stage de 6 mois (césure ou fin d'études), début mars 2027 ou dès que possible, hybride au Philanthro-Lab ou télétravail, gratification légale (Drive: WoC - Recrutement - RETEX, 2026-12-09). Méthode : [[process-ma]].
 - Événement [[bpifrance]] du 11/01/2027 : angle « One Health » (santé humaine, animale et environnementale), qui justifie les thèmes WoC (tourisme durable, eau, déchets, mobilité) ; cibler 2 à 4 délégations : Nigeria (candidat idéal selon Nicolas), Taïwan (MOU existant avec Rich et Oliver, à relancer), Chypre (via un projet européen piloté par un institut maritime) ; Biarritz : réunion de travail avec la ville sur les délégations à l'honneur, accord pluriannuel en cours (même source).
 
 ## Argent
@@ -79,7 +80,7 @@ Actif au 2026-11-10 : volet forum 2026 terminé ; recrutement du stagiaire méc�
 - 2026-12-03 : abandon de JobTeaser national pour un sourcing école par école (JobTeaser local gratuit ; EDHEC, ESSEC, Sciences Po), annonce en continu toute l'année et entretiens collectifs tous les 2-3 mois. Pourquoi : JobTeaser national payant, résultats décevants ; constituer un vivier sans urgence (Drive: Waves of Change - Suivi, 2026-12-03). Voir [[decisions]].
 
 ## Prochaines étapes
-- Compléter le RETEX du recrutement (document créé le 07/12 : bilan chiffré des vagues 1 à 3, points forts et difficultés encore vides) et redéfinir la fiche de poste (innovation côtière, curation de startups, délégations) avant la diffusion de janvier sur le JobTeaser local de 4-5 écoles (Drive: WoC - Recrutement - RETEX, 2026-12-07).
+- RETEX rempli le 09/12 : trouver les contacts des 5 formations ciblées (Sciences Po Paris Climate School, Sciences Po PSIA, EDHEC, ESSEC, ESCP), compléter le mail type (présentation de WoC, intitulé du poste) et redéfinir la fiche de poste (innovation côtière, curation de startups, délégations) avant la diffusion de janvier (Drive: WoC - Recrutement - RETEX, 2026-12-09).
 - Envoyer le mailing de l'événement BPI du 11/01 la semaine du 07/12 — Léonie (Drive: Waves of Change - Suivi, 2026-12-03).
 - Construire un Airtable de suivi des contacts et pistes (Nigeria, Taïwan, Chypre, Biarritz) la semaine du 07/12 — Léonie (même source).
 - Relancer Taïwan (Rich et Oliver) sur le thème One Health (même source).
@@ -91,6 +92,7 @@ Actif au 2026-11-10 : volet forum 2026 terminé ; recrutement du stagiaire méc�
 - Vérifier la signature du MOU Taipei et le lancement du plan d'action (projet pilote, ex. échange de startups blue economy, hypothèse).
 
 ## Questions ouvertes
+- Date de démarrage du stagiaire : janvier 2027 (fiche de poste et RETEX) ou début mars 2027 (mail type aux écoles du 09/12) ? (Drive: WoC - Recrutement - RETEX, 2026-12-09)
 - Cadre contractuel MA ↔ WoC (honoraires, mandat, durée) ? GM est-il « Partner » de WoC à titre personnel ou au nom de MA ?
 - Vagues 1 et 2 : un stagiaire a-t-il été recruté ? Le lancement de la vague 3 suggère que non (non confirmé).
 - Vague 3 : quelle liste OUI fait foi, le Doc feedback ou le dossier Drive ? Entretien collectif au 09/11 (fiche) ou au 23/11 (mail du 10/11, plus récent, probable report) ?
