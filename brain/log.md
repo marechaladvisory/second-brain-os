@@ -60,3 +60,6 @@
 ## [2026-12-10] watch | drive: 10 listed, 0 excluded, 9 read (6 queued, 3 nothing new), 6 entries queued, 1 skipped (trop lourd : 2027 Global Ocean Accelerator Station F FR.pptx, 44 Mo) | touched: notes/inbox.md, notes/sync-state.md
 ## [2026-12-10] watch | gmail: sauté, outils Gmail absents de la session ; curseur inchangé (2026-11-23T08:51Z) | touched: aucun
 ## [2026-12-10] daily | 6 captures, 0 connector items | touched: projects/mission-waves-of-change/about.md, projects/art-paris-2027/about.md, clients/skoda.md, clients/aesop.md, projects/global-ocean-accelerator/about.md, projects/fondation-cartier-privatisations/about.md, hot.md
+## [2026-12-11] watch | drive: 12 listed, 0 excluded, 12 read, 8 entries queued, 0 skipped (partial: CN27 - Outil commercial ; nothing new: PEF - Messages et mails types, EDL - Mails, ChangeNOW April 2027 - MA290726) | touched: notes/inbox.md, notes/sync-state.md
+## [2026-12-11] watch | gmail: skipped, Gmail tools absent from the session, cursor not moved (2026-11-23T08:51Z) | touched: none
+## [2026-12-11] daily | 8 captures, 0 connector items | touched: projects/mission-waves-of-change/about.md, projects/offre-affaires-publiques/about.md, projects/offre-open-doors-startups/about.md, projects/changenow-cn27/about.md, projects/choiseul-cotonou-2027/about.md, projects/edl-generation-2030/about.md, hot.md, notes/inbox.md

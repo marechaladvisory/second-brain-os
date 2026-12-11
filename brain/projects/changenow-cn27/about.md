@@ -3,8 +3,8 @@ title: ChangeNOW 2027 - Délégations internationales et pavillons (CN27)
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-09
-review_by: 2027-01-08
+updated: 2026-12-11
+review_by: 2027-01-10
 importance: 5
 supersedes: ""
 superseded_by: ""
@@ -102,7 +102,7 @@ Montants en € HT ; « juin » = CN27 - Pipeline (2026-06-23), valeur cible CN2
 - Rétroplanning : validation GM mardi 27/10, publipostage 28/10, validation Team Instit 29/10-3/11, envoi 3/11/2026, mails d'accompagnement et WhatsApp « pour doubler ».
 - RETEX du 5/11/2026 (Armand x Léonie, commun avec [[art-paris-2027]]) : coquilles et répétitions, manque d'anticipation ; checkpoints 1-1 par phase, matrice de lettre type, grid Airtable dédiée, « mettre la pression sur le client pour validation » (Drive: MA - RETEX Campagnes de lettres, 2026-11-05). Méthode : [[playbook-campagne-lettres]].
 
-- Au 30/11/2026, le briefing ne garde que le mail KAM EN, la grille de relance et les paragraphes-types régionaux (Europe : EIC « once again chosen ChangeNOW as its flagship platform » ; en discussion : Autriche, Belgique, Allemagne, Italie, Pays-Bas, Portugal, Suède, Suisse) ; le mail FR neutre et la séquence de relances ont été retirés (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30).
+- Au 30/11/2026, le briefing ne garde que le mail KAM EN, la grille de relance et les paragraphes-types régionaux (Europe : EIC « once again chosen ChangeNOW as its flagship platform » ; en discussion : Autriche, Belgique, Allemagne, Italie, Pays-Bas, Portugal, Suède, Suisse) ; le mail FR neutre et la séquence de relances ont été retirés (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30). Le 10/12, paragraphes-types ajoutés en FR et EN : Europe FR (échanges engagés avec Allemagne, Belgique, Espagne, Italie, Pays-Bas, Suède ; liste différente de la version EN), Afrique (Africa for Change 2026 soutenu par Orange Africa, plus de 15 délégations nationales), Asie-Pacifique (Chine, Hong Kong, Inde, Japon, Pacific Tech, Thaïlande, Taïwan), écosystèmes français (attractivité pour les acteurs publics français) (Drive: CN27 - Mail pour Tiana + calendly, 2026-12-10).
 - Relances « Last Mile » (doc mis à jour le 26/11/2026, préparé pour [[tiana]]) : mails KAM EN et FR neutre avec lien de prise de RDV, grille de relance (mettre en copie les contacts listés ; repartir du dernier échange s'il existe ; repartir de zéro si aucun échange ou dernier échange en 2025), puis séquence de relances de plus en plus fermes : « Finalising Booths and Side-Events », « Finalising World Expo and Programme » (l'allocation réservée « sera libérée » aux délégations en liste d'attente), « Startup Selection & Partnership Cutoff », et un mail « Pull the Plug » prévu ; paragraphes régionaux Europe, Afrique, Asie-Pacifique, écosystèmes français (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-26).
 - Offre d'appel du mail KAM : pour une première participation, package de 3 booths startups à 10 k€ au lieu de 15 k€, pass délégation inclus, sélection de startups possible par l'équipe Solutions ; argumentaire : de 40 à 60+ participations officielles, World Expo = 350 solutions sur 13 piliers, Africa for Change 2026 soutenu par Orange Africa (15+ délégations) (même source). Délégations présentées comme « confirmées » : Canada, Chine, Égypte, EIC, Pays-Bas, Nigeria, Afrique du Sud, Taïwan (version EN) ; Afrique du Sud, Autriche, Canada, Chine, Égypte, EIC, Nigeria, Suisse, Taïwan, Turquie, Ukraine (version FR), alors que l'Égypte, l'EIC et la Suisse sont en négociation dans le pipeline (argument FOMO, comme les « 5 pavillons, 3 déjà réservés »).
 ## Calendrier
@@ -138,16 +138,19 @@ Montants en € HT ; « juin » = CN27 - Pipeline (2026-06-23), valeur cible CN2
 - Nigeria : 20 k€ et sponsoring AccessBank ; visite Lagos.
 - Suisse : le mail de suite à Alexandre Edelmann (50 k€, objet « Suisse x ChangeNOW 2027 ») est-il parti ? Réponse attendue avant la mi-décembre ; speakers envisagés Alexander Ilic (ETH AI Center) ou le CEO d'Infomaniak (Drive: Switzerland X Geneva AI summit x ChangeNOW April 2027, 2026-11-30) — GM, Armand.
 - Deck « Accelerate your ecosystem » : corriger les slides KPI (« 8 » acteurs européens pour 14 noms listés) et trancher le prix du workshop (15 k€ ou 5 k€ selon les versions de la slide) avant envoi (Drive: MA - ChangeNOW April 2027 - Accelerate your ecosystem, 2026-11-30).
-- Briefing Tiana : retirer le mot de passe du compte ChangeNOW écrit en clair et le changer — GM (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30).
+- Briefing Tiana : retirer le mot de passe du compte ChangeNOW écrit en clair et le changer — GM ; toujours en clair au 10/12 (Drive: CN27 - Mail pour Tiana + calendly, 2026-12-10).
 - IOM : prise de parole d'Amy Pope (DG de l'IOM) à l'ODJ CN27 du 24/11, avec les points JMA et la wishlist startups VITO4Starters + Nigeria (Drive: CN27 - ODJ et prise de note, 2026-11-24).
 - Relancer IOM, Réunion, Pacific Tech après les lettres (AD), avant la deadline mi-décembre ; tenir compte de l'absence de Charlotte du 20/11 au 8/12/2026.
-- Préparer le kick-off du 20/01/2027.
+- Préparer le kick-off institutionnel du 20/01/2027 : déroulé, campagne d'invitation J-7 / J-1, deck et EDL (Drive: CN27 - ODJ et prise de note, 2026-12-10).
+- Taïwan : chiffrer le package 5 startups World Expo pour Oliver Chang (même source).
 - Obtenir un contrat / des conditions MA CN27 écrits (GM).
 
 - ODJ du 08/12 (titre « ODJ 1811 » recopié, section en tête du document) : urgent, confirmer les nouvelles offres Hub 6 m² et 9 m² (prix, labellisation, dimensions, matériel) ; pipe Airtable revu (« go ! ») ; **[[eic]] : RDV avec [[stephane-ouaki]] confirmé le 18/12/2026** ; Égypte : avancée avec l'ambassade et la CCFE, RDV avec 2 startups sur 4 pour sécuriser le financement ; [[iom]] : RDV avec le siège pour la validation d'un budget ; Inde : échanges avec plusieurs entités ; Nouvelle-Calédonie ([[pacific-tech]]) : stratégie à définir avec La French Tech, relance de Johanito ; propositions en cours : Autriche, Estonie, Italie, Togo ; 5 RDV dans la semaine : Japon, UM6P, MGP, Singapour, Flandres (Drive: CN27 - ODJ et prise de note, 2026-12-08).
 - ODJ le plus récent (non daté, modifié le 03/12) : envoyer des bullets à la Positive Impact Team ; [[um6p]] : communication sur sa visibilité de partenaire institutionnel ; goûter de Noël / Secret Santa ; piste Sunryse - Shibuya Startup ; CMA CGM : partager les bullet points avec Ian (Drive: CN27 - ODJ et prise de note, 2026-12-03).
+- ODJ en tête du document mis à jour le 10/12 (titre « ODJ 1411 », probablement le point du 14/12 ; Charlotte, Ian, GM, AD) : urgent, confirmer les offres Hub 6 m² et 9 m² ; pipe : Positive Impact Team (arbitrage activations podcast + enregistrement IA, budget 20-30 k€) ; [[eic]] RDV [[stephane-ouaki]] le 18/12 (prépa : screening, agenda Europe à CN, 3 slides, mémo EIC Accelerate House, chiffres pavillon 50 k€ tout compris et 100 k€ Forum) ; Ukraine, coordination des présents Team Instit et MA ; MGP, startups partagées pour validation ; Japon, RDV à venir avec Tokyo Metropolitan, GM et Ian proposés ensemble ; Taïwan, package 5 startups en World Expo à proposer suite au message d'Oliver Chang ; kick-off institutionnel du 20/01/2027 : déroulé (témoignages, annonces), campagne d'invitation J-7 / J-1, deck et EDL (Drive: CN27 - ODJ et prise de note, 2026-12-10).
 
 ## Questions ouvertes
+- Briefing Tiana du 10/12 : liste des pays européens différente entre paragraphe FR (avec l'Espagne, sans Autriche, Portugal, Suisse) et EN : laquelle est à jour ?
 - Montant signé de la Ukraine House (proposition 20 k€, pavillon remisé à 17 k€ le 21/09) : à confirmer.
 - Honoraires et contrat MA CN27 : réengagement signé ? retainer accepté ?
 - Montant final signé de la Taiwan House (40 k€ + 10-20 k€ ?) ; facturation via MA ?

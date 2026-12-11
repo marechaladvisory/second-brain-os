@@ -3,8 +3,8 @@ title: Offre Affaires publiques MA
 type: project
 status: draft
 created: 2026-11-18
-updated: 2026-11-13
-review_by: 2026-12-13
+updated: 2026-12-11
+review_by: 2027-01-10
 importance: 4
 supersedes: ""
 superseded_by: ""
@@ -44,7 +44,7 @@ summary: Offre propre d'affaires publiques que MA structure depuis juin 2026 (so
 - Commentaires GM : ajouter le programme Ukraine, Moldavie, Arménie (Armand) ; Sommet de la Francophonie à Phnom Penh (novembre 2026) « a mettre dans l'agenda. et préparer un mail à OIF » ([[oif]]) (Drive: Fiche Expertise France, 2026-09-10).
 
 ## Argent
-- Aucun prix fixé (2026-11-13). Références et pistes chiffrées (closed-door meetings à 10 k€ pour 5 startups, abonnement ambassades) : voir [[offer]].
+- Aucun prix fixé (2026-12-10 ; piste non validée du 10/12 sous Questions ouvertes). Références et pistes chiffrées (closed-door meetings à 10 k€ pour 5 startups, abonnement ambassades) : voir [[offer]].
 
 ## Équipe et contacts
 - [[me]] : conception, relations institutionnelles.
@@ -72,6 +72,7 @@ summary: Offre propre d'affaires publiques que MA structure depuis juin 2026 (so
 - Prix des paliers ; Vaultys a-t-il reçu une proposition ?
 - « Maxime » de la piste « accélérateur Expertise France industries créatives » : identité non établie.
 - Suite du mail à l'OIF pour le Sommet de la Francophonie.
+- **Brouillon du 10/12/2026 (hypothèse, prix marqué « IA », non validé)** : MA positionné comme « Startup Cross-Border GTM & Market-Access Partner », modèle « high-trust, light-execution » (face à l'outbound automatisé, la légitimité institutionnelle et la confiance des dirigeants ne se répliquent pas). La startup fait 100 % de la préparation (decks, pitch) ; MA fait les intros chaudes, valide les supports, conseille (GTM, événements) et assiste aux calls commerciaux. Learning expeditions : Station F, Maison de l'IA, Leonard (Vinci). Prix envisagé : retainer de 5 000 à 8 000 €/mois (3 à 6 mois minimum) + 10 à 15 % de commission sur les contrats et POC payants de l'année 1, sans equity. Anti-contournement : présence aux calls, comptes rendus via Granola, clause de suite de 24 mois. Risques : usure du carnet d'adresses (plafonner à 4-6 clients actifs) et churn après 3-6 mois (pipelines récurrents avec des accélérateurs) (Drive: MA - Structuration Offre Affaires Publiques, 2026-12-10). Écart avec les hypothèses Open Doors du 04-05/11 (retainer 4 k€/mois, variable 2-3 %, le % « fait peur aux startups ») : quelle grille retenir ? Voir [[offre-open-doors-startups]].
 
 ## Documents Drive
 - MA - Structuration Offre Affaires Publiques (123Xu4WGTc7WXGsmXicPHZNgOdnnVnhJJaIWXN8bWfD0)

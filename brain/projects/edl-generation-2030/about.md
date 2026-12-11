@@ -3,8 +3,8 @@ title: EDL Génération 2030
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-07
-review_by: 2027-01-06
+updated: 2026-12-11
+review_by: 2027-01-10
 importance: 5
 supersedes: ""
 superseded_by: ""
@@ -103,7 +103,7 @@ Mécènes existants cités dans l'argumentaire : [[francis-bacon-mb-art-foundati
 - Revenu MA dépendant de la commission et d'un retainer non garanti en 2027.
 
 ## Prochaines étapes
-- Finaliser et envoyer, au 07/12 toujours en brouillon : le mail post-inauguration (FR vouvoiement retravaillé : présence d'une personne du ministère et de membres du CA, public de directeurs et conservateurs de musées et de journalistes ; EN « à décliner quand validé ») (Drive: FEDL - Inauguration amphi Louise Bourgeois - Mail d'invitation, 2026-12-07) ; la réponse à Elizabeth Smith ([[helen-frankenthaler-foundation]]), complétée d'une phrase encore en français (« après discussion avec les membres du conseil, tout le monde est enthousiaste à l'idée d'écrire un chapitre avec votre fondation ») ; le mail de fin de mission à [[sue-devine]] (Drive: EDL - Mails, 2026-12-07). Envois non vérifiables sans Gmail.
+- Finaliser et envoyer, au 07/12 toujours en brouillon : le mail post-inauguration, finalisé le 10/12 en FR vouvoiement, FR tutoiement et EN (amphithéâtre comble : directeurs et conservateurs de musées, personnalités culturelles, journalistes, élèves ; donation de Majid Boustany dont un bronze de Rodin et trois photographies de Louise Bourgeois par Jean-François Jaussaud ; article du Figaro joint en FR ; la mention du ministère a disparu) (Drive: FEDL - Inauguration amphi Louise Bourgeois - Mail d'invitation, 2026-12-10), à adresser à environ 29 des 37 contacts de la liste d'invitations (colonne « Envoi mail post-inauguration » ; statut et date d'envoi encore vides au 10/12, nouveaux contacts dont Parrot, Fonds de dotation Agnès b., The Conalghi Foundation, L'Oréal, Terra Foundation, Bank of America) (Drive: Inauguration amphitéâtre Louise Bourgeois - Liste invitations, 2026-12-10) ; la réponse à Elizabeth Smith ([[helen-frankenthaler-foundation]]), complétée d'une phrase encore en français (« après discussion avec les membres du conseil, tout le monde est enthousiaste à l'idée d'écrire un chapitre avec votre fondation ») ; le mail de fin de mission à [[sue-devine]] (Drive: EDL - Mails, 2026-12-07). Envois non vérifiables sans Gmail.
 - Rédiger et remettre le livre blanc / bilan 2 ans (GM, nov.-déc. 2026).
 - Finaliser le deck du COMEX FEDL de novembre 2026 (brouillon de script du 19/11, date du COMEX non précisée) : édito bilan « non polémique, valorisant » de l'action MA ; deux missions complémentaires (structuration du fonds ; ouverture et accélération USA) ; montée en puissance du community engagement ; campagne de lettres ciblées = vivier de 20 prospects très qualifiés et base de 400 ; axes de recommandation pour les années à venir ; remerciements à Claire Barbillon, Sandrine, Sandie et Camille (Drive: FEDL - COMEX Nov - Script pour deck, 2026-11-19).
 - Négocier la reconduction du retainer 2027 (GM, décembre 2026).

@@ -1507,3 +1507,99 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - open_loops: Obtenir les arbitrages de Ludovic sur EYESIGHT - MAJE (24 h), Producing Love (défilés, normalement refusés) et Paprika Films (tournage), et ses retours sur les 6 demandes en attente
 - verbatim: 
 - result: projects/fondation-cartier-privatisations/about.md
+
+## q-20261211-062033 | integrated
+- date: 2026-12-11
+- source: drive
+- session: drive:1vg9_xLMOsqxVE-yX_MXGZJPdcbGDKZj8bneZbNG6CrM@2026-12-10T10:15:27.465Z
+- certainty: fact
+- entities: mission-waves-of-change
+- facts: RETEX recrutement WoC complété le 10/12 : formations ciblées ramenées à 4 (Sciences Po Paris Climate School, Sciences Po PSIA, EDHEC MSc Entrepreneurship & Innovation, ESCP MSc Sustainability Entrepreneurship and Innovation ; ESSEC n'y figure plus), avec un contact relations entreprises ou carrières identifié pour chacune (Drive: WoC - Recrutement - RETEX, 2026-12-10); Mail type aux écoles complété : présentation de WoC (association d'intérêt général depuis 2019, 7 thématiques, forum annuel à Biarritz, Coastal Cities Impact Facility, Tideline Startup Program), stage de 6 mois (césure ou fin d'études), début mars 2027 ou dès que possible, hybride au Philanthro-Lab (Paris 5e) ou télétravail complet, gratification légale et perspectives post-stage ; candidatures à l'adresse WoC de GM (Drive: WoC - Recrutement - RETEX, 2026-12-10)
+- decisions: 
+- open_loops: Envoyer le mail type aux 4 formations à partir de janvier (diffusion JobTeaser locale)
+- verbatim: 
+- result: projects/mission-waves-of-change/about.md
+
+## q-20261211-062034 | integrated
+- date: 2026-12-11
+- source: drive
+- session: drive:152TYJVFksb8GxaZ4P0g9O8KtkXTzECJEYnAyElvwcjE@2026-12-10T10:29:28.729Z
+- certainty: fact
+- entities: mission-waves-of-change
+- facts: Nouvelle fiche de poste créée le 10/12 : « Stage - Chargé(e) d'Innovation Côtière, Startups & Partenariats Internationaux » (Waves of Change), 3 piliers : 1) innovation côtière et curation de startups (Tideline Startup Program, Coastal Cities Impact Facility, veille économie bleue) ; 2) partenariats, levée de fonds et délégations internationales (stratégie de mécénat/sponsoring, Task Force financements de 4-5 personnes, prospection entreprises, philanthropes et fondations) ; 3) communication B2B, soft power et événementiel (Drive: Stage Chargé(e) d'Innovation Côtière, Startups & Partenariats Internationaux - Waves of Change, 2026-12-10); Modalités : 6 mois, début mars 2027 ou dès que possible, hybride Philanthro-Lab ou télétravail, Forum WoC à Biarritz du 31/05 au 02/06/2027, gratification légale + transport ; process : entretien collectif en visio puis entretien individuel ; profil M1/M2 Sciences Po, école de commerce ou université, type « couteau suisse » (Junior-Entreprise, incubateur type Station F, conseil), français et anglais courant (même source)
+- decisions: 
+- open_loops: Question ouverte « démarrage janvier ou mars 2027 » : la fiche de poste du 10/12 tranche pour mars 2027 / dès que possible
+- verbatim: 
+- result: projects/mission-waves-of-change/about.md
+
+## q-20261211-062035 | integrated
+- date: 2026-12-11
+- source: drive
+- session: drive:123Xu4WGTc7WXGsmXicPHZNgOdnnVnhJJaIWXN8bWfD0@2026-12-10T10:38:50.305Z
+- certainty: hypothesis
+- entities: offre-affaires-publiques; offre-open-doors-startups
+- facts: Brouillon du 10/12 (prix marqué « IA », non validé) : MA positionné comme « Startup Cross-Border GTM & Market-Access Partner », « high-trust, light-execution » ; argument : face à l'outbound automatisé, la légitimité institutionnelle et la confiance des dirigeants ne se répliquent pas (Drive: MA - Structuration Offre Affaires Publiques, 2026-12-10); Répartition : la startup fait 100 % de la préparation (decks, pitch), MA fait les intros chaudes, valide les supports, conseille (GTM, événements à ne pas manquer) et assiste aux calls commerciaux ; learning expeditions : Station F, Maison de l'IA, Leonard (Vinci) (même source); Prix envisagé : retainer de 5 000 à 8 000 €/mois (3 à 6 mois minimum) + 10 à 15 % de commission sur les contrats et POC payants de l'année 1, sans equity ; anti-contournement : présence aux calls, comptes rendus écrits via Granola, clause de suite de 24 mois (même source); Risques : usure du carnet d'adresses → plafonner à 4-6 clients actifs ; churn après 3-6 mois → pipelines récurrents avec des accélérateurs (même source)
+- decisions: 
+- open_loops: Prix AP du 10/12 (5-8 k€/mois + 10-15 % de commission) contre hypothèses Open Doors du 04-05/11 (retainer 4 k€/mois, variable 2-3 %, % jugé repoussant pour les startups) : quelle grille retenir ?
+- verbatim: 
+- result: projects/offre-affaires-publiques/about.md; projects/offre-open-doors-startups/about.md
+
+## q-20261211-062048 | integrated
+- date: 2026-12-11
+- source: drive
+- session: drive:1qJjdNbYXckCABX49hfUsHjPpeYlofypOM05D36B1dSY@2026-12-10T16:24:17.797Z
+- certainty: fact
+- entities: changenow-cn27; eic; stephane-ouaki; um6p
+- facts: ODJ CN27 en tête du document, mis à jour le 10/12 (titre « ODJ 1411 », probablement le point du 14/12 ; présents prévus Charlotte, Ian, GM, AD) : urgent, confirmer les offres Hub 6 m² et 9 m² ; pipe Airtable : Positive Impact Team, arbitrage activations podcast + enregistrement IA, budget 20-30 k€ ; EIC, RDV Stéphane Ouaki le 18/12 ; Ukraine, coordination des présents Team Instit et MA ; MGP, startups partagées pour validation ; Japon, RDV à venir avec Tokyo Metropolitan, GM et Ian proposés ensemble ; Taiwan, proposition d'un package 5 startups en World Expo suite au message d'Oliver (Drive: CN27 - ODJ et prise de note, 2026-12-10); Kick-off institutionnel du 20/01/2027 : déroulé (témoignages, annonces), campagne d'invitation (J-7, J-1), deck et éléments de langage (même source); CR : préparer le RDV Ouaki (screening, agenda Europe à CN, 3 slides, mémo EIC Accelerate House, chiffres pavillon 50 k€ tout compris et 100 k€ Forum) ; CMA CGM : partager les bullet points avec Ian (même source)
+- decisions: 
+- open_loops: Kick-off institutionnel CN27 du 20/01/2027 : déroulé, campagne d'invitation J-7/J-1, deck et EDL; Taiwan : chiffrer le package 5 startups World Expo pour Oliver Chang
+- verbatim: 
+- result: projects/changenow-cn27/about.md
+
+## q-20261211-062049 | integrated
+- date: 2026-12-11
+- source: drive
+- session: drive:13MPkKt_6jkBxMr3ZetrhSrd-KMrGDpZns7wW3OBCvbU@2026-12-10T14:54:51.402Z
+- certainty: hypothesis
+- entities: choiseul-cotonou-2027; cassandre-terninck; florian-woisel
+- facts: Simulateur par lot mis à jour le 10/12 (hypothèse de travail) : lot 3 CTO 15 j au total (1 j P1 + 11 j P2 affichés), 625 €/j de coût, 750 € HT/j facturés = 11 250 € HT ; lot 4 protocole Cassandre Terninck remonté à 40 VIP++ (2 jours en amont, 2 jours de voyage), 15 j au total (0 + 12 affichés), 690 €/j de coût, 800 € HT/j facturés = 12 000 € HT ; total facturé 87 000 € HT, coûts 80 945 €, marge 6 055 € (7,0 %) (Drive: Chiffrage Bénin, 2026-12-10)
+- decisions: 
+- open_loops: Chiffrage Bénin : totaux de jours incohérents dans le simulateur du 10/12 (CTO 1+11 = 12 j mais total 15 ; protocole 0+12 = 12 j mais total 15) ; protocole repassé de 30 à 40 VIP : à confirmer avant la contre-proposition
+- verbatim: 
+- result: projects/choiseul-cotonou-2027/about.md
+
+## q-20261211-062050 | integrated
+- date: 2026-12-11
+- source: drive
+- session: drive:1f7w0VuVERz0oKaqvdu8Mn_dq6SBxts1pirTCCPhKYkM@2026-12-10T14:54:50.249Z
+- certainty: fact
+- entities: changenow-cn27
+- facts: Briefing Tiana mis à jour le 10/12 : paragraphes-types régionaux ajoutés en FR et EN (Europe FR : échanges engagés avec Allemagne, Belgique, Espagne, Italie, Pays-Bas, Suède, alors que la version EN cite Autriche, Belgique, Allemagne, Italie, Pays-Bas, Portugal, Suède, Suisse ; Afrique : Africa for Change 2026 soutenu par Orange Africa, plus de 15 délégations nationales ; Asie-Pacifique : Chine, Hong Kong, Inde, Japon, Pacific Tech, Thaïlande, Taïwan ; écosystèmes français : tremplin et attractivité pour les acteurs publics français) (Drive: CN27 - Mail pour Tiana + calendly, 2026-12-10)
+- decisions: 
+- open_loops: Briefing Tiana : le mot de passe du compte ChangeNOW y est toujours en clair au 10/12 (à retirer et changer, GM); Aligner les listes de pays européens entre paragraphes FR et EN
+- verbatim: 
+- result: projects/changenow-cn27/about.md
+
+## q-20261211-062056 | integrated
+- date: 2026-12-11
+- source: drive
+- session: drive:1jcBXhu4_OMHoT7QPdrzMDEACMAan5iRTvg1jC2QXyxU@2026-12-10T14:03:23.583Z
+- certainty: fact
+- entities: edl-generation-2030
+- facts: Mail post-inauguration finalisé le 10/12 en trois versions (FR vouvoiement, FR tutoiement, EN) : amphithéâtre comble rassemblant directeurs et conservateurs de musées, personnalités culturelles, journalistes et élèves ; donation de Majid Boustany dont un bronze d'Auguste Rodin et trois photographies de Louise Bourgeois par Jean-François Jaussaud ; article du Figaro joint (versions FR) ; la mention d'une personne du ministère a disparu (Drive: FEDL - Inauguration amphi Louise Bourgeois - Mail d'invitation, 2026-12-10)
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: projects/edl-generation-2030/about.md
+
+## q-20261211-062057 | integrated
+- date: 2026-12-11
+- source: drive
+- session: drive:134AEslKbR_5jcRbxh2FuYmpHs9wW651FbhGCnKHUdgo@2026-12-10T16:58:58.838Z
+- certainty: fact
+- entities: edl-generation-2030
+- facts: Liste d'invitations de l'inauguration mise à jour le 10/12 : 37 contacts (tags « Campagne grands donateurs » et « Prospects »), une colonne « Envoi mail post-inauguration » marque environ 29 destinataires ; colonnes statut et date d'envoi vides au 10/12, donc mail non envoyé ; nouveaux contacts sur la liste : Parrot (Henri Seydoux), Fonds de dotation Agnès b. (William Massey), The Conalghi Foundation, L'Oréal (Delphine Urbach), Terra Foundation et Bank of America (Drive: Inauguration amphitéâtre Louise Bourgeois - Liste invitations, 2026-12-10)
+- decisions: 
+- open_loops: FEDL : envoyer le mail post-inauguration aux ~29 destinataires marqués et remplir statut et date d'envoi dans la liste
+- verbatim: 
+- result: projects/edl-generation-2030/about.md

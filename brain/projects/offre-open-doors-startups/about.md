@@ -3,8 +3,8 @@ title: Offre startups « Open Doors »
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-11-13
-review_by: 2026-12-13
+updated: 2026-12-11
+review_by: 2027-01-10
 importance: 4
 supersedes: ""
 superseded_by: ""
@@ -82,6 +82,7 @@ summary: Nouvelle offre MA en conception (brainstorm 4-5 nov. 2026) pour ouvrir 
 - FireTracking : remplir et signer le contrat AA, choisir les cibles.
 
 ## Questions ouvertes
+- Brouillon AP du 10/12/2026 (hypothèse) : retainer 5-8 k€/mois + 10-15 % de commission année 1, contre 4 k€/mois et 2-3 % ici ; détail dans [[offre-affaires-publiques]] (Drive: MA - Structuration Offre Affaires Publiques, 2026-12-10).
 - Pilote FireTracking à la commission seule alors que l'offre retient le retainer : modèle transitoire ou exception ?
 - Contrat AA au nom de MA ou de GM ? Signé ? Candidature Davos 2027 déposée (deadline 30/09/2026) ?
 - Contenu de l'échange avec Paolo : le doc « Insight - EIC Paolo » est vide.

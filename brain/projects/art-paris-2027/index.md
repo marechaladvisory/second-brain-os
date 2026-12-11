@@ -1,4 +1,4 @@
-# projects/art-paris-2027/ index (generated 2026-12-10, 1 notes)
+# projects/art-paris-2027/ index (generated 2026-12-11, 1 notes)
 
 ## active
 - [[art-paris-2027]] (updated 2026-12-10, imp 5): MA cherche des sponsors pour Art Paris 2027 (Grand Palais, 1-4 avril 2027) avec Guillaume Robic, payée uniquement à la commission ; offre refondue (30 k€ à 150 k€), 67 lettres envoyées le 05/11/2026 ; aucun partenaire signé au 2026-11-30 ; pistes chaudes Renault (deck envoyé le 26/11 pour sa réunion de direction du 27/11, retour attendu, choix de l'espace en cours, visio de suivi le 10/12 à 15h30, rencontre physique chez Art Paris le 14/12 à 10h) et UGGC (budget 2027 décidé sous 2-3 semaines, deck à faire valider) ; offre du 07/12 : Global Partner 100-150 k€, Promesses 30-100 k€ (conférence Prix Promesses au niveau fondateur) ; demandes entrantes BYD, DS, Hiscox ; Škoda approché le 09/12 (rencontré au PEF) ; refus d'August Debouzy et de Matmut.
