@@ -1603,3 +1603,39 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - open_loops: FEDL : envoyer le mail post-inauguration aux ~29 destinataires marqués et remplir statut et date d'envoi dans la liste
 - verbatim: 
 - result: projects/edl-generation-2030/about.md
+
+## q-20261212-061930 | integrated
+- date: 2026-12-12
+- source: drive
+- session: drive:1rux_2J8U6TAaUGsdVIbXh6KLDGVjAH0go0T2x1hgI7k@2026-12-11T10:44:47.146Z
+- certainty: fact
+- entities: changenow-cn27
+- facts: Deck institutionnel CN27 (copie Team Instit) retravaillé le 11/12 : chiffres 2026 (40 000 visiteurs, 140 pays, 1 000 solutions, 1 400 investisseurs, 780 journalistes, 260 bilatérales ; 42 délégations internationales, 3 Houses Pays-Bas, Taïwan, Ukraine ; Dealflow Lounge avec Schneider Electric) ; slide « International delegations in 2027 » = « 40+ Public Actors, Countries, International Organizations » ; Africa for Change 2026 = 11 délégations africaines ; petit-déjeuner des délégations le 27/04/2027 ; best practices EIC (booth + 3 stands de 3 m² en zone Energy), Netherlands House 18 m², Nigeria (Bridge and Value), Berlin, Montréal (Drive: CN27 - Copy deck Team Instit, 2026-12-11)
+- decisions: 
+- open_loops: Incohérences de chiffres à aligner : deck du 11/12 « 40+ » acteurs publics 2027 vs « 60+ délégations » dans le mail Last Mile et 60 acteurs publics dans le deck générique ; Africa for Change 2026 « 11 délégations africaines » (deck) vs « plus de 15 délégations » (mail Tiana) vs 14 (bilan) ; slide « 4 reasons ... 2026 official selection » et « Satisfaction in 2025 » non mises à jour (Drive: CN27 - Copy deck Team Instit, 2026-12-11)
+- verbatim: 
+- result: projects/changenow-cn27/about.md
+
+## q-20261212-061931 | integrated
+- date: 2026-12-12
+- source: drive
+- session: drive:1EQGTcqmVJc_TIWMnEUAVhLHx7m7J1D7COGyfrc34wCM@2026-12-11T14:36:55.253Z
+- certainty: fact
+- entities: art-paris-2027; renault
+- facts: Deck AP27 du 11/12, slide « Devenez Partenaire Officiel Automobile » : apports 10 véhicules avec chauffeurs par jour x 5 jours + 30 000 € d'apport financier ; contreparties : petit-déjeuner 50 pers. (15 000 €, +5 000 € HT le 31/03), 40 Prestige + 40 Daily Preview, communication spécifique pour activer le 53 avenue (à définir) ; options désormais alignées sur les autres offres : espace d'expression 60 m² à 40 000 € HT ou 120 m² à 80 000 € HT (666 € HT/m² au lieu de 770 €), soirée privée 350 pers. à 65 000 € (balcon de l'Horloge + deux rotondes) ; Global Partner premium 150 000 € : soirée privative 350 pers. valorisée 65 000 € (Drive: Deck AP27, 2026-12-11)
+- decisions: 
+- open_loops: CONFLICT clients/renault.md: Art Car / Promenoir Nord ~60 m² à 50 000 € HT (deck Renault du 25-26/11) vs espace d'expression 60 m² à 40 000 € HT dans la slide automobile du Deck AP27 du 11/12 : quel prix présenter à Renault le 14/12 et au COPIL du 17/12 ? ; CONFLICT projects/art-paris-2027/about.md: Global Partner premium « soirée/brunch 150 pers. valorisé 65 000 € » (07/12) vs « soirée privative 350 pers. 65 000 € » (11/12)
+- verbatim: 
+- result: projects/art-paris-2027/about.md; clients/renault.md
+
+## q-20261212-061932 | integrated
+- date: 2026-12-12
+- source: drive
+- session: drive:1f7w0VuVERz0oKaqvdu8Mn_dq6SBxts1pirTCCPhKYkM@2026-12-11T15:16:00.532Z
+- certainty: fact
+- entities: changenow-cn27; tiana
+- facts: Briefing Tiana du 11/12 : ajout d'un « mail de relance jeudi 16 décembre » (FR et EN) : « Avez-vous pu prendre connaissance de mon message précédent ? » + demande d'un échange avant le 24/12, à défaut dès le 05/01/2027 ; mail KAM Last Mile en EN et FR (pack première participation : 3 stands startups à 10 000 € au lieu de 15 000 €, pass délégation inclus ; de 40 à 60+ délégations) (Drive: CN27 - Mail pour Tiana + calendly, 2026-12-11)
+- decisions: 
+- open_loops: Date de la relance : le 16/12/2026 est un mercredi, pas un jeudi (jeudi = 17/12) ; mot de passe du compte ChangeNOW toujours en clair dans le briefing au 11/12 (le retirer et le changer, GM)
+- verbatim: 
+- result: projects/changenow-cn27/about.md

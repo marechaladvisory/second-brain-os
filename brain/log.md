@@ -64,3 +64,7 @@
 ## [2026-12-11] watch | gmail: skipped, Gmail tools absent from the session, cursor not moved (2026-11-23T08:51Z) | touched: none
 ## [2026-12-11] daily | 8 captures, 0 connector items | touched: projects/mission-waves-of-change/about.md, projects/offre-affaires-publiques/about.md, projects/offre-open-doors-startups/about.md, projects/changenow-cn27/about.md, projects/choiseul-cotonou-2027/about.md, projects/edl-generation-2030/about.md, hot.md, notes/inbox.md
 ## [2026-12-11] lint | health 95 -> 95, 0 fixed, 8 for you (veille Gmail arrêtée depuis 438 h, 3 revues échues : Ecolab, JMA, Sébastien Louvet, déplacement des dailies de novembre vers archive/daily/, inbox.md 1 605 lignes, pas de daily note depuis le 2026-12-04 malgré des intégrations les 05, 08, 09, 10 et 11/12, incohérences à trancher : jours CTO/protocole Choiseul et budget GOA) | touched: log.md
+## [2026-12-12] watch | drive: 4 listed, 0 excluded, 4 read (3 entries queued, 1 nothing new : Art Paris 2027 - Mails), 0 skipped | touched: notes/inbox.md, notes/sync-state.md
+## [2026-12-12] watch | gmail: skipped, Gmail tools absent from the session, cursor not moved (2026-11-23T08:51Z) | touched: none
+## [2026-12-12] daily | 3 captures (veille Drive, 3 intégrées), 0 connector items (Gmail sauté : outils absents, curseur inchangé au 2026-11-23T08:51Z) | touched: projects/art-paris-2027/about.md, clients/renault.md, projects/changenow-cn27/about.md, hot.md, notes/inbox.md
+## [2026-12-12] queued | gmail : rattrapage depuis le 2026-11-23T08:51Z dès que le connecteur est disponible

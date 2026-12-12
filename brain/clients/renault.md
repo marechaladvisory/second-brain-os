@@ -3,8 +3,8 @@ title: Renault
 type: entity
 status: active
 created: 2026-11-20
-updated: 2026-12-07
-review_by: 2027-06-05
+updated: 2026-12-12
+review_by: 2027-06-10
 importance: 4
 supersedes: ""
 superseded_by: ""
@@ -34,6 +34,7 @@ Détail et contraintes dans [[art-paris-2027]] (pipeline au 2026-11-18 et au 202
 - 2026-11-25 : deck final « Partenaire Officiel Automobile » = flotte 10 véhicules par jour × 5 jours + 30 000 € cash ; option Art Car (zone Nord ou Sud) ou Promenoir Nord ~60 m² à 50 000 € HT ; petit-déjeuner 50 pers., 40 + 40 invitations, activation du 53 Champs-Élysées à définir (Drive: Deck AP27 x Renault, 2026-11-25). Package unique, conforme à la préférence de GM ; le brouillon d'envoi joint le plan du Promenoir Nord et laisse la valorisation « à confirmer par Renault » (Drive: Art Paris 2027 - Mails, 2026-11-25).
 
 - 2026-11-26 : version finale du deck (ajout du petit-déjeuner le jour du vernissage à +5 000 € HT ; plus de logo sur l'affichage ni sur la bâche du Grand Palais) et mail d'envoi réécrit : Art Car autorisée dans la zone d'exposition de la nef, Promenoir Nord pour toute autre activation, formats RP petit-déjeuner / brunch / soirée (Drive: Deck AP27 x Renault, 2026-11-26 ; Art Paris 2027 - Mails, 2026-11-26).
+- 2026-12-11 : la slide « Partenaire Officiel Automobile » du Deck AP27 générique garde flotte 10 × 5 jours + 30 000 € et remplace l'option Art Car / Promenoir Nord (~60 m², 50 000 € HT) par les options communes : espace d'expression 60 m² à 40 000 € HT ou 120 m² à 80 000 € HT, soirée privée 350 pers. à 65 000 € (Drive: Deck AP27, 2026-12-11). Pas encore repris dans un deck adressé à Renault.
 
 ## Contacts
 - Naomi Nascimento (Partnerships Manager, Renault Global Marketing), Stéphane Barbat (Partnerships & Brand Image Director, Renault Global Marketing), Annejela Royoux (partenariats), Jean-Pierre Diernaz (destinataire de la lettre) (Gmail: Art Paris Avril 2027, 2026-11-20 ; Art Paris Avril 2027 - Lettre…, 2026-11-06).
@@ -48,6 +49,7 @@ Détail et contraintes dans [[art-paris-2027]] (pipeline au 2026-11-18 et au 202
 - 2026-12-07, mail « next steps » finalisé (envoi non vérifié, Gmail absent) : **visio de suivi le jeudi 10/12 à 15h30** ; **rencontre physique le lundi 14/12/2026 à 10h dans les locaux d'Art Paris** avec Guillaume Piens (commissaire général) et Audrey Keïta (directrice communication) ; GM en déplacement cette semaine-là, donc Guillaume Robic et Léonie ; dashboard ROI / KPIs désormais « à co-construire ensemble » ; valorisation de la flotte en cours de chiffrage par Renault (Drive: Art Paris 2027 - Mails, 2026-12-07).
 
 ## Questions ouvertes
+- Prix de l'option espace à présenter à Renault (rencontre du 14/12, COPIL du 17/12) : 40 000 € HT pour 60 m² (Deck AP27, 11/12) ou 50 000 € HT (deck Renault, 25-26/11) ? (Drive: Deck AP27, 2026-12-11).
 
 ## History
 - Jusqu'au 2026-12-07 : dates de la rencontre physique non fixées (semaine du 14/12 ou du 17/12 selon les sources du 01/12, laissées en blanc le 03/12) ; fixées au lundi 14/12 à 10h chez Art Paris (Drive: Art Paris 2027 - Mails, 2026-12-07).
