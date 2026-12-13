@@ -68,3 +68,4 @@
 ## [2026-12-12] watch | gmail: skipped, Gmail tools absent from the session, cursor not moved (2026-11-23T08:51Z) | touched: none
 ## [2026-12-12] daily | 3 captures (veille Drive, 3 intégrées), 0 connector items (Gmail sauté : outils absents, curseur inchangé au 2026-11-23T08:51Z) | touched: projects/art-paris-2027/about.md, clients/renault.md, projects/changenow-cn27/about.md, hot.md, notes/inbox.md
 ## [2026-12-12] queued | gmail : rattrapage depuis le 2026-11-23T08:51Z dès que le connecteur est disponible
+## [2026-12-13] daily | nothing new (Drive : 0 fichier modifié depuis le 11/12 15:16 UTC ; Gmail sauté, outils absents, curseur 2026-11-23 inchangé) | touched: notes/sync-state.md
