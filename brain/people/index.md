@@ -1,7 +1,8 @@
-# people/ index (generated 2026-12-12, 66 notes)
+# people/ index (generated 2026-12-15, 66 notes)
 
 ## active
-- [[bassem-badr]] (updated 2026-12-09, imp 4): Ministre plénipotentiaire, chef de la Mission commerciale et économique de l'Ambassade d'Égypte à Paris ; interlocuteur clé de MA sur l'Egypt House CN27 (60 k€) et le PEF 2026 ; vouvoyé.
+- [[bassem-badr]] (updated 2026-12-15, imp 4): Ministre plénipotentiaire, chef de la Mission commerciale et économique de l'Ambassade d'Égypte à Paris ; interlocuteur clé de MA sur l'Egypt House CN27 (60 k€) et le PEF 2026 ; vouvoyé.
+- [[yannick-gaudin]] (updated 2026-12-15, imp 2): Project Manager à Expertise France (politiques économiques pour le développement durable), contact de GM pour approcher le pôle Culture & Patrimoine avec l'offre industries culturelles et créatives.
 - [[cassandre-terninck]] (updated 2026-12-03, imp 2): Cheffe du protocole pressentie (add-on) sur le sommet Ecobank PAES 2027 de Choiseul ; ex-VivaTech ; 12 jours vendus 1 000 €/j dans le business model MA du 01/12/2026.
 - [[florian-woisel]] (updated 2026-12-03, imp 2): CTO freelance pressenti (add-on) sur le sommet Ecobank PAES 2027 de Choiseul ; auteur du cadrage du lot CTO du 30/11/2026 (3 packages de ~11,5 à ~20 jours, à distance).
 - [[majid-boustany]] (updated 2026-12-03, imp 3): Fondateur de la Francis Bacon MB Art Foundation, grand mécène de l'École du Louvre (bibliothèque, amphithéâtre qui porte son nom) et membre du CA du FEDL.
@@ -50,7 +51,6 @@
 - [[rich-yu-chu-chen]] (updated 2026-10-14, imp 3): CEO d'Impact Hub Taipei ; signataire du MoU avec ChangeNOW du 08/09/2026 (Taiwan House, offre 40 k€) et signataire prévu du MoU avec Waves of Change.
 - [[runa-khan]] (updated 2026-10-14, imp 3): Fondatrice de l'ONG Friendship (Bangladesh, 2002) ; prospect de MA pour la conférence « Bridge International Climate Finance Days » de mars 2027 (scope of work rédigé, budget non arrêté).
 - [[julien-lecetre]] (updated 2026-09-23, imp 3): Direction générale d'Art Paris (avec Valentine Lecêtre) ; signe les contrats, dont celui de MA pour AP27, et cosigne les lettres.
-- [[yannick-gaudin]] (updated 2026-09-21, imp 2): Project Manager à Expertise France (politiques économiques pour le développement durable), contact de GM pour approcher le pôle Culture & Patrimoine avec l'offre industries culturelles et créatives.
 - [[alexandre-bochu]] (updated 2026-08-04, imp 2): Associé en droit fiscal chez Gide Loyrette Nouel, contact de GM pour la piste conseil en philanthropie (Fonds Gide Pro Bono) ; déjeuner et premier mail à l'été 2026.
 - [[kimiko-imai]] (updated 2026-07-31, imp 3): CEO de SINEORA (open innovation franco-japonaise, Paris/Osaka) ; a modéré le closed-door meeting Asie de la DTW 2026 et apporte JETRO / NEDO, contre pass et visibilité ChangeNOW.
 - [[pascal-lorot]] (updated 2026-07-29, imp 3): Chairman (président) du Groupe Choiseul ; contact de haut niveau, pas d'échange direct documenté avec MA.

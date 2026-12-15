@@ -1640,7 +1640,7 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - verbatim: 
 - result: projects/changenow-cn27/about.md
 
-## q-20261215-061919 | new
+## q-20261215-061919 | integrated
 - date: 2026-12-15
 - source: drive
 - session: drive:1SpwIVMIZy8_P9Fdo41ekFsmzDZgon03d655c7iY9VJU@2026-12-14T10:29:35.897Z
@@ -1650,9 +1650,9 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: Compléter les 3 références « XX » et la section approche ICC, puis envoyer le mail à Yannick Gaudin
 - verbatim: 
-- result: 
+- result: clients/expertise-france.md, people/yannick-gaudin.md
 
-## q-20261215-061920 | new
+## q-20261215-061920 | integrated
 - date: 2026-12-15
 - source: drive
 - session: drive:1Xo6Mb14aNJ4fn7wVYeGIap45cOHAYVH-2U8BxtQYhlM@2026-12-14T10:33:03.669Z
@@ -1662,9 +1662,9 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: Fiche : enrichir la cartographie des contacts au-delà de Yannick Gaudin
 - verbatim: 
-- result: 
+- result: clients/expertise-france.md
 
-## q-20261215-061938 | new
+## q-20261215-061938 | integrated
 - date: 2026-12-15
 - source: drive
 - session: drive:1qJjdNbYXckCABX49hfUsHjPpeYlofypOM05D36B1dSY@2026-12-14T10:52:41.491Z
@@ -1674,9 +1674,9 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: CONFLICT changenow-cn27: grille pavillons 12/18/24 m² à 25/40/50 k€ (décision du 27/05/2026) vs CR du 14/12 9/16/20 m² à 18/31/38 k€ : nouvelle grille ou offres Hub ? à confirmer; Taïwan : envoyer à Oliver Chang la proposition package 5 startups (5 k€/startup + 15 k€ side event)
 - verbatim: 
-- result: 
+- result: projects/changenow-cn27/about.md
 
-## q-20261215-062002 | new
+## q-20261215-062002 | integrated
 - date: 2026-12-15
 - source: drive
 - session: drive:1e6zbdOX3yOOK5763yohFSZcMXhtHCBYQT0Rt5LOIQT0@2026-12-14T17:09:43.372Z
@@ -1686,9 +1686,9 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: Les Petites Pierres : décider en interne de déposer une campagne logement étudiant (plafond 15 000 €); Mettre à jour le deck EDL (alumni célèbres, 32 spécialités, podcast Les Échos)
 - verbatim: 
-- result: 
+- result: projects/edl-generation-2030/about.md
 
-## q-20261215-062033 | new
+## q-20261215-062033 | integrated
 - date: 2026-12-15
 - source: drive
 - session: drive:1b6I6SHFjOnoY0m22USLLDxGNRrs_fxYTUUZDDpOIC58@2026-12-14T17:12:15.274Z
@@ -1698,9 +1698,9 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: CONFLICT renault: COPIL Renault go/no-go le 17/12 (réunion du 01/12) vs présentation à la direction le 18/12 (point du 14/12); CONFLICT art-paris-2027: Art Car sous la nef 60 m² ≈ 50 000 € en add-on / option espace 40-50 k€ (decks) vs zone de 30 m² sous le balcon Nord à 23 000 € (14/12); Envoyer à Renault la meilleure proposition avant le 18/12 ; lettre d'engagement visée le 20 ou 21/12; GR : partager la sélection des 13 galeries australiennes
 - verbatim: 
-- result: 
+- result: clients/renault.md, projects/art-paris-2027/about.md
 
-## q-20261215-062042 | new
+## q-20261215-062042 | integrated
 - date: 2026-12-15
 - source: drive
 - session: drive:1EQGTcqmVJc_TIWMnEUAVhLHx7m7J1D7COGyfrc34wCM@2026-12-14T18:53:29.615Z
@@ -1710,9 +1710,9 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: Renault : arbitrer entre la version 30 000 € + options et la version 60 000 € + Art Car 30 m² avant la présentation à la direction Renault du 18/12 ; le point du 14/12 chiffre la zone Art Car de 30 m² à 23 000 €
 - verbatim: 
-- result: 
+- result: clients/renault.md, projects/art-paris-2027/about.md
 
-## q-20261215-062056 | new
+## q-20261215-062056 | integrated
 - date: 2026-12-15
 - source: drive
 - session: drive:1nQ3RtxWO-sx_17_0ij8uWTAssqzo7yPcd81GZDUD4DU@2026-12-14T21:39:28.256Z
@@ -1722,9 +1722,9 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: PEF : finaliser le reporting MA et caler le retour d'expérience avec Vincent Ducrey (21/12 ou après le 10/01/2027); Date du déplacement à Doha à clarifier (« 4 décembre » écrit le 14/12)
 - verbatim: 
-- result: 
+- result: projects/paris-economic-forum-2026/about.md, people/bassem-badr.md
 
-## q-20261215-062107 | new
+## q-20261215-062107 | integrated
 - date: 2026-12-15
 - source: drive
 - session: drive:130oMA3Gkg5y0vQr_4BfCWBywUbMjPYQVUlx-GUYMVn8@2026-12-14T21:52:33.350Z
@@ -1734,9 +1734,9 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: UGGC : caler un point avant le 24/12 ou début janvier 2027 (budget UGGC attendu mi-décembre)
 - verbatim: 
-- result: 
+- result: projects/art-paris-2027/about.md
 
-## q-20261215-062119 | new
+## q-20261215-062119 | integrated
 - date: 2026-12-15
 - source: drive
 - session: drive:13ft-NBCJW9n3qSANInRS02SES0k8957TZvSM8cpitwM@2026-12-14T21:54:42.595Z
@@ -1746,4 +1746,4 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: EDL : la fin de mission MA est rédigée (mail du 14/12) sans décision écrite ni livre blanc dans les notes : confirmer la fin de mission ou la reconduction 2027 et l'envoi du mail; Envoyer le mail post-inauguration à Dentressangle
 - verbatim: 
-- result: 
+- result: projects/edl-generation-2030/about.md

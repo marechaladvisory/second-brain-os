@@ -72,3 +72,5 @@
 ## [2026-12-14] daily | nothing new (Drive : 0 fichier modifié depuis le 11/12 15:16 UTC ; Gmail sauté, outils absents, curseur 2026-11-23 inchangé) | touched: notes/sync-state.md
 ## [2026-12-15] watch | drive: 9 listed, 0 excluded, 9 read, 9 entries queued, 0 skipped | touched: notes/inbox.md, notes/sync-state.md
 ## [2026-12-15] watch | gmail: skipped, Gmail tools absent from the session, cursor not moved (2026-11-23T08:51Z) | touched: none
+## [2026-12-15] daily | 9 captures (veille Drive, 9 intégrées), 0 connector items (Gmail sauté : outils absents, curseur inchangé au 2026-11-23T08:51Z) | touched: clients/renault.md, projects/art-paris-2027/about.md, clients/uggc.md, projects/changenow-cn27/about.md, projects/edl-generation-2030/about.md, projects/paris-economic-forum-2026/about.md, people/bassem-badr.md, clients/expertise-france.md, people/yannick-gaudin.md, notes/daily/2026-12-15.md, hot.md, notes/inbox.md
+## [2026-12-15] queued | gmail : rattrapage depuis le 2026-11-23T08:51Z dès que le connecteur est disponible

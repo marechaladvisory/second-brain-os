@@ -3,7 +3,7 @@ title: Bassem Badr
 type: entity
 status: active
 created: 2026-11-18
-updated: 2026-12-09
+updated: 2026-12-15
 review_by: 2027-06-07
 importance: 4
 supersedes: ""
@@ -23,6 +23,7 @@ summary: Ministre plénipotentiaire, chef de la Mission commerciale et économiq
 - RDV 04/06/2026 (Bassem, GM, AD) : 15 solutions égyptiennes pour Africa for Change (Drive: ma-core).
 - PEF : RDV à l'ambassade le 07/10/2026, retour positif le 15/10 ; package envisagé de 5 k€ par entreprise (Drive: PEF - ODJ et compte rendu).
 - MA veut diversifier ses contacts égyptiens « au-delà de Bassem » (Drive: MA - REX Vivatech 2026, 2026-07).
+- 2026-12-14 : brouillon complété : GM le remercie d'avoir organisé un premier rendez-vous avec Expolink le lundi 28/12/2026 au Caire (Drive: PEF - Messages et mails types, 2026-12-14).
 - 2026-12-08 : remerciement de GM pour la coordination de la délégation égyptienne au [[paris-economic-forum-2026]] ; GM propose un point avant son déplacement au Caire (rendez-vous visés les 28 et 29/12/2026) (Drive: PEF - Messages et mails types, 2026-12-08).
 
 ## Projets liés

@@ -3,8 +3,8 @@ title: EDL Génération 2030
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-11
-review_by: 2027-01-10
+updated: 2026-12-15
+review_by: 2027-01-14
 importance: 5
 supersedes: ""
 superseded_by: ""
@@ -16,6 +16,8 @@ summary: Levée de fonds de MA pour le Fonds de dotation de l'École du Louvre d
 
 ## Statut
 Actif au 2026-11-12 : pipeline mené par Helen Frankenthaler Foundation (200 000 €) et Dentressangle ; bilan de septembre 2026 = « montant des dons validés (0 €) » issus de la prospection MA ; reconduction 2027 à sécuriser en décembre 2026 (Drive: FEDL - Bilan Septembre 2026, 2026-09-07 ; EDL - Fiche projet, 2026-07-21).
+- Au 2026-12-14 (brouillon, envoi non vérifié) : « Mail fin de mission » à Claire, Sandrine, Sandie et Camille : la mission de GM « arrive à son terme » ; remise de la grille Airtable des personnes contactées ; 7 prospects qualifiés proposés pour la continuité : Bank of America, Dentressangle, Fondation Cartier pour l'art contemporain, Helen Frankenthaler Foundation, Joan Mitchell Foundation, L'Oréal, Michel Reybier Hospitality (Drive: EDL - Mails, 2026-12-14). Aucune décision de fin de mission écrite ailleurs.
+- CR ajoutés au suivi le 14/12 : Les Petites Pierres (Somfy) : critère mal-logement, objectif plafonné à 15 000 € (7 500 € de dons publics doublés), 90 jours en tout ou rien, 1 projet par an, comité souverain, justificatifs un an après ; Marine conseille d'axer la campagne sur le logement étudiant plutôt que sur Génération 2030 ; si go, déposer page structure + page projet (validation sous 3 jours) puis préparer le comité. Fonds [[axa]] : intérêt pour la prépa au concours de restaurateur, montage tripartite École x AXA x [[villa-albertine]] suggéré par GM, deck à envoyer avec photos Villa Albertine. [[societe-generale]] : slides à enrichir (alumni célèbres : Hedi Slimane, Agnès b., Agnès Varda ; infographie des 32 spécialités ; podcast La Story des Échos sur la campagne Ulule) (Drive: EDL - Suivi, 2026-12-14).
 
 ## Objectif
 - Client : [[fonds-ecole-du-louvre]] (présidente [[claire-barbillon]]). Mission démarrée en octobre 2024 (Drive: Posture et cadrage, 2026-07-15).
@@ -108,7 +110,8 @@ Mécènes existants cités dans l'argumentaire : [[francis-bacon-mb-art-foundati
 - Finaliser le deck du COMEX FEDL de novembre 2026 (brouillon de script du 19/11, date du COMEX non précisée) : édito bilan « non polémique, valorisant » de l'action MA ; deux missions complémentaires (structuration du fonds ; ouverture et accélération USA) ; montée en puissance du community engagement ; campagne de lettres ciblées = vivier de 20 prospects très qualifiés et base de 400 ; axes de recommandation pour les années à venir ; remerciements à Claire Barbillon, Sandrine, Sandie et Camille (Drive: FEDL - COMEX Nov - Script pour deck, 2026-11-19).
 - Négocier la reconduction du retainer 2027 (GM, décembre 2026).
 - Nouvelle grille de contreparties (pack 60 k€ Maison des élèves) ; note d'orientations mécénat 2027 avec Camille et Sue ; programme de cultivation 2027 (Drive: FEDL - Bilan Septembre 2026).
-- Suivi HFF et Dentressangle ; transmettre les dossiers de Léonie avant son départ.
+- Suivi HFF et Dentressangle ; transmettre les dossiers de Léonie avant son départ. Mail post-inauguration à Marine Drumain Dentressangle et Matthieu Chaigne (directeur communication) rédigé le 14/12 (article du Figaro, partenariat durable à construire), envoi non vérifié (Drive: EDL - Mails, 2026-12-14).
+- Les Petites Pierres : décision interne de déposer ou non une campagne logement étudiant (plafond 15 000 €) (Drive: EDL - Suivi, 2026-12-14).
 
 ## Questions ouvertes
 - Nouveau directeur : le brouillon de mail de fin de mission à Sue (retravaillé le 07/12) propose de « reconnect and align [...] when the new director is appointed » ; quel poste (École du Louvre ou Fonds de dotation), quand, et quel effet sur la fin de mission de MA et le retainer 2027 ? (hypothèse) (Drive: EDL - Mails, 2026-12-07).
@@ -116,7 +119,7 @@ Mécènes existants cités dans l'argumentaire : [[francis-bacon-mb-art-foundati
 - Départ de Claire : 31/12/2025 (note d'onboarding, Drive: Connaissance Louvre, 2026-06-09, périmé), « retraite en décembre » (fiches de juillet 2026) ou mars 2027 (EDL - Suivi, 2026-10-21, le plus récent).
 - Crowdfunding 2025 : 123 635 € au 20 juin, 125 000 € le 23 juin, 680+ donateurs (Drive: Bilan Financement participatif 2025.pdf, 2025-09-29) ; 126 230 € et 640 donateurs (Bilan & Feuille de route, 2025-10-01) ; 131 860 €, 263 %, 725 contributeurs (Fiche posture, 2026-07-02). Aucun chiffre ne remplace les autres.
 - Terminologie de la grille : « Ami » 50-100 k€ (PDF 2026) vs « Cercle des Amis 200-500 k€ » (plaquette v2 de 2025).
-- Fin de la mission MA ? Le brouillon de remerciement à Sue (02/12) dit que la mission de GM « will be coming to an end as well » ; aucune décision écrite ailleurs (reconduction 2027 abandonnée, date de fin, livre blanc ?) (Drive: EDL - Mails, 2026-12-02).
+- Fin de la mission MA ? Le « Mail fin de mission » du 14/12 à l'équipe de l'École l'annonce et transmet 7 prospects ; le brouillon de remerciement à Sue (02/12) dit que la mission de GM « will be coming to an end as well » ; aucune décision écrite ailleurs (reconduction 2027 abandonnée, date de fin, livre blanc ?) (Drive: EDL - Mails, 2026-12-02).
 - Résultats du rendez-vous Dentressangle ; livre blanc remis ou non.
 
 ## History

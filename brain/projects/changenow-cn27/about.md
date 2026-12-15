@@ -3,8 +3,8 @@ title: ChangeNOW 2027 - Délégations internationales et pavillons (CN27)
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-12
-review_by: 2027-01-11
+updated: 2026-12-15
+review_by: 2027-01-14
 importance: 5
 supersedes: ""
 superseded_by: ""
@@ -146,7 +146,7 @@ Montants en € HT ; « juin » = CN27 - Pipeline (2026-06-23), valeur cible CN2
 - IOM : prise de parole d'Amy Pope (DG de l'IOM) à l'ODJ CN27 du 24/11, avec les points JMA et la wishlist startups VITO4Starters + Nigeria (Drive: CN27 - ODJ et prise de note, 2026-11-24).
 - Relancer IOM, Réunion, Pacific Tech après les lettres (AD), avant la deadline mi-décembre ; tenir compte de l'absence de Charlotte du 20/11 au 8/12/2026.
 - Préparer le kick-off institutionnel du 20/01/2027 : déroulé, campagne d'invitation J-7 / J-1, deck et EDL (Drive: CN27 - ODJ et prise de note, 2026-12-10).
-- Taïwan : chiffrer le package 5 startups World Expo pour Oliver Chang (même source).
+- Taïwan : chiffrer le package 5 startups World Expo pour Oliver Chang (même source). CR du 14/12 (non daté, en tête du document) : proposition notée « 5 k€ par startup + 15 k€ side event », à envoyer à [[oliver-chang]] (Drive: CN27 - ODJ et prise de note, 2026-12-14).
 - Obtenir un contrat / des conditions MA CN27 écrits (GM).
 
 - ODJ du 08/12 (titre « ODJ 1811 » recopié, section en tête du document) : urgent, confirmer les nouvelles offres Hub 6 m² et 9 m² (prix, labellisation, dimensions, matériel) ; pipe Airtable revu (« go ! ») ; **[[eic]] : RDV avec [[stephane-ouaki]] confirmé le 18/12/2026** ; Égypte : avancée avec l'ambassade et la CCFE, RDV avec 2 startups sur 4 pour sécuriser le financement ; [[iom]] : RDV avec le siège pour la validation d'un budget ; Inde : échanges avec plusieurs entités ; Nouvelle-Calédonie ([[pacific-tech]]) : stratégie à définir avec La French Tech, relance de Johanito ; propositions en cours : Autriche, Estonie, Italie, Togo ; 5 RDV dans la semaine : Japon, UM6P, MGP, Singapour, Flandres (Drive: CN27 - ODJ et prise de note, 2026-12-08).
@@ -171,6 +171,7 @@ Montants en € HT ; « juin » = CN27 - Pipeline (2026-06-23), valeur cible CN2
 - Issue du RDV EIC du 27/11 : Tier 1 (50 k€) ou Tier 2 (100 k€), nom Energy ou Accelerate ? Les textes du 30/11 disent l'EIC « renouvelé », mais le deck EIC n'a pas bougé et aucun montant n'est écrit (hypothèse) (Drive: CN27 - Mail pour Tiana + calendly, 2026-11-30).
 - Forum AI & Data daté « Tuesday, 26 April 2027 » dans le deck Suisse, alors que le 26/04/2027 est un lundi et la note dit 27/04 : coquille probable (Drive: Switzerland X Geneva AI summit x ChangeNOW April 2027, 2026-11-30).
 - Chiffres à aligner dans les supports CN27 : « 40+ » acteurs publics 2027 (deck Team Instit du 11/12) vs « 60+ délégations » (mail Last Mile) et 60 acteurs publics (deck générique du 24/11) ; Africa for Change 2026 : 11 délégations (deck du 11/12), « plus de 15 » (briefing Tiana) ou 14 (bilan) ; slides « 2026 official selection » et « Satisfaction in 2025 » non mises à jour (Drive: CN27 - Copy deck Team Instit, 2026-12-11).
+- Grille de surfaces notée dans le CR du 14/12 : « 9 m² - 18 k, 16 m² - 31 k, 20 m² - 38 k » (Drive: CN27 - ODJ et prise de note, 2026-12-14), différente de la grille du séminaire du 27/05/2026 (12/18/24 m² à 25/40/50 k€) : nouvelle grille 2027, offres Hub ou simple simulation ? À confirmer avant de l'utiliser.
 
 ## Documents Drive
 - CN27 - Fiche projet (1X3lyZTqxn3UudVwBLZPXkSdw3XyfBVTpCpkvapfzLkU)

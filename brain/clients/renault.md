@@ -3,18 +3,20 @@ title: Renault
 type: entity
 status: active
 created: 2026-11-20
-updated: 2026-12-12
-review_by: 2027-06-10
+updated: 2026-12-15
+review_by: 2027-06-13
 importance: 4
 supersedes: ""
 superseded_by: ""
 sources: []
 aliases: [Groupe Renault, Fonds Renault pour l'Art et la Culture]
-summary: Constructeur automobile, prospect chaud d'Art Paris 2027 ; réunion du 01/12/2026 : flotte recalibrée à 10 véhicules avec chauffeurs par jour x 5 jours, Art Car à 50 k€ en add-on jugée trop chère, contre-proposition de Renault attendue le 11/12, COPIL Renault le 17/12 pour un go/no-go ; visio de suivi le 10/12 à 15h30, rencontre physique chez Art Paris le 14/12 à 10h.
+summary: Constructeur automobile, prospect chaud d'Art Paris 2027 ; au point du 14/12/2026, Renault présente l'opportunité à sa direction le 18/12 et attend la meilleure proposition avant : 10 véhicules avec chauffeurs (en nature) + zone Art Car de 30 m² à 23 000 € + activation vers le Défilé Renault ; lettre d'engagement visée les 20-21/12.
 ---
 # Renault
 
 ## En bref
+- **Statut (2026-12-14), point bimensuel** : Renault présente l'opportunité à sa direction le **18/12/2026** et demande la meilleure proposition d'ici là. Base : prêt de 10 véhicules stickés avec chauffeur (apport en nature) + 1 zone d'exposition pour une Art Car de **30 m² à 23 000 €** (dessous du balcon Nord, en miroir de la salle de conférence ; Art Paris suggère d'offrir la zone entière au tarif des 30 m²) + activation drive-to-traffic vers le Défilé Renault (talk, parcours VIP). Parcours VIP : exposition + créneau exclusif pour un petit groupe ; si Renault confirme le 18/12, Art Paris peut décaler pour une lettre d'engagement les 20 ou 21/12, sinon alternative « Art Paris pendant Art Paris » (parcours hors les murs). Art Paris envoie la valorisation complète (espace + parcours VIP + communication flotte) (Drive: Art Paris 2027 - Suivi, 2026-12-14).
+- Deck AP27 du 14/12 : slide automobile en deux versions, 30 000 € d'apport + options (60 m² à 40 000 € HT…) ou 60 000 € d'apport + Art Car 30 m² + activation Défilé (« 120k€ à la place de XX pour un premier partenariat », brouillon) (Drive: Deck AP27, 2026-12-14).
 - **Statut (2026-12-01), réunion tenue** : flotte recalibrée de 40 à **10 véhicules par jour x 5 jours, chauffeurs inclus**, floqués Renault x Art Paris (Renault peut fournir jusqu'à 20 véhicules : Scénic 100 % électrique, R5, Rafale hybride ; estimation de Guillaume Robic : 5 000 €/jour pour la prestation complète) ; mise à disposition 5 jours + 48 h en amont (soirée VIP Australie diplomatique le lundi) ; Renault travaille surtout en apport en nature. Art Car sous la nef (60 m² ≈ 50 000 € en add-on, en plus des 30 000 € de fees) : budget total jugé trop élevé dans le contexte de réduction des budgets. Pistes : série limitée « très couture » révélée le 31/03/2027 (jour du vernissage), fléchage vers le Défilé Renault (53 Champs-Élysées, modèle Paris Design Week 2024), soirée Art Paris au 53 ; la Fondation / Collection Renault relève du mécénat et ne sera pas partenaire officiel, mais peut accompagner un espace aménagé (Drive: Art Paris 2027 - Suivi, 2026-12-01). Le deck mentionne désormais « 10 véhicules avec chauffeurs » (Drive: Deck AP27 x Renault, 2026-12-01).
 - Statut (2026-11-30) : deck envoyé le jeudi 26/11 au soir pour la réunion de direction de Renault du vendredi 27/11, retour attendu ; discussion sur l'espace (voiture seule, ou voiture + expo de la collection Renault), Guillaume Robic préfère la nef à l'emplacement sous l'escalier nord ; visio du 30/11 à 16h30 non mentionnée dans le point du jour (Drive: Art Paris 2027 - Suivi, 2026-11-30).
 - Type : prospect (via [[art-paris-2027]], client [[art-paris]]).
@@ -40,7 +42,7 @@ Détail et contraintes dans [[art-paris-2027]] (pipeline au 2026-11-18 et au 202
 - Naomi Nascimento (Partnerships Manager, Renault Global Marketing), Stéphane Barbat (Partnerships & Brand Image Director, Renault Global Marketing), Annejela Royoux (partenariats), Jean-Pierre Diernaz (destinataire de la lettre) (Gmail: Art Paris Avril 2027, 2026-11-20 ; Art Paris Avril 2027 - Lettre…, 2026-11-06).
 
 ## Prochaines étapes
-- Renault : contre-proposition (valorisation, priorisation des activations) d'ici le vendredi 11/12/2026, équipes Défilé Renault à mettre dans la boucle ; COPIL Renault le 17/12 pour un go/no-go définitif (Drive: Art Paris 2027 - Suivi, 2026-12-01).
+- **Avant le 18/12/2026** : envoyer à Renault la meilleure proposition (valorisation complète d'Art Paris incluse) pour sa présentation à la direction ; lettre d'engagement visée les 20-21/12 (Drive: Art Paris 2027 - Suivi, 2026-12-14).
 - Naomi Nascimento : recalibrer le chiffrage de l'apport véhicules (loyers internes, chauffeurs externalisés, base 10 x 5 jours) (même source).
 - Léonie : ajouter au deck une slide KPIs / dashboard ROI (visiteurs touchés, expériences VVIP en voiture, trafic flagship) (même source).
 - MA : contre-proposition consolidée avant le 11/12 ; voir avec Art Paris la mise à disposition en amont et la soirée au 53 (Drive: Art Paris 2027 - Mails, 2026-12-01).
@@ -49,8 +51,9 @@ Détail et contraintes dans [[art-paris-2027]] (pipeline au 2026-11-18 et au 202
 - 2026-12-07, mail « next steps » finalisé (envoi non vérifié, Gmail absent) : **visio de suivi le jeudi 10/12 à 15h30** ; **rencontre physique le lundi 14/12/2026 à 10h dans les locaux d'Art Paris** avec Guillaume Piens (commissaire général) et Audrey Keïta (directrice communication) ; GM en déplacement cette semaine-là, donc Guillaume Robic et Léonie ; dashboard ROI / KPIs désormais « à co-construire ensemble » ; valorisation de la flotte en cours de chiffrage par Renault (Drive: Art Paris 2027 - Mails, 2026-12-07).
 
 ## Questions ouvertes
-- Prix de l'option espace à présenter à Renault (rencontre du 14/12, COPIL du 17/12) : 40 000 € HT pour 60 m² (Deck AP27, 11/12) ou 50 000 € HT (deck Renault, 25-26/11) ? (Drive: Deck AP27, 2026-12-11).
+- Quelle version envoyer avant le 18/12 : apport 30 000 € + options, ou 60 000 € + Art Car 30 m² (deck du 14/12), alors que le point du 14/12 chiffre la zone Art Car 30 m² à 23 000 € ? Contre-proposition Renault attendue le 11/12 : non documentée.
 
 ## History
+- Jusqu'au 2026-12-14 : COPIL Renault go/no-go le 17/12 et Art Car sous la nef ~60 m² à ~50 000 € en add-on (option espace 40 ou 50 k€ HT) (Drive: Art Paris 2027 - Suivi, 2026-12-01 ; Deck AP27, 2026-12-11) ; remplacés par la présentation à la direction le 18/12 et la zone de 30 m² à 23 000 € (Drive: Art Paris 2027 - Suivi, 2026-12-14).
 - Jusqu'au 2026-12-07 : dates de la rencontre physique non fixées (semaine du 14/12 ou du 17/12 selon les sources du 01/12, laissées en blanc le 03/12) ; fixées au lundi 14/12 à 10h chez Art Paris (Drive: Art Paris 2027 - Mails, 2026-12-07).
 - Jusqu'au 2026-11-23 : Naomi Nascimento notée « Partnerships & Brand Image » et Stéphane Barbat « directeur Partenariats » (Drive: Art Paris 2027 - Suivi, 2026-11-17) ; titres remplacés par ceux des signatures mail (Gmail, 2026-11-06 et 2026-11-20).

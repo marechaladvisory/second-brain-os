@@ -3,7 +3,7 @@ title: UGGC Avocats
 type: entity
 status: active
 created: 2026-11-23
-updated: 2026-12-09
+updated: 2026-12-15
 review_by: 2027-06-07
 importance: 3
 supersedes: ""
@@ -36,5 +36,6 @@ summary: Cabinet d'avocats parisien, prospect chaud d'Art Paris 2027 sur le sect
 - [[laure-assumpcao]] (Avocate à la Cour) ; Maëlle Deniaud (responsable Business Développements & Communication).
 
 ## Prochaines étapes
+- 2026-12-14 : mail de GM retravaillé (UGGC « cabinet d'avocats officiel partenaire » d'Art Paris, deck avec l'offre Promesses) ; point proposé d'ici le 24/12 ou début janvier 2027 ; envoi non vérifié, Gmail absent (Drive: Art Paris 2027 - Mails, 2026-12-14).
 - Envoyer le deck complet avec photos du secteur Promesses et la liste des prestations de chaque formule (UGGC en a besoin pour arbitrer) (GM, Léonie). Au 08/12 : mail d'envoi du deck Art Paris « incluant l'offre dédiée au secteur Promesses » rédigé par GM pour Laure Assumpçao et Maëlle Deniaud, envoi non vérifié (Drive: Art Paris 2027 - Mails, 2026-12-08).
 - Point de suivi avant les fêtes, budget arrêté vers mi-décembre 2026 ; rencontre avec Audrey (Art Paris) si l'intérêt se confirme (Drive: Art Paris 2027 - Suivi, 2026-11-25).
