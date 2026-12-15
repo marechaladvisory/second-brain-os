@@ -1639,3 +1639,111 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - open_loops: Date de la relance : le 16/12/2026 est un mercredi, pas un jeudi (jeudi = 17/12) ; mot de passe du compte ChangeNOW toujours en clair dans le briefing au 11/12 (le retirer et le changer, GM)
 - verbatim: 
 - result: projects/changenow-cn27/about.md
+
+## q-20261215-061919 | new
+- date: 2026-12-15
+- source: drive
+- session: drive:1SpwIVMIZy8_P9Fdo41ekFsmzDZgon03d655c7iY9VJU@2026-12-14T10:29:35.897Z
+- certainty: hypothesis
+- entities: expertise-france; yannick-gaudin; offre-affaires-publiques
+- facts: Mail à Yannick Gaudin « Expertise France x Maréchal Advisory - Note approche ICC » retravaillé le 14/12 : références JMA et RHAM (+ 3 projets encore « XX »), background de GM (10 ans : Musée d'Orsay, Alliance Française, centre culturel), portfolios ICC à transmettre au service Culture et Patrimoine, proposition de rencontre physique dans leurs locaux ; section « Notre approche ICC » toujours vide ; brouillon, envoi non confirmé (Drive: Expertise France - Yannick Gaudin / Approche ICC, 2026-12-14)
+- decisions: 
+- open_loops: Compléter les 3 références « XX » et la section approche ICC, puis envoyer le mail à Yannick Gaudin
+- verbatim: 
+- result: 
+
+## q-20261215-061920 | new
+- date: 2026-12-15
+- source: drive
+- session: drive:1Xo6Mb14aNJ4fn7wVYeGIap45cOHAYVH-2U8BxtQYhlM@2026-12-14T10:33:03.669Z
+- certainty: fact
+- entities: expertise-france
+- facts: Gouvernance : Jérémie Pellet DG et président du conseil d'administration, Cassilde Brenière DG adjointe chargée des opérations ; COMEX avec Tristan Cazin (secrétaire général) et Florian Despons (directeur de cabinet du DG) ; SAS détenue à 100 % par l'AFD depuis 2022 (Drive: Fiche Expertise France, 2026-12-14); Financements : UE 58 %, ministères français dont L'Initiative 22 %, AFD 20 % ; 40 implantations à l'étranger dont 13 directions pays ; Afrique = 67 % de l'activité en 2025 ; plus de 400 projets, encours 2,6 Md€ (Drive: Fiche Expertise France, 2026-12-14); Coopération culturelle : 3 axes (coopération muséale, conservation et valorisation du patrimoine, soutien aux ICC) ; projets en cours : musée des Amazones et rois du Danhomè à Abomey, Partenariat muséal Afrique-Europe, Heritrace (Drive: Fiche Expertise France, 2026-12-14); Contexte : baisse des crédits français d'APD en 2025 ; départ de Rémy Rioux de la direction de l'AFD en 2026 (Drive: Fiche Expertise France, 2026-12-14)
+- decisions: 
+- open_loops: Fiche : enrichir la cartographie des contacts au-delà de Yannick Gaudin
+- verbatim: 
+- result: 
+
+## q-20261215-061938 | new
+- date: 2026-12-15
+- source: drive
+- session: drive:1qJjdNbYXckCABX49hfUsHjPpeYlofypOM05D36B1dSY@2026-12-14T10:52:41.491Z
+- certainty: hypothesis
+- entities: changenow-cn27; impact-hub-taipei; oliver-chang
+- facts: CR en tête du document (non daté, modifié le 14/12, probablement le point du 14/12) : grille de surfaces notée « 9 m² - 18 k, 16 m² - 31 k, 20 m² - 38 k » ; proposition de package Taïwan : 5 k€ par startup + 15 k€ pour un side event (Drive: CN27 - ODJ et prise de note, 2026-12-14)
+- decisions: 
+- open_loops: CONFLICT changenow-cn27: grille pavillons 12/18/24 m² à 25/40/50 k€ (décision du 27/05/2026) vs CR du 14/12 9/16/20 m² à 18/31/38 k€ : nouvelle grille ou offres Hub ? à confirmer; Taïwan : envoyer à Oliver Chang la proposition package 5 startups (5 k€/startup + 15 k€ side event)
+- verbatim: 
+- result: 
+
+## q-20261215-062002 | new
+- date: 2026-12-15
+- source: drive
+- session: drive:1e6zbdOX3yOOK5763yohFSZcMXhtHCBYQT0Rt5LOIQT0@2026-12-14T17:09:43.372Z
+- certainty: fact
+- entities: edl-generation-2030; axa; societe-generale; villa-albertine
+- facts: Comptes rendus non datés (ajoutés au document au 14/12) des RDV Fonds AXA, Les Petites Pierres et Société Générale (Drive: EDL - Suivi, 2026-12-14); Les Petites Pierres (fonds de dotation issu du groupe Somfy) : critère principal mal-logement ; objectif plafonné à 15 000 € (7 500 € de dons publics doublés), campagne de 90 jours en tout ou rien, 1 projet par an et par association, comité de vérification souverain, justificatifs de factures un an après ; Marine recommande d'axer la campagne sur le logement étudiant plutôt que sur Génération 2030 ; si go : déposer page structure + page projet (validation de la structure sous 3 jours) puis préparer le comité avec Marine (Drive: EDL - Suivi, 2026-12-14); Fonds AXA (Joséphine de Fontaines, Philanthropic Projects Officer ; Pauline Menguy, chargée de mécénat et partenariats culturels) : pilier art, culture, patrimoine en 3 axes (sauvegarde du patrimoine, création contemporaine, transmission des savoir-faire) ; lien historique avec le Louvre (mutuelles AXA fondatrices de son fonds de dotation, salle des États en 2019, chantier du département des arts des chrétiens d'Orient et de Byzance, ouverture visée fin 2027 ou début 2028) ; intérêt pour la prépa au concours de restaurateur ; GM a suggéré un montage tripartite École du Louvre x AXA x Villa Albertine ; next step : envoyer le deck avec photos Villa Albertine (Drive: EDL - Suivi, 2026-12-14); Société Générale (Ulrich Mohrle, Head of Music Sponsorship ; Albane Rouvillois, directrice du mécénat et du sponsoring) : fondation mandatée 2024-2028 (éducation des jeunes décrocheurs, musique classique, biodiversité et océans) ; collection d'art sans budget mécénat propre ; écart avec l'EDL (profils d'excellence précaires) ; slides EDL à enrichir : alumni célèbres (Hedi Slimane, Agnès b., Agnès Varda), infographie des 32 spécialités, lien du podcast La Story des Échos sur la campagne Ulule (Drive: EDL - Suivi, 2026-12-14)
+- decisions: 
+- open_loops: Les Petites Pierres : décider en interne de déposer une campagne logement étudiant (plafond 15 000 €); Mettre à jour le deck EDL (alumni célèbres, 32 spécialités, podcast Les Échos)
+- verbatim: 
+- result: 
+
+## q-20261215-062033 | new
+- date: 2026-12-15
+- source: drive
+- session: drive:1b6I6SHFjOnoY0m22USLLDxGNRrs_fxYTUUZDDpOIC58@2026-12-14T17:12:15.274Z
+- certainty: fact
+- entities: art-paris-2027; renault; guillaume-robic; afba; facef; ds; byd; hiscox; armani-prive; loreal
+- facts: Réunion bimensuelle du 14/12 : Renault présente l'opportunité à sa direction le 18/12 et demande la meilleure proposition d'ici là (Drive: Art Paris 2027 - Suivi, 2026-12-14); Base de proposition Renault : prêt de 10 véhicules stickés avec chauffeur (apport en nature) + 1 zone d'exposition pour une Art Car de 30 m² à 23 000 € (dessous du balcon Nord, en miroir de la salle de conférence ; Art Paris suggère d'offrir la zone entière au tarif des 30 m²) + activation drive-to-traffic vers le Défilé Renault (talk, parcours VIP) ; Art Paris envoie la valorisation complète (espace + parcours VIP + communication flotte) juste après l'appel (Drive: Art Paris 2027 - Suivi, 2026-12-14); Parcours VIP : exige une exposition et un créneau exclusif pour un petit groupe ; si Renault confirme le 18/12, Art Paris peut décaler de quelques jours (cible 20 ou 21/12 pour la lettre d'engagement) ; sinon alternative « Art Paris pendant Art Paris » (parcours hors les murs) (Drive: Art Paris 2027 - Suivi, 2026-12-14); Prospects au 14/12 : AFBA petit-déjeuner le 15/12, petits tickets (dotations d'invitations, ~5 000 €) ; FACEF rencontrée en juillet, voyage des amis de la FACEF du 1er au 3/04/2027 ; DS : rien de conséquent cette année, offre Promesses étudiée, discussion orientée vers les 30 ans d'Art Paris ; BYD : « pas de budget », plutôt sponsoring pour ne pas concurrencer Renault sur la flotte ; Hiscox : pas de retour ; Armani Privé envisage un micro-stand immersif pour un lancement de parfum ; L'Oréal Paris demande des informations pour un espace (via son agence) ; Australie : budgets arrêtés dès juin-juillet, sélection de 13 galeries et artistes australiens partageable en avant-première (Drive: Art Paris 2027 - Suivi, 2026-12-14); Prochain point bimensuel avancé au 21/12 (au lieu du 28/12) (Drive: Art Paris 2027 - Suivi, 2026-12-14)
+- decisions: 
+- open_loops: CONFLICT renault: COPIL Renault go/no-go le 17/12 (réunion du 01/12) vs présentation à la direction le 18/12 (point du 14/12); CONFLICT art-paris-2027: Art Car sous la nef 60 m² ≈ 50 000 € en add-on / option espace 40-50 k€ (decks) vs zone de 30 m² sous le balcon Nord à 23 000 € (14/12); Envoyer à Renault la meilleure proposition avant le 18/12 ; lettre d'engagement visée le 20 ou 21/12; GR : partager la sélection des 13 galeries australiennes
+- verbatim: 
+- result: 
+
+## q-20261215-062042 | new
+- date: 2026-12-15
+- source: drive
+- session: drive:1EQGTcqmVJc_TIWMnEUAVhLHx7m7J1D7COGyfrc34wCM@2026-12-14T18:53:29.615Z
+- certainty: hypothesis
+- entities: art-paris-2027; renault
+- facts: Deck AP27 du 14/12 : slide « Partenaire Officiel Automobile » dupliquée en deux versions ; v1 : 10 véhicules avec chauffeurs par jour x 5 jours + 30 000 € d'apport financier, options espace 60 m² à 40 000 € HT / 120 m² à 80 000 € HT et soirée 350 pers. à 65 000 € ; v2 (en cours) : 10 véhicules avec chauffeurs x 5 jours + 60 000 € d'apport financier (« 120k€ à la place de XX pour un premier partenariat ») + espace Art Car de 30 m² + activation Défilé (53 Champs-Élysées) ; contreparties : petit-déjeuner 50 pers. valorisé 15 000 € (+5 000 € HT le jour du vernissage), 40 billets Prestige (750 €) et 40 Daily Preview (500 €), communication pour activer le 53 avenue (Drive: Deck AP27, 2026-12-14)
+- decisions: 
+- open_loops: Renault : arbitrer entre la version 30 000 € + options et la version 60 000 € + Art Car 30 m² avant la présentation à la direction Renault du 18/12 ; le point du 14/12 chiffre la zone Art Car de 30 m² à 23 000 €
+- verbatim: 
+- result: 
+
+## q-20261215-062056 | new
+- date: 2026-12-15
+- source: drive
+- session: drive:1nQ3RtxWO-sx_17_0ij8uWTAssqzo7yPcd81GZDUD4DU@2026-12-14T21:39:28.256Z
+- certainty: hypothesis
+- entities: paris-economic-forum-2026; bassem-badr; vincent-ducrey; armand-dogra
+- facts: Brouillons du 14/12 : remerciement complété à Bassem Badr (délégation égyptienne avec Emad Sonbaty et Dr Mahmoud Soliman, coordination avec Passant) : GM le remercie d'avoir organisé un premier rendez-vous avec Expolink le lundi 28/12 au Caire ; visa possible à l'arrivée ; Tiana, assistante de GM, en copie pour l'agenda ; cibles au Caire : ministères, Flat6Labs, accélérateur de l'AUC, CCFE, RiseUp, Techne Summit, Endeavor, Plug and Play (Drive: PEF - Messages et mails types, 2026-12-14); Remerciement interne à Vincent Ducrey : reporting MA en finalisation, retour d'expérience proposé le lundi 21/12 ou à partir du 10/01/2027 ; déplacements de GM annoncés : Le Caire (27/12), Doha (date écrite « 4 décembre », probablement janvier), Davos (18-19/01/2027) ; mail de remerciement externe EN aux délégations (CCFE Égypte, Singapour, HKETO) évoquant « Cairo, Doha and Davos » ; messages WhatsApp de remerciement à Michael, Marion et Adeline (équipe PEF) et post LinkedIn d'Armand Dogra (Drive: PEF - Messages et mails types, 2026-12-14)
+- decisions: 
+- open_loops: PEF : finaliser le reporting MA et caler le retour d'expérience avec Vincent Ducrey (21/12 ou après le 10/01/2027); Date du déplacement à Doha à clarifier (« 4 décembre » écrit le 14/12)
+- verbatim: 
+- result: 
+
+## q-20261215-062107 | new
+- date: 2026-12-15
+- source: drive
+- session: drive:130oMA3Gkg5y0vQr_4BfCWBywUbMjPYQVUlx-GUYMVn8@2026-12-14T21:52:33.350Z
+- certainty: hypothesis
+- entities: uggc; art-paris-2027
+- facts: Mail de GM à Laure Assumpçao et Maëlle Deniaud (UGGC) retravaillé le 14/12 : positionner UGGC comme « cabinet d'avocats officiel partenaire » d'Art Paris, deck avec l'offre Promesses (espace d'expression pour clients, prospects et collaborateurs) ; propose un point d'ici le 24/12 ou début janvier ; envoi non vérifié (Gmail absent) (Drive: Art Paris 2027 - Mails, 2026-12-14)
+- decisions: 
+- open_loops: UGGC : caler un point avant le 24/12 ou début janvier 2027 (budget UGGC attendu mi-décembre)
+- verbatim: 
+- result: 
+
+## q-20261215-062119 | new
+- date: 2026-12-15
+- source: drive
+- session: drive:13ft-NBCJW9n3qSANInRS02SES0k8957TZvSM8cpitwM@2026-12-14T21:54:42.595Z
+- certainty: hypothesis
+- entities: edl-generation-2030; fonds-ecole-du-louvre; claire-barbillon; dentressangle; helen-frankenthaler-foundation
+- facts: Brouillon « Mail fin de mission » ajouté le 14/12, adressé à Claire, Sandrine, Sandie et Camille : la mission de GM auprès de l'École du Louvre « arrive à son terme » ; transmission de la grille Airtable de toutes les personnes contactées ; 7 prospects qualifiés proposés pour la continuité : Bank of America, Dentressangle, Fondation Cartier pour l'art contemporain, Helen Frankenthaler Foundation, Joan Mitchell Foundation, L'Oréal, Michel Reybier Hospitality ; envoi non vérifié (Drive: EDL - Mails, 2026-12-14); Brouillon de mail post-inauguration à Marine Drumain Dentressangle et Matthieu Chaigne (directeur communication) : remerciement pour leur présence à l'inauguration de l'amphithéâtre Louise Bourgeois du 17/11, article du Figaro joint, souhait de construire un partenariat durable Dentressangle x École du Louvre dans la suite des échanges avec Claire Barbillon (Drive: EDL - Mails, 2026-12-14)
+- decisions: 
+- open_loops: EDL : la fin de mission MA est rédigée (mail du 14/12) sans décision écrite ni livre blanc dans les notes : confirmer la fin de mission ou la reconduction 2027 et l'envoi du mail; Envoyer le mail post-inauguration à Dentressangle
+- verbatim: 
+- result: 
