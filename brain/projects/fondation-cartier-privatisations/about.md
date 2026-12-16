@@ -3,8 +3,8 @@ title: Fondation Cartier Privatisations
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-10
-review_by: 2027-01-09
+updated: 2026-12-16
+review_by: 2027-01-15
 importance: 4
 supersedes: ""
 superseded_by: ""
@@ -15,6 +15,7 @@ summary: Depuis le 25/03/2026, MA gère le premier niveau des demandes de privat
 # Fondation Cartier Privatisations
 
 ## Statut
+- ODJ du point du 16/12/2026 (Armand) : **11 demandes traitées** depuis le 09/12 (2 refusées, 2 transmises, 4 formulaires envoyés, 3 ajoutées au fichier) ; **7 en attente du retour de [[ludovic-toutain]]** : Deloitte, Arkéa Banking Services, EYESIGHT - MAJE (2 demandes en 1), Paprika Films, Agence WATO, BIA Avocats, Producing Love ; Digicert, RTB House, Aimko - Nvidia et ICS Bégué ne sont plus listés (Drive: FC - ODJ et compte rendu, 2026-12-16).
 - ODJ du point du 09/12/2026 (Armand) : **16 demandes traitées** depuis le 03/12 (3 refusées, 4 transmises, 6 formulaires envoyés, 3 ajoutées au fichier) ; **6 en attente du retour de [[ludovic-toutain]]** : Deloitte, Arkéa Banking Services, Digicert, RTB House, Aimko - Nvidia, ICS Bégué ; arbitrages demandés : privatisation de 24 h EYESIGHT - MAJE, défilés Producing Love, tournage Paprika Films. CR : partenariats, reprendre le mail de Ludovic ; plaquette affichée si besoin (Drive: FC - ODJ et compte rendu, 2026-12-09).
 - ODJ final du point du 03/12/2026 (Armand) : **24 demandes traitées** depuis le 25/11 (3 refusées, 5 transmises, 10 formulaires envoyés, 6 ajoutées au fichier) ; **5 en attente d'arbitrage** de Ludovic : FIA World Endurance Championship, BSI Lifestyle, Kerialis, CCF, De Pardieu (qui a relancé) ; arbitrages demandés : un shooting de montres de luxe et une demande Centre Pompidou x LVMH ; MA pousse Airtable avec un exemple et demande un feedback par mail (Drive: FC - ODJ et compte rendu, 2026-12-02). Version précédente du 01/12 : 12 demandes traitées, 4 en attente, arbitrage sur une demande pour septembre 2027.
 Actif au 2026-11-25 (ODJ Ludovic et Armand) : 8 demandes traitées dans la semaine, 1 refusée, 7 ajoutées au fichier ; 1 demande en attente d'arbitrage de Ludovic (Iroko) ; formulaire modifié pour le Studio ; reporting de novembre en cours de finalisation (Drive: FC - ODJ et compte rendu, 2026-11-25). Au 18/11 : 11 demandes traitées, 1 refusée, 10 ajoutées ; plaquettes mises à jour bien reçues (Drive: FC - ODJ et compte rendu, 2026-11-18). Semaine du 11/11 : 14 demandes traitées ; plusieurs demandes de privatisation du Studio refusées à cause des travaux (Drive: FC - ODJ et compte rendu, 2026-11-11). Airtable et dashboard « en attente » (Drive: FC - ODJ et compte rendu, 2026-11-10).
@@ -61,7 +62,7 @@ Actif au 2026-11-25 (ODJ Ludovic et Armand) : 8 demandes traitées dans la semai
 - 2026-06-19 : refuser directement les défilés (logistique) (même source).
 
 ## Prochaines étapes
-- Obtenir de Ludovic les arbitrages EYESIGHT - MAJE (24 h), Producing Love (défilés, refus direct par défaut depuis le 19/06) et Paprika Films (tournage), et ses retours sur les 6 demandes en attente (Drive: FC - ODJ et compte rendu, 2026-12-09).
+- Obtenir de Ludovic les arbitrages EYESIGHT - MAJE (24 h), Producing Love (défilés, refus direct par défaut depuis le 19/06) et Paprika Films (tournage), et ses retours sur les 7 demandes en attente au 16/12, dont Deloitte et Arkéa en attente depuis le 09/12 au moins — Armand (Drive: FC - ODJ et compte rendu, 2026-12-16).
 - Nouveau format de reporting (« montrer le nombre de privat + CA »), slides « à compléter par Ludovic ».
 - Campagne de marketing direct (CP semi-personnalisé) ; migration Airtable et dashboard.
 - Arbitrages en attente de Ludovic au 18/11 : De Pardieu, APF France Handicap, ICS Bégué (IONIS Education Group) (Drive: FC - ODJ et compte rendu, 2026-11-18). Liste antérieure : BYLG (NDA), Groupe Beaumonde, Fashion Week, Abondance Experience, Kitty Events, AMOMENTO.

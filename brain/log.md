@@ -76,3 +76,5 @@
 ## [2026-12-15] queued | gmail : rattrapage depuis le 2026-11-23T08:51Z dès que le connecteur est disponible
 ## [2026-12-16] watch | drive: 9 listed, 0 excluded, 8 read, 7 entries queued, 1 skipped (dossier « BP1 11/01/27 ») ; nothing new : EDL - Mails | touched: notes/inbox.md, notes/sync-state.md
 ## [2026-12-16] watch | gmail: skipped, Gmail tools absent from the session, cursor not moved (2026-11-23T08:51Z) | touched: none
+## [2026-12-16] daily | 7 captures (veille Drive, 7 intégrées), 0 connector items (Gmail sauté : outils absents, curseur inchangé au 2026-11-23T08:51Z) | touched: projects/art-paris-2027/about.md, clients/renault.md, projects/global-ocean-accelerator/about.md, projects/mission-waves-of-change/about.md, projects/paris-economic-forum-2026/about.md, projects/fondation-cartier-privatisations/about.md, notes/daily/2026-12-16.md, hot.md, notes/inbox.md
+## [2026-12-16] queued | gmail : rattrapage depuis le 2026-11-23T08:51Z dès que le connecteur est disponible

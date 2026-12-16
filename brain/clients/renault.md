@@ -3,8 +3,8 @@ title: Renault
 type: entity
 status: active
 created: 2026-11-20
-updated: 2026-12-15
-review_by: 2027-06-13
+updated: 2026-12-16
+review_by: 2027-06-14
 importance: 4
 supersedes: ""
 superseded_by: ""
@@ -51,7 +51,7 @@ Détail et contraintes dans [[art-paris-2027]] (pipeline au 2026-11-18 et au 202
 - 2026-12-07, mail « next steps » finalisé (envoi non vérifié, Gmail absent) : **visio de suivi le jeudi 10/12 à 15h30** ; **rencontre physique le lundi 14/12/2026 à 10h dans les locaux d'Art Paris** avec Guillaume Piens (commissaire général) et Audrey Keïta (directrice communication) ; GM en déplacement cette semaine-là, donc Guillaume Robic et Léonie ; dashboard ROI / KPIs désormais « à co-construire ensemble » ; valorisation de la flotte en cours de chiffrage par Renault (Drive: Art Paris 2027 - Mails, 2026-12-07).
 
 ## Questions ouvertes
-- Quelle version envoyer avant le 18/12 : apport 30 000 € + options, ou 60 000 € + Art Car 30 m² (deck du 14/12), alors que le point du 14/12 chiffre la zone Art Car 30 m² à 23 000 € ? Contre-proposition Renault attendue le 11/12 : non documentée.
+- Quelle version envoyer avant le 18/12 : apport 30 000 € + options, ou 60 000 € + Art Car 30 m² (deck du 14/12), alors que le point du 14/12 chiffre la zone Art Car 30 m² à 23 000 € ? Au 15/12, le deck intègre les 23 000 € dans la V2 (10 véhicules + 60 000 € d'apport + espace Art Car 30 m² valorisé 23 000 € + activation Défilé) ; la V1 reste à 30 000 € + options ; choix non tranché, et Léonie demande à Justin la valorisation du parcours VIP et du parcours « à Paris pendant Art Paris » (Drive: Deck AP27, 2026-12-15 ; Art Paris 2027 - Mails, 2026-12-15). Contre-proposition Renault attendue le 11/12 : non documentée.
 
 ## History
 - Jusqu'au 2026-12-14 : COPIL Renault go/no-go le 17/12 et Art Car sous la nef ~60 m² à ~50 000 € en add-on (option espace 40 ou 50 k€ HT) (Drive: Art Paris 2027 - Suivi, 2026-12-01 ; Deck AP27, 2026-12-11) ; remplacés par la présentation à la direction le 18/12 et la zone de 30 m² à 23 000 € (Drive: Art Paris 2027 - Suivi, 2026-12-14).

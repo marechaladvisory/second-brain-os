@@ -1748,7 +1748,7 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - verbatim: 
 - result: projects/edl-generation-2030/about.md
 
-## q-20261216-062005 | new
+## q-20261216-062005 | integrated
 - date: 2026-12-16
 - source: drive
 - session: drive:130oMA3Gkg5y0vQr_4BfCWBywUbMjPYQVUlx-GUYMVn8@2026-12-15T11:01:07.494Z
@@ -1758,9 +1758,9 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: Obtenir de Justin la valorisation du parcours VIP et du parcours « à Paris pendant Art Paris » avant l'envoi de la proposition Renault (18/12) — Léonie
 - verbatim: 
-- result: 
+- result: projects/art-paris-2027/about.md
 
-## q-20261216-062006 | new
+## q-20261216-062006 | integrated
 - date: 2026-12-16
 - source: drive
 - session: drive:1O9IO1JSRTmKWEAOBhJBYxEWuA6I2i3pEUZsnIzR5PbY@2026-12-15T13:29:10.852Z
@@ -1770,9 +1770,9 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: Benchmarker PSG, Moov et Founders (modèle économique, coût landing zone) — Léonie; Liste alphabétique de tous les contacts GOA avec statut « NS : recontacter en janvier », à envoyer à Assia, Abigail en copie — Léonie; Mettre à jour Airtable pour Eleven et EDF Pulse (relances du 14/12, RDV du 11/01) — Léonie; Extraire de Granola les next steps de l'appel Monaco, les partager avec Virginie, préparer le PowerPoint et la piste d'annonce au BEF de juin 2027 — GM; Mail « long time no see » à Édouard de Richemont (CA IDF) ; relancer Accor (Coline) ; recontacter MSC début janvier; Décision à prendre : pivot vers un modèle indépendant (type Founders) et besoin de trésorerie sur 6 mois
 - verbatim: 
-- result: 
+- result: projects/global-ocean-accelerator/about.md
 
-## q-20261216-062007 | new
+## q-20261216-062007 | integrated
 - date: 2026-12-16
 - source: drive
 - session: drive:1QqIBlc8TAPfJtV6KDi1QjXTHyafW4vayjbu1OCaeeT0@2026-12-15T14:19:01.182Z
@@ -1782,9 +1782,9 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: AXA : obtenir une date de visite Station F à partir du 10/01/2027
 - verbatim: 
-- result: 
+- result: projects/global-ocean-accelerator/about.md
 
-## q-20261216-062022 | new
+## q-20261216-062022 | integrated
 - date: 2026-12-16
 - source: drive
 - session: drive:1EQGTcqmVJc_TIWMnEUAVhLHx7m7J1D7COGyfrc34wCM@2026-12-15T16:46:33.096Z
@@ -1794,9 +1794,9 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: Renault : choisir V1 (30 k€ + options) ou V2 (60 k€ + Art Car) avant le 18/12
 - verbatim: 
-- result: 
+- result: projects/art-paris-2027/about.md, clients/renault.md
 
-## q-20261216-062023 | new
+## q-20261216-062023 | integrated
 - date: 2026-12-16
 - source: drive
 - session: drive:1wUWe8LLTkoZA5f8OeAy-Tpn7jW1DMDz-wWZ7ndujGWs@2026-12-15T17:14:14.525Z
@@ -1806,9 +1806,9 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: Finaliser le mail type MA d'invitation au kick-off du 11/01 et choisir les destinataires (prospects GOA, AXA, CMA CGM...) — GM
 - verbatim: 
-- result: 
+- result: projects/mission-waves-of-change/about.md, projects/global-ocean-accelerator/about.md
 
-## q-20261216-062024 | new
+## q-20261216-062024 | integrated
 - date: 2026-12-16
 - source: drive
 - session: drive:1nQ3RtxWO-sx_17_0ij8uWTAssqzo7yPcd81GZDUD4DU@2026-12-15T17:19:05.721Z
@@ -1818,9 +1818,9 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: 
 - verbatim: 
-- result: 
+- result: projects/paris-economic-forum-2026/about.md
 
-## q-20261216-062025 | new
+## q-20261216-062025 | integrated
 - date: 2026-12-16
 - source: drive
 - session: drive:1rkj_SJMiMrrEJgdjq7bmtzKbe5AX9wL6oSqxkk5SfLs@2026-12-15T17:54:11.826Z
@@ -1830,4 +1830,4 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - decisions: 
 - open_loops: Obtenir de Ludovic ses retours sur les 7 demandes en attente (Deloitte et Arkéa en attente depuis le 03/12 au moins) — Armand
 - verbatim: 
-- result: 
+- result: projects/fondation-cartier-privatisations/about.md

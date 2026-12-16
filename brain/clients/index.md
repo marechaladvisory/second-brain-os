@@ -1,7 +1,7 @@
-# clients/ index (generated 2026-12-15, 84 notes)
+# clients/ index (generated 2026-12-16, 84 notes)
 
 ## active
-- [[renault]] (updated 2026-12-15, imp 4): Constructeur automobile, prospect chaud d'Art Paris 2027 ; au point du 14/12/2026, Renault présente l'opportunité à sa direction le 18/12 et attend la meilleure proposition avant : 10 véhicules avec chauffeurs (en nature) + zone Art Car de 30 m² à 23 000 € + activation vers le Défilé Renault ; lettre d'engagement visée les 20-21/12.
+- [[renault]] (updated 2026-12-16, imp 4): Constructeur automobile, prospect chaud d'Art Paris 2027 ; au point du 14/12/2026, Renault présente l'opportunité à sa direction le 18/12 et attend la meilleure proposition avant : 10 véhicules avec chauffeurs (en nature) + zone Art Car de 30 m² à 23 000 € + activation vers le Défilé Renault ; lettre d'engagement visée les 20-21/12.
 - [[uggc]] (updated 2026-12-15, imp 3): Cabinet d'avocats parisien, prospect chaud d'Art Paris 2027 sur le secteur Promesses (~30 k€ visés) ; d'accord pour un échange le 06/11/2026, RDV tenu le 25/11/2026 avec Laure Assumpçao et Maëlle Deniaud ; budget 2027 pas encore arrêté au 30/11 (décision sous 2-3 semaines), MA propose un « test » d'un an ; deck + proposition commerciale à faire valider par Art Paris avant envoi (Léonie).
 - [[skoda]] (updated 2026-12-10, imp 2): Constructeur automobile, prospect Art Paris 2027 approché le 09/12/2026 comme Fournisseur Officiel (flotte VIP) via Julien Bessière (Directeur France), rencontré par GM au Paris Economic Forum.
 - [[eic]] (updated 2026-12-09, imp 4): Agence européenne de l'innovation ; client de ChangeNOW via MA depuis CN26 (premier partenariat, 15 k€ selon le reporting), proposition CN27 du 25/11/2026 à 50 k€ (EIC Energy House) ou 100 k€ (avec l'Electrification Forum), RDV avec Stéphane Ouaki tenu le 27/11/2026 (issue non écrite) ; prescripteur de startups pour l'offre Open Doors.

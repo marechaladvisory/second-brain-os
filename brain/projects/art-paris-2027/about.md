@@ -3,8 +3,8 @@ title: Art Paris 2027
 type: project
 status: active
 created: 2026-11-18
-updated: 2026-12-15
-review_by: 2027-01-14
+updated: 2026-12-16
+review_by: 2027-01-15
 importance: 5
 supersedes: ""
 superseded_by: ""
@@ -135,6 +135,7 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 
 - **Au 2026-12-14 (point bimensuel)** : toujours aucun partenaire signé. [[renault]] présente l'opportunité à sa direction le 18/12 et attend la meilleure proposition : 10 véhicules stickés avec chauffeur (en nature) + zone Art Car de 30 m² à 23 000 € (dessous du balcon Nord ; Art Paris propose d'offrir la zone entière au tarif des 30 m²) + activation vers le Défilé Renault ; lettre d'engagement visée les 20 ou 21/12, sinon parcours « Art Paris pendant Art Paris » hors les murs. Autres pistes : AFBA, petit-déjeuner le 15/12, petits tickets (~5 000 € en dotations d'invitations) ; FACEF, voyage des amis de la FACEF du 1er au 3/04/2027 ; DS, rien de conséquent en 2027 (offre Promesses étudiée, discussion orientée vers les 30 ans d'Art Paris) ; BYD, « pas de budget », plutôt sponsoring pour ne pas concurrencer Renault sur la flotte ; Hiscox, pas de retour ; Armani Privé envisage un micro-stand immersif (lancement de parfum) ; L'Oréal Paris demande des informations pour un espace (via son agence) ; Australie : budgets arrêtés dès juin-juillet, sélection de 13 galeries et artistes australiens partageable en avant-première. Prochain point avancé au 21/12 (au lieu du 28/12) (Drive: Art Paris 2027 - Suivi, 2026-12-14).
 - Deck AP27 du 14/12 : slide automobile dupliquée, 30 000 € d'apport + options, ou 60 000 € d'apport + Art Car 30 m² + activation Défilé (« 120k€ à la place de XX pour un premier partenariat », brouillon) (Drive: Deck AP27, 2026-12-14).
+- Deck AP27 au 15/12 (deux slides « Partenaire Officiel Automobile », version à valider) : V1 = 10 véhicules avec chauffeurs × 5 jours + 30 000 € d'apport, options espace 60 m² à 40 000 € HT ou 120 m² à 80 000 € HT, soirée privée 350 pers. à 65 000 € ; V2 = 10 véhicules stickés × 5 jours + 60 000 € d'apport + espace Art Car 30 m² sous le balcon Nord valorisé 23 000 € + activation Défilé Renault et fléchage « À Paris pendant Art Paris », avec valorisations unitaires (mur de logos 16 000 €, signalétique 10 000 €, page dédiée 10 000 €, pack réseaux sociaux 8 000 €, pleine page catalogue 7 500 €, bannière newsletter VIP 7 000 €, petit-déjeuner 50 pers. 15 000 € + 5 000 € le 31/03, 40 billets Prestige à 750 €, 40 Daily Preview à 500 €) ; la mention brouillon « 120k€ à la place de XX » a disparu (Drive: Deck AP27, 2026-12-15).
 
 ## Calendrier
 - 2026-06-26 : 1er point stratégie GM x Léonie ; 2026-07-16 : kick-off GR x Léonie x Audrey x Justin ; 2026-09-23 : réunion de rentrée ; 2026-10-05 : 1er point bimensuel.
@@ -163,6 +164,7 @@ Source : Drive: Art Paris - Offre commerciale & Grille prospection, 2026-10-27 ;
 - Vérifier l'envoi du mail et de la lettre à Julien Bessière ([[skoda]]) et des WhatsApp Aesop (Arnaud Morant, Paul Rhoné), rédigés le 09/12 ; relancer par téléphone selon le mail (Drive: Art Paris 2027 - Mails, 2026-12-09).
 - [[uggc]] : mail d'envoi du deck Art Paris avec l'offre Promesses rédigé le 08/12 pour Laure Assumpçao et Maëlle Deniaud (envoi non vérifié, Gmail absent) ; décision budgétaire attendue mi-décembre (Drive: Art Paris 2027 - Mails, 2026-12-08).
 - Renault : envoyer la meilleure proposition avant la présentation à sa direction du 18/12 (valorisation complète d'Art Paris : espace + parcours VIP + communication flotte) ; lettre d'engagement visée les 20-21/12 ; Léonie part mi-décembre : prévoir la reprise du dossier (Drive: Art Paris 2027 - Suivi, 2026-12-14). Détail : [[renault]].
+- Justin : donner la valorisation envisagée du parcours VIP et du parcours « à Paris pendant Art Paris », demandée par Léonie le 15/12 pour la proposition Renault ; choisir la V1 (30 k€ + options) ou la V2 (60 k€ + Art Car) du deck avant le 18/12 (Drive: Art Paris 2027 - Mails, 2026-12-15 ; Deck AP27, 2026-12-15).
 - GR : partager la sélection des 13 galeries australiennes ; point bimensuel le 21/12 (même source).
 - [[uggc]] : mail de GM retravaillé le 14/12 (« cabinet d'avocats officiel partenaire », deck avec l'offre Promesses), point proposé d'ici le 24/12 ou début janvier ; envoi non vérifié (Drive: Art Paris 2027 - Mails, 2026-12-14).
 - Demander à Justin si l'espace dédié permet la vente directe ou seulement l'échantillonnage (clé pour le ROI) (Drive: Art Paris 2027 - Fiche argumentaire, 2026-12-01).
