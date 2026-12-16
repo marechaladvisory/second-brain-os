@@ -1747,3 +1747,87 @@ summary: Session captures waiting for brain-daily. Managed by queue.py.
 - open_loops: EDL : la fin de mission MA est rédigée (mail du 14/12) sans décision écrite ni livre blanc dans les notes : confirmer la fin de mission ou la reconduction 2027 et l'envoi du mail; Envoyer le mail post-inauguration à Dentressangle
 - verbatim: 
 - result: projects/edl-generation-2030/about.md
+
+## q-20261216-062005 | new
+- date: 2026-12-16
+- source: drive
+- session: drive:130oMA3Gkg5y0vQr_4BfCWBywUbMjPYQVUlx-GUYMVn8@2026-12-15T11:01:07.494Z
+- certainty: fact
+- entities: art-paris-2027; renault
+- facts: Mail de Léonie à Justin (Art Paris) rédigé le 15/12, CR du point du 14/12 : elle demande la valorisation envisagée par Art Paris pour le parcours VIP d'une part et pour le parcours « à Paris pendant Art Paris » d'autre part, nécessaire à la proposition Renault du 18/12 (Drive: Art Paris 2027 - Mails, 2026-12-15)
+- decisions: 
+- open_loops: Obtenir de Justin la valorisation du parcours VIP et du parcours « à Paris pendant Art Paris » avant l'envoi de la proposition Renault (18/12) — Léonie
+- verbatim: 
+- result: 
+
+## q-20261216-062006 | new
+- date: 2026-12-16
+- source: drive
+- session: drive:1O9IO1JSRTmKWEAOBhJBYxEWuA6I2i3pEUZsnIzR5PbY@2026-12-15T13:29:10.852Z
+- certainty: fact
+- entities: global-ocean-accelerator; axa; cma-cgm; fondation-prince-albert-ii; inskip
+- facts: Réunion MA du 14/12 : benchmark de 3 accélérateurs Station F pour pivoter le modèle GOA — PSG (sponsoring : les partenaires paient leur espace + rejoignent l'écosystème PSG), Moov (achète ses espaces ~180 k€/an, tickets corporates de 30-40 k€), Founders (coworking dans le coworking, loue directement aux startups) ; landing zone Station F ~450 €/mois/poste (à vérifier), programmes thématiques 100-300 € le desk ; modèle cible 40 postes à 150 € x 11 mois = ~88 k€ de revenus desk (Drive: OA - Suivi, 2026-12-14); Piste : opérer GOA comme « Ocean Accelerator » indépendant à Station F (modèle Founders) : avantage, choisir ses startups sans validation permanente de Station F ; risque, trésorerie nécessaire pour les 6 premiers mois (salaires + opérationnel) ; Inskip (Maxime) : piste d'apport de 50 k€ avec un angle « espace propriétaire Station F » (Drive: OA - Suivi, 2026-12-14); RDV avec Lucas (Moov) le 21/12 à 15h30, GM + Virginie (Drive: OA - Suivi, 2026-12-14); Revue commerciale du 14/12 : Crédit Agricole via Village by CA (contacts via Armand) et Édouard de Richemont (CA Île-de-France) ; MSC sans réponse, à recontacter début janvier ; Accor (Coline) deck envoyé sans réponse ; AXA à voir le 11/01, visite Station F à proposer dès le 10/01 ; CMA CGM relancé par WhatsApp le 13/12 ; EDF Pulse (Yann) relancé le 14/12 pour le 11/01 ; Eleven relancé ; Fondation Albert II : call « très positif » le vendredi 11/12, next steps dans Granola (Drive: OA - Suivi, 2026-12-14); Stratégie de conversion : les interlocuteurs sont bons mais rien ne les pousse à s'engager maintenant ; pistes : ambassadeur emblématique (sportif, personnalité océan), annonce officielle au Blue Economy Finance Forum (Monaco, 29-30/06/2027) avec Monaco comme premier partenaire ancré dans la narration (Drive: OA - Suivi, 2026-12-14); Virginie indisponible du 22 au 25/12 (Drive: OA - Suivi, 2026-12-14)
+- decisions: 
+- open_loops: Benchmarker PSG, Moov et Founders (modèle économique, coût landing zone) — Léonie; Liste alphabétique de tous les contacts GOA avec statut « NS : recontacter en janvier », à envoyer à Assia, Abigail en copie — Léonie; Mettre à jour Airtable pour Eleven et EDF Pulse (relances du 14/12, RDV du 11/01) — Léonie; Extraire de Granola les next steps de l'appel Monaco, les partager avec Virginie, préparer le PowerPoint et la piste d'annonce au BEF de juin 2027 — GM; Mail « long time no see » à Édouard de Richemont (CA IDF) ; relancer Accor (Coline) ; recontacter MSC début janvier; Décision à prendre : pivot vers un modèle indépendant (type Founders) et besoin de trésorerie sur 6 mois
+- verbatim: 
+- result: 
+
+## q-20261216-062007 | new
+- date: 2026-12-16
+- source: drive
+- session: drive:1QqIBlc8TAPfJtV6KDi1QjXTHyafW4vayjbu1OCaeeT0@2026-12-15T14:19:01.182Z
+- certainty: fact
+- entities: global-ocean-accelerator; axa
+- facts: Relance à AXA (Ariane, Anne) rédigée le 15/12 : ont-elles partagé la présentation GOA avec les équipes sustainability ? Visite de Station F proposée à partir du 10/01/2027 (Drive: GOA - Mails/WhatsApp, 2026-12-15). Envoi non vérifiable sans Gmail
+- decisions: 
+- open_loops: AXA : obtenir une date de visite Station F à partir du 10/01/2027
+- verbatim: 
+- result: 
+
+## q-20261216-062022 | new
+- date: 2026-12-16
+- source: drive
+- session: drive:1EQGTcqmVJc_TIWMnEUAVhLHx7m7J1D7COGyfrc34wCM@2026-12-15T16:46:33.096Z
+- certainty: hypothesis
+- entities: art-paris-2027; renault
+- facts: Deck AP27 au 15/12, deux slides « Partenaire Officiel Automobile » : V1 = 10 véhicules avec chauffeurs x 5 jours + 30 000 € d'apport, options espace 60 m² à 40 000 € HT ou 120 m² à 80 000 € HT et soirée privée 350 pers. à 65 000 € ; V2 = 10 véhicules stickés avec chauffeurs x 5 jours + 60 000 € d'apport + espace Art Car 30 m² sous le balcon Nord valorisé 23 000 € + activation vers le Défilé Renault et fléchage « À Paris pendant Art Paris », avec valorisations unitaires (mur de logos 16 000 €, signalétique 10 000 €, page dédiée 10 000 €, pack réseaux sociaux 8 000 €, pleine page catalogue 7 500 €, bannière newsletter VIP 7 000 €, petit-déjeuner 50 pers. 15 000 € +5 000 € le 31/03, 40 billets Prestige à 750 €, 40 Daily Preview à 500 €) ; la mention brouillon « 120k€ à la place de XX » du 14/12 a disparu (Drive: Deck AP27, 2026-12-15)
+- decisions: 
+- open_loops: Renault : choisir V1 (30 k€ + options) ou V2 (60 k€ + Art Car) avant le 18/12
+- verbatim: 
+- result: 
+
+## q-20261216-062023 | new
+- date: 2026-12-16
+- source: drive
+- session: drive:1wUWe8LLTkoZA5f8OeAy-Tpn7jW1DMDz-wWZ7ndujGWs@2026-12-15T17:14:14.525Z
+- certainty: fact
+- entities: mission-waves-of-change; global-ocean-accelerator; bpifrance
+- facts: Tideline Ecosystem Kick-off de Waves of Change : lundi 11/01/2027 à 8h30 chez Bpifrance (Paris 9e), petit-déjeuner annuel de lancement ; WoC y dévoilera avec le Ministère de la Transition et la DGAMPA les thèmes et acteurs clés de la coalition 2027, autour du principe OneHealth appliqué aux territoires côtiers (Drive: WoC - BPI 2027 - Mail type, 2026-12-15); Virginie Augagneur a invité Yann (EDF Pulse) à l'événement en jouant la « double casquette » WoC / GOA ; EDF y était déjà l'an passé (Emmanuel Bouyge, projet Sargasses) (Drive: WoC - BPI 2027 - Mail type, 2026-12-15); Mail type MA en cours de rédaction : invitation signée GM « Waves of Change », à enrichir de l'accompagnement de MA auprès de l'association (écosystèmes d'innovation, programme startups) (Drive: WoC - BPI 2027 - Mail type, 2026-12-15)
+- decisions: 
+- open_loops: Finaliser le mail type MA d'invitation au kick-off du 11/01 et choisir les destinataires (prospects GOA, AXA, CMA CGM...) — GM
+- verbatim: 
+- result: 
+
+## q-20261216-062024 | new
+- date: 2026-12-16
+- source: drive
+- session: drive:1nQ3RtxWO-sx_17_0ij8uWTAssqzo7yPcd81GZDUD4DU@2026-12-15T17:19:05.721Z
+- certainty: fact
+- entities: paris-economic-forum-2026; vincent-ducrey
+- facts: Remerciement interne à Vincent Ducrey corrigé le 15/12 : déplacements de GM au Caire (27/12), à Doha du 5 au 7/01/2027 (et non « 4 décembre »), puis à Davos (18-19/01) ; retour d'expérience toujours proposé le 21/12 ou à partir du 10/01 (Drive: PEF - Messages et mails types, 2026-12-15)
+- decisions: 
+- open_loops: 
+- verbatim: 
+- result: 
+
+## q-20261216-062025 | new
+- date: 2026-12-16
+- source: drive
+- session: drive:1rkj_SJMiMrrEJgdjq7bmtzKbe5AX9wL6oSqxkk5SfLs@2026-12-15T17:54:11.826Z
+- certainty: fact
+- entities: fondation-cartier-privatisations; ludovic-toutain
+- facts: ODJ du point du 16/12/2026 (Armand) : 11 demandes traitées depuis le 09/12 (2 refusées, 2 transmises, 4 formulaires envoyés, 3 ajoutées au fichier) ; 7 en attente du retour de Ludovic : Deloitte, Arkéa Banking Services, EYESIGHT - MAJE (2 demandes en 1), Paprika Films, Agence WATO, BIA Avocats, Producing Love ; Digicert, RTB House, Aimko - Nvidia et ICS Bégué ne sont plus listés (Drive: FC - ODJ et compte rendu, 2026-12-16)
+- decisions: 
+- open_loops: Obtenir de Ludovic ses retours sur les 7 demandes en attente (Deloitte et Arkéa en attente depuis le 03/12 au moins) — Armand
+- verbatim: 
+- result: 
